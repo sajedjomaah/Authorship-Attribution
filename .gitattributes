@@ -1,0 +1,6 @@
+# Preserve exact artifact bytes: recorded SHA-256 values include line endings.
+* -text
+*.png binary
+*.pdf binary
+*.docx binary
+*.npz binary

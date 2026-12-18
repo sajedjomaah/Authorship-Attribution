@@ -1,0 +1,13 @@
+Observed Experiment A: stylometric accuracy=0.7431, macro-F1=0.7292; changes from TF-IDF are +22.94 accuracy percentage points and +0.2575 macro-F1. Validation selected C=1.0 independently.
+
+Observed Experiment B: stylometric accuracy=0.6881, macro-F1=0.6677; changes from TF-IDF are +16.51 accuracy percentage points and +0.1872 macro-F1. Validation selected C=1.0 independently.
+
+Observed B-minus-A macro-F1: stylometric -0.0615; TF-IDF +0.0087. These are fixed-split differences, not causal topic effects or evidence of statistical significance.
+
+Explicit stylometric features improve test macro-F1 over TF-IDF in A, B. This conclusion is limited to this predefined baseline and these splits, not all stylometric approaches.
+
+Observed largest mean absolute standardized coefficients in A: punct_comma_ratio, punct_semicolon_ratio, function_this_ratio, function_that_ratio, function_and_ratio.
+
+Observed largest mean absolute standardized coefficients in B: function_this_ratio, punct_comma_ratio, function_that_ratio, function_and_ratio, punct_semicolon_ratio.
+
+Hypothesis: aggregate writing measurements may transfer differently across topics than lexical features, but topic, document length, quotations and editorial choices can affect them too. Correlated features and coefficients do not establish author-specific style. The small training sample, author imbalance, tiny per-author test supports, shared pools, different A/B test content, single split and heuristic segmentation limit generalization. No post-test feature changes or tuning were performed.

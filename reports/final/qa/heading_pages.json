@@ -1,0 +1,17 @@
+{
+  "1. Introduction and research objectives": 3,
+  "2. Related work and theoretical background": 4,
+  "3. Dataset description and preprocessing": 5,
+  "4. Experimental design": 7,
+  "5. Models and implementation": 9,
+  "6. Experimental results": 12,
+  "7. Stylometric feature ablation": 14,
+  "8. Per-author error analysis": 15,
+  "9. Discussion and interpretation": 17,
+  "10. Limitations and threats to validity": 18,
+  "11. Conclusion and future work": 19,
+  "12. References": 20,
+  "Appendix A. Full classification reports": 21,
+  "Appendix B. Additional confusion matrices": 25,
+  "Appendix C. Reproducibility and artifact audit": 28
+}

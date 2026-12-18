@@ -1,0 +1,131 @@
+Experiment,Author,Feature,Coefficient,Group,Absolute_coefficient
+A,catherinebennett,punct_comma_ratio,0.445280076273874,Punctuation,0.445280076273874
+A,catherinebennett,function_might_ratio,0.4185379613659838,Function words,0.4185379613659838
+A,catherinebennett,punct_question_ratio,0.3297312809424209,Punctuation,0.3297312809424209
+A,catherinebennett,sentence_words_std,0.2440004959534962,Sentence length,0.2440004959534962
+A,catherinebennett,function_may_ratio,0.2335220707127505,Function words,0.2335220707127505
+A,georgemonbiot,function_these_ratio,0.3093411010459927,Function words,0.3093411010459927
+A,georgemonbiot,function_from_ratio,0.2423996417935466,Function words,0.2423996417935466
+A,georgemonbiot,function_am_ratio,0.218160116796185,Function words,0.218160116796185
+A,georgemonbiot,function_by_ratio,0.2132149057678678,Function words,0.2132149057678678
+A,georgemonbiot,function_are_ratio,0.2028997697425994,Function words,0.2028997697425994
+A,hugoyoung,function_these_ratio,0.3485078408825254,Function words,0.3485078408825254
+A,hugoyoung,function_about_ratio,0.3378769103459204,Function words,0.3378769103459204
+A,hugoyoung,function_may_ratio,0.3202061605365903,Function words,0.3202061605365903
+A,hugoyoung,function_from_ratio,0.3005000473471313,Function words,0.3005000473471313
+A,hugoyoung,punct_comma_ratio,0.2761870977738871,Punctuation,0.2761870977738871
+A,jonathanfreedland,punct_colon_ratio,0.4629717249462101,Punctuation,0.4629717249462101
+A,jonathanfreedland,function_on_ratio,0.3758492711329426,Function words,0.3758492711329426
+A,jonathanfreedland,function_not_ratio,0.3683141346488485,Function words,0.3683141346488485
+A,jonathanfreedland,function_under_ratio,0.3598348651351275,Function words,0.3598348651351275
+A,jonathanfreedland,function_with_ratio,0.2949708813349058,Function words,0.2949708813349058
+A,martinkettle,function_this_ratio,0.3859212454932694,Function words,0.3859212454932694
+A,martinkettle,function_we_ratio,0.3791580908463305,Function words,0.3791580908463305
+A,martinkettle,sentence_words_std,0.3573296711231042,Sentence length,0.3573296711231042
+A,martinkettle,digit_char_ratio,0.3446767929549563,Other character/token ratios,0.3446767929549563
+A,martinkettle,function_in_ratio,0.3328099981677167,Function words,0.3328099981677167
+A,maryriddell,hapax_token_ratio,0.3378094992602944,Vocabulary richness,0.3378094992602944
+A,maryriddell,type_token_ratio,0.2649004908854234,Vocabulary richness,0.2649004908854234
+A,maryriddell,function_a_ratio,0.2646696311078177,Function words,0.2646696311078177
+A,maryriddell,function_being_ratio,0.2334802161040571,Function words,0.2334802161040571
+A,maryriddell,long_word_ratio,0.2113771707420508,Word length,0.2113771707420508
+A,nickcohen,punct_apostrophe_ratio,0.491505430708993,Punctuation,0.491505430708993
+A,nickcohen,function_because_ratio,0.3452888504297733,Function words,0.3452888504297733
+A,nickcohen,sentence_words_std,0.2495632719567798,Sentence length,0.2495632719567798
+A,nickcohen,function_of_ratio,0.2291898867985124,Function words,0.2291898867985124
+A,nickcohen,sentence_words_mean,0.2264758112669276,Sentence length,0.2264758112669276
+A,peterpreston,punct_question_ratio,0.3730917641493714,Punctuation,0.3730917641493714
+A,peterpreston,punct_period_ratio,0.3676682347374164,Punctuation,0.3676682347374164
+A,peterpreston,function_no_ratio,0.3172554960662468,Function words,0.3172554960662468
+A,peterpreston,punct_parenthesis_ratio,0.3137263287208482,Punctuation,0.3137263287208482
+A,peterpreston,function_can_ratio,0.2715168687333554,Function words,0.2715168687333554
+A,pollytoynbee,function_at_ratio,0.2737684083041164,Function words,0.2737684083041164
+A,pollytoynbee,punct_hyphen_ratio,0.2054616600124829,Punctuation,0.2054616600124829
+A,pollytoynbee,function_but_ratio,0.1942530680062782,Function words,0.1942530680062782
+A,pollytoynbee,function_will_ratio,0.18847917987051,Function words,0.18847917987051
+A,pollytoynbee,function_they_ratio,0.1861255500438472,Function words,0.1861255500438472
+A,royhattersley,function_that_ratio,0.5085810846370706,Function words,0.5085810846370706
+A,royhattersley,function_do_ratio,0.28686045113103,Function words,0.28686045113103
+A,royhattersley,function_i_ratio,0.2356939711202865,Function words,0.2356939711202865
+A,royhattersley,function_the_ratio,0.225827871970922,Function words,0.225827871970922
+A,royhattersley,function_will_ratio,0.225736450805678,Function words,0.225736450805678
+A,simonhoggart,punct_exclamation_ratio,0.4182624477681032,Punctuation,0.4182624477681032
+A,simonhoggart,uppercase_letter_ratio,0.2976145838409709,Other character/token ratios,0.2976145838409709
+A,simonhoggart,function_i_ratio,0.2856826830354334,Function words,0.2856826830354334
+A,simonhoggart,type_token_ratio,0.2500012038559414,Vocabulary richness,0.2500012038559414
+A,simonhoggart,hapax_token_ratio,0.2362349852308843,Vocabulary richness,0.2362349852308843
+A,willhutton,punct_semicolon_ratio,0.5469091973784411,Punctuation,0.5469091973784411
+A,willhutton,function_and_ratio,0.3580949227058416,Function words,0.3580949227058416
+A,willhutton,word_chars_std,0.2734909302467566,Word length,0.2734909302467566
+A,willhutton,function_is_ratio,0.2407873725559607,Function words,0.2407873725559607
+A,willhutton,function_its_ratio,0.2211171094533474,Function words,0.2211171094533474
+A,zoewilliams,function_your_ratio,0.2143914795956305,Function words,0.2143914795956305
+A,zoewilliams,function_our_ratio,0.2011530559349819,Function words,0.2011530559349819
+A,zoewilliams,punct_semicolon_ratio,0.2007230007086673,Punctuation,0.2007230007086673
+A,zoewilliams,function_her_ratio,0.1987348352772792,Function words,0.1987348352772792
+A,zoewilliams,function_this_ratio,0.1945504606414193,Function words,0.1945504606414193
+B,catherinebennett,punct_comma_ratio,0.6073488238821263,Punctuation,0.6073488238821263
+B,catherinebennett,punct_double_quote_ratio,0.3690515823509896,Punctuation,0.3690515823509896
+B,catherinebennett,punctuation_char_ratio,0.3271283942974236,Punctuation,0.3271283942974236
+B,catherinebennett,function_should_ratio,0.2993040166074172,Function words,0.2993040166074172
+B,catherinebennett,function_or_ratio,0.2845341835396993,Function words,0.2845341835396993
+B,georgemonbiot,function_has_ratio,0.3309308533972965,Function words,0.3309308533972965
+B,georgemonbiot,function_to_ratio,0.3175614278594357,Function words,0.3175614278594357
+B,georgemonbiot,function_are_ratio,0.2904254835303073,Function words,0.2904254835303073
+B,georgemonbiot,function_but_ratio,0.2738447796551753,Function words,0.2738447796551753
+B,georgemonbiot,function_while_ratio,0.2723237091044025,Function words,0.2723237091044025
+B,hugoyoung,function_about_ratio,0.3802094509536037,Function words,0.3802094509536037
+B,hugoyoung,function_of_ratio,0.3491040591762844,Function words,0.3491040591762844
+B,hugoyoung,function_not_ratio,0.2979172501695157,Function words,0.2979172501695157
+B,hugoyoung,function_did_ratio,0.2828541178285803,Function words,0.2828541178285803
+B,hugoyoung,function_he_ratio,0.2215977534127567,Function words,0.2215977534127567
+B,jonathanfreedland,punct_colon_ratio,0.4638179768267392,Punctuation,0.4638179768267392
+B,jonathanfreedland,function_on_ratio,0.4058387911608277,Function words,0.4058387911608277
+B,jonathanfreedland,function_for_ratio,0.3727241959737872,Function words,0.3727241959737872
+B,jonathanfreedland,function_would_ratio,0.2859007897045789,Function words,0.2859007897045789
+B,jonathanfreedland,function_under_ratio,0.2836424240496422,Function words,0.2836424240496422
+B,martinkettle,function_in_ratio,0.3471125278273796,Function words,0.3471125278273796
+B,martinkettle,digit_char_ratio,0.34335390461272,Other character/token ratios,0.34335390461272
+B,martinkettle,function_while_ratio,0.2359684104250709,Function words,0.2359684104250709
+B,martinkettle,function_through_ratio,0.228750751063335,Function words,0.228750751063335
+B,martinkettle,function_that_ratio,0.2126590073694973,Function words,0.2126590073694973
+B,maryriddell,function_a_ratio,0.3426578591968788,Function words,0.3426578591968788
+B,maryriddell,hapax_token_ratio,0.3029676746864311,Vocabulary richness,0.3029676746864311
+B,maryriddell,function_her_ratio,0.2299094852805226,Function words,0.2299094852805226
+B,maryriddell,type_token_ratio,0.2120626474046461,Vocabulary richness,0.2120626474046461
+B,maryriddell,function_between_ratio,0.2049080160446752,Function words,0.2049080160446752
+B,nickcohen,punct_apostrophe_ratio,0.4611714281442203,Punctuation,0.4611714281442203
+B,nickcohen,function_because_ratio,0.2791490241783477,Function words,0.2791490241783477
+B,nickcohen,sentence_words_std,0.2358281295835976,Sentence length,0.2358281295835976
+B,nickcohen,uppercase_letter_ratio,0.2332575047147899,Other character/token ratios,0.2332575047147899
+B,nickcohen,function_had_ratio,0.2069303344574381,Function words,0.2069303344574381
+B,peterpreston,punct_question_ratio,0.3697310313260522,Punctuation,0.3697310313260522
+B,peterpreston,function_and_ratio,0.3382062100271116,Function words,0.3382062100271116
+B,peterpreston,function_over_ratio,0.3114727246497015,Function words,0.3114727246497015
+B,peterpreston,punct_period_ratio,0.3098436792569023,Punctuation,0.3098436792569023
+B,peterpreston,punct_hyphen_ratio,0.3012070411590927,Punctuation,0.3012070411590927
+B,pollytoynbee,function_but_ratio,0.3747225982143758,Function words,0.3747225982143758
+B,pollytoynbee,function_no_ratio,0.344191067541077,Function words,0.344191067541077
+B,pollytoynbee,function_this_ratio,0.3143333113811943,Function words,0.3143333113811943
+B,pollytoynbee,function_at_ratio,0.2904984464309194,Function words,0.2904984464309194
+B,pollytoynbee,function_into_ratio,0.2694756714303055,Function words,0.2694756714303055
+B,royhattersley,function_that_ratio,0.4437917551805374,Function words,0.4437917551805374
+B,royhattersley,function_the_ratio,0.3480106360142723,Function words,0.3480106360142723
+B,royhattersley,punct_hyphen_ratio,0.2181287058316959,Punctuation,0.2181287058316959
+B,royhattersley,hapax_token_ratio,0.2124318123948284,Vocabulary richness,0.2124318123948284
+B,royhattersley,function_will_ratio,0.2016983285855338,Function words,0.2016983285855338
+B,simonhoggart,punct_exclamation_ratio,0.3503016258962129,Punctuation,0.3503016258962129
+B,simonhoggart,punct_dash_ratio,0.3336663720205281,Punctuation,0.3336663720205281
+B,simonhoggart,type_token_ratio,0.2652839328434998,Vocabulary richness,0.2652839328434998
+B,simonhoggart,uppercase_letter_ratio,0.2520277102157634,Other character/token ratios,0.2520277102157634
+B,simonhoggart,punct_double_quote_ratio,0.2453358532006994,Punctuation,0.2453358532006994
+B,willhutton,function_and_ratio,0.4786406382694413,Function words,0.4786406382694413
+B,willhutton,punct_semicolon_ratio,0.3854034338881111,Punctuation,0.3854034338881111
+B,willhutton,function_its_ratio,0.3205113328140589,Function words,0.3205113328140589
+B,willhutton,word_chars_std,0.2765177522870966,Word length,0.2765177522870966
+B,willhutton,function_is_ratio,0.2662229316926501,Function words,0.2662229316926501
+B,zoewilliams,function_you_ratio,0.2861634109145821,Function words,0.2861634109145821
+B,zoewilliams,punct_semicolon_ratio,0.2569274686183535,Punctuation,0.2569274686183535
+B,zoewilliams,function_they_ratio,0.2331849864018994,Function words,0.2331849864018994
+B,zoewilliams,punct_parenthesis_ratio,0.2239519986481908,Punctuation,0.2239519986481908
+B,zoewilliams,punct_comma_ratio,0.2122581503599804,Punctuation,0.2122581503599804

@@ -1,0 +1,91 @@
+{
+  "policy_version": "02-v1",
+  "seed": 42,
+  "minimum_support": 3,
+  "archive_sha256": "8bb1130a697ee5943bcb6e24989aa477341a8ce1b9e057955cf010b27e8a9d06",
+  "records": 444,
+  "encoding_counts": {
+    "utf-8": 313,
+    "cp1252": 131
+  },
+  "truncated_files_recovered": 13,
+  "unknown_character_files": 45,
+  "unknown_character_opinion_files": 39,
+  "clean_opinion_records": 333,
+  "clean_topic_counts": {
+    "World": 109,
+    "Politics": 97,
+    "UK": 78,
+    "Society": 49
+  },
+  "duplicate_review_pairs": 8,
+  "duplicate_review_decisions": {
+    "confirmed_cross_topic_repeat": 3,
+    "confirmed_same_topic_repeat": 3,
+    "confirmed_containment": 1,
+    "confirmed_same_topic_variant": 1
+  },
+  "final_authors": [
+    "catherinebennett",
+    "georgemonbiot",
+    "hugoyoung",
+    "jonathanfreedland",
+    "martinkettle",
+    "maryriddell",
+    "nickcohen",
+    "peterpreston",
+    "pollytoynbee",
+    "royhattersley",
+    "simonhoggart",
+    "willhutton",
+    "zoewilliams"
+  ],
+  "primary_pool_records": 284,
+  "society_diagnostic_only": 49,
+  "eligible_min5_authors": [
+    "catherinebennett",
+    "hugoyoung",
+    "jonathanfreedland",
+    "maryriddell",
+    "peterpreston",
+    "pollytoynbee",
+    "simonhoggart"
+  ],
+  "checks": {
+    "identical_document_pool": true,
+    "unique_assignments": true,
+    "exact_per_author_split_size_match": true,
+    "A": {
+      "duplicate_candidate_pairs_crossing_splits": 0,
+      "author_presence_all_splits": true,
+      "records": 284,
+      "sizes": {
+        "test": 109,
+        "train": 97,
+        "validation": 78
+      }
+    },
+    "B": {
+      "duplicate_candidate_pairs_crossing_splits": 0,
+      "author_presence_all_splits": true,
+      "records": 284,
+      "sizes": {
+        "test": 109,
+        "train": 97,
+        "validation": 78
+      }
+    },
+    "B_topics_disjoint": true
+  },
+  "environment": {
+    "python": "3.11.4",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3"
+  },
+  "artifact_sha256": {
+    "manifests/experiment_A.csv": "57a2b03f6bddfc0b49e9528fc2d827528c8adffc54dea8f029bc39001d0e5f6b",
+    "manifests/experiment_B.csv": "bb62be1e33ac8e94aff373bdced092db53381616648000308e3874ab0a9eaa7d",
+    "local/primary_document_pool.jsonl": "5b482ae667ccb6342a11311cd53419633ced86c33c3e5b3987e9a49d55ac7b3d"
+  },
+  "preparation_code_sha256": "facf45cb6ac0d693e1daadbd99d595f4c7f9d3e79a54da37579a22945c115227"
+}

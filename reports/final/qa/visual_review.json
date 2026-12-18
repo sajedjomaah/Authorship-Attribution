@@ -1,0 +1,53 @@
+{
+  "review_date_client": "2026-11-14",
+  "pdf_sha256": "b68fb870589edfd7aefde36e7595a3b38d04332ac20fa6dfd4ae24b4da403527",
+  "all_pages_reviewed_in_contact_sheets": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "representative_full_resolution_pages_reviewed": [
+    2,
+    12,
+    14,
+    16,
+    20,
+    29
+  ],
+  "visual_findings": "No clipped tables, unreadable symbols, missing figures or page-number/contents mismatch observed. Caption-versus-prose styling corrected and checked.",
+  "docx_structural_checks": {
+    "tables": 22,
+    "embedded_figures": 9,
+    "manual_page_breaks": 28,
+    "toc_field": true,
+    "page_number_field": true
+  },
+  "docx_visual_rendering": "Not available locally; PDF is the visually checked reference. Update the TOC in Word.",
+  "remaining_submission_details": "Author, institution and supervisor not supplied; title-page note identifies these fields."
+}

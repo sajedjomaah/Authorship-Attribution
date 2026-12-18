@@ -1,0 +1,186 @@
+{
+  "status": "completed",
+  "timestamp_utc": "2026-11-13T20:57:22.152506+00:00",
+  "usage_caveat": "results/tfidf_baseline/licensing_review.md; unchanged from previous phases",
+  "rights_holder_permission_confirmed": false,
+  "execution_reference": "User requested exploratory Phase 5B technical execution with the existing caveat retained.",
+  "model_configuration": {
+    "model_name": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "embedding_dimension": 768,
+    "implementation": "Hugging Face AutoModel + model-card masked mean pooling; MPNet token-type adapter",
+    "tokenizer_class": "MPNetTokenizerFast",
+    "tokenizer_configuration": {
+      "do_lower_case": true,
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "sep_token": "</s>",
+      "cls_token": "<s>",
+      "unk_token": "[UNK]",
+      "pad_token": "<pad>",
+      "mask_token": "<mask>",
+      "tokenize_chinese_chars": true,
+      "strip_accents": null,
+      "model_max_length": 512,
+      "special_tokens_map_file": null,
+      "name_or_path": "microsoft/mpnet-base",
+      "tokenizer_class": "MPNetTokenizer"
+    },
+    "tokenizer_special_tokens": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "[UNK]",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": "<mask>"
+    },
+    "backbone_max_position_embeddings": 514,
+    "backbone_nonpadding_position_capacity": 512,
+    "sentence_configuration": {
+      "max_seq_length": 384,
+      "do_lower_case": false
+    },
+    "model_artifact_sha256": {
+      "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+      "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+      "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+      "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+      "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+      "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+      "sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+      "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56",
+      "README.md": "89a1a9c3290fe58e76c939b578c48a14331dc7bfcaaf5a53102adb183da6f96a"
+    },
+    "max_sequence_length": 384,
+    "special_tokens_per_chunk": 2,
+    "content_token_limit": 382,
+    "chunk_overlap": 0,
+    "chunk_pooling": "attention-mask mean including special tokens, then L2 normalization",
+    "document_pooling": "article-token-count-weighted mean of normalized chunks, then L2 normalization",
+    "truncation": false,
+    "encoder_frozen": true,
+    "dtype": "float32",
+    "device": "cpu",
+    "preprocessing_version": "05b-v1",
+    "shared_extractor_sha256": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+    "adapter_sha256": "5d85bf6d0d2117719f7be7cbb12c5490b22086f282af44555a55e5f8b865d407",
+    "versions": {
+      "torch": "2.6.0+cpu",
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.1",
+      "numpy": "2.1.3"
+    }
+  },
+  "batch_size": 4,
+  "torch_cpu_threads": 4,
+  "seed": 42,
+  "encoder_gradients_enabled": false,
+  "versions": {
+    "python": "3.11.4",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "huggingface-hub": "0.30.2",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.1"
+  },
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "logistic_regression_config": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "tol": 0.0001
+  },
+  "selection": "validation macro-F1 only, tie: smaller C; no train+validation refit",
+  "selected_C": {
+    "A": 10.0,
+    "B": 10.0
+  },
+  "split_sizes": {
+    "A": {
+      "train": 97,
+      "validation": 78,
+      "test": 109
+    },
+    "B": {
+      "train": 97,
+      "validation": 78,
+      "test": 109
+    }
+  },
+  "document_count": 284,
+  "embedding_dimension": 768,
+  "total_chunks": 1105,
+  "cache_hits": 0,
+  "technical_issues_remaining": [],
+  "resolved_technical_issues": [
+    "Resumed pinned MPNet weight download after timeout/DNS error using longer timeouts and one download worker",
+    "Suppressed unsupported MPNet token_type_ids via an adapter; shared Phase 5 code unchanged"
+  ],
+  "study_design": "Exploratory follow-up after observing MiniLM test results; not preregistered or independent confirmation",
+  "input_sha256": {
+    "data\\guardian_prepared\\local\\primary_document_pool.jsonl": "5b482ae667ccb6342a11311cd53419633ced86c33c3e5b3987e9a49d55ac7b3d",
+    "data\\guardian_prepared\\manifests\\experiment_A.csv": "57a2b03f6bddfc0b49e9528fc2d827528c8adffc54dea8f029bc39001d0e5f6b",
+    "data\\guardian_prepared\\manifests\\experiment_B.csv": "bb62be1e33ac8e94aff373bdced092db53381616648000308e3874ab0a9eaa7d",
+    "results\\tfidf_baseline\\test_comparison.csv": "41a1142eb771ca13559a53ba29b4d6eea3e32df899ee0799a061b2e02e45e13f",
+    "results\\tfidf_baseline\\run_status.json": "d1d61ef6e54e4f7b841bc0643ba50d3eb3ea71d5a10679218fdb5b4634cf7df6",
+    "results\\stylometric\\test_comparison.csv": "698b700b8c4347636071fe405b52396c5daaaeacaaad6ae34f135806304f1e83",
+    "results\\stylometric\\run_status.json": "cf30ce36d605a7711b45edd2869a38c3954a438f645dd6cf2a21c1ea214a7077",
+    "results\\transformer_embeddings\\test_comparison.csv": "0c2c195039a13cc7c686dd0a1f1a9b8d25d495f26429939651a85c72f85b43de",
+    "results\\transformer_embeddings\\run_status.json": "ce450509f2d10ba0dea3d4d9fad267d54a784382e4936f2ef52159a8065e7e74"
+  },
+  "model_artifact_sha256": {
+    "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+    "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+    "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+    "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+    "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+    "sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+    "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56",
+    "README.md": "89a1a9c3290fe58e76c939b578c48a14331dc7bfcaaf5a53102adb183da6f96a"
+  },
+  "shared_extractor_sha256": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+  "adapter_sha256": "5d85bf6d0d2117719f7be7cbb12c5490b22086f282af44555a55e5f8b865d407",
+  "notebook_source_sha256": "32d64db9d71ee32f804938d0bc492b82d7c4c7d1a3f832b0dd0c2186697d48f6",
+  "embedding_matrix_sha256": "0b868b7d34fcd70a257cde2001f40d4eebba330ab7e855af61ab765730d173fc",
+  "output_sha256": {
+    "chunk_diagnostics.csv": "88a56897caa84c2ffb6775ac6b4127df6511a79145c111a5b0108e91911ca348",
+    "classification_report_A.csv": "d927d18e390c8229aa7875a43c5d41b0a0a03b12799c5ce948cb5919bffa204a",
+    "classification_report_B.csv": "11d8b99ef38ad106097c73316a99ed6a92104f48d252a97f68b95f914a54296e",
+    "classifier_parameters_A.npz": "cc77eb875f0c2e0f3c626316bb4f85d46fa81d9eb93c7f57de318f0a28b61a03",
+    "classifier_parameters_B.npz": "ad78f941fa1f003d6579a17017e59281714f007b0c3eda6434e03b790594927f",
+    "confusion_matrix_A.csv": "7198b3c512bdc5ade2e402b5b4151ed4dc50978230909bc697aba16f34f382e1",
+    "confusion_matrix_A.png": "5271e12f9005b1535e35f9313fb3e0a405d7bf977983db5b841330b268858b2a",
+    "confusion_matrix_B.csv": "f47fe22276b89bdb89f7ffc670174047f7e158de0ab794a1b54662e08c610005",
+    "confusion_matrix_B.png": "3f6c167323a23a2c797f452ceb809341eb86fcaca7f56a64f51c0d3f7c5453fc",
+    "discussion.txt": "6186f2ca591fda176dd0f7c0f685cee6573c2e20dc060904af2f2f19e9e6f03f",
+    "matrix_summary.csv": "467fbb69d7047e5019bfb81d2ab0e83400c5696e120744eb70f077b94d89f549",
+    "model_configuration.json": "1384e3f58b10c4062427d01a56d55cad702a2c9fcd0f3fafa538d33a246ce1f3",
+    "per_author_A.csv": "6c45409f17f922e782793ea50a6a5a317f2043be98aadc70329306f69862b472",
+    "per_author_B.csv": "cacccf79f5e4e01ae65fde8e83f22ce6126ea2543a25c2b24aac997a5cd6cbd6",
+    "per_author_comparison.csv": "8d3a98392b2e1e4a30c42e71049aaa7d85bc78afb7c15a2f5743e5bfbc7579f4",
+    "phases_3_to_5b_comparison.csv": "f58934bfac416b683134957f56f0ed501bb98608d75acc3d758f9d3ccca79039",
+    "requirements.txt": "3647ff68777ba817aad17795021108c94b53448e0358bd4a7e1bab7402b8bac0",
+    "test_comparison.csv": "8de64b9fc3f8df6b19c3b616f4d61b6031c9cac109634859b09455a4f59944ad",
+    "test_predictions_A.csv": "6c588474563e90d845f4525785e5172d06472a425949c2afaa7ae012d1d9c9de",
+    "test_predictions_B.csv": "1c4b44f79f36bada771a4818d28b1d9b2161d63520e44d073580a07d8744ebf9",
+    "validation_A.csv": "e46bf880f6c8df4195d2b2dfeaffbc9cabeaeb0fa72449e69a596fdf9d0a10a7",
+    "validation_B.csv": "19c0c646136bd42380f66a98f831443e4329b386936a88989f5b5f15e0450b28",
+    "validation_predictions_A.csv": "0aa7ac8f375decf297fc6888c1775bebd3acad0c5183efdc774b9adf955485c6",
+    "validation_predictions_B.csv": "9ea56b73ee6b79628b9492f502e4b0ad27a55b5af9bcc24162c4de965021d4cf"
+  }
+}

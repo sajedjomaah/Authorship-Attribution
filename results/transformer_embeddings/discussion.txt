@@ -1,0 +1,15 @@
+Observed A: Transformer accuracy=0.3394, macro-F1=0.3239; validation selected C=10.0. Highest test macro-F1 among the three methods: Stylometry. Embedding-minus-TF-IDF macro-F1=-0.1479; embedding-minus-stylometry macro-F1=-0.4054.
+
+Observed author variation in A: highest F1 among simonhoggart (0.615, n=5), catherinebennett (0.533, n=8), nickcohen (0.500, n=9); lowest among martinkettle (0.000, n=10), royhattersley (0.000, n=3), georgemonbiot (0.154, n=9).
+
+Observed B: Transformer accuracy=0.3853, macro-F1=0.3667; validation selected C=10.0. Highest test macro-F1 among the three methods: Stylometry. Embedding-minus-TF-IDF macro-F1=-0.1138; embedding-minus-stylometry macro-F1=-0.3010.
+
+Observed author variation in B: highest F1 among catherinebennett (0.615, n=8), simonhoggart (0.571, n=5), jonathanfreedland (0.474, n=10); lowest among royhattersley (0.000, n=3), maryriddell (0.182, n=8), georgemonbiot (0.286, n=9).
+
+Observed TF-IDF: B-minus-A accuracy=+0.0092, macro-F1=+0.0087.
+
+Observed Stylometry: B-minus-A accuracy=-0.0550, macro-F1=-0.0615.
+
+Observed Transformer embeddings: B-minus-A accuracy=+0.0459, macro-F1=+0.0429.
+
+Hypothesis: semantic/entity information in sentence embeddings may affect transfer from Politics to World differently from mixed-topic evaluation. A lower held-out score would be consistent with topic sensitivity but cannot identify its cause. Different A/B articles, topic/content composition, a shared pool, small author supports and unknown time effects prevent causal claims. No representation is established as style-specific. The frozen encoder may have encountered related public material during pretraining; its exposure is unknown. Weighted chunk means lose document structure and the sentence encoder is not optimized for authorship. No post-test tuning, encoder fine-tuning or statistical-significance claim was made.

@@ -1,0 +1,14 @@
+Author,Worst_recall_across_eight,Mean_recall_across_eight,Minimum_support,Every_method_both_experiments_recall_at_least_half
+catherinebennett,0.375,0.71875,8.0,False
+georgemonbiot,0.1111111111111111,0.29166666666666663,9.0,False
+hugoyoung,0.1111111111111111,0.5555555555555556,9.0,False
+jonathanfreedland,0.2,0.55,10.0,False
+martinkettle,0.0,0.21250000000000002,10.0,False
+maryriddell,0.0,0.25,8.0,False
+nickcohen,0.2222222222222222,0.4861111111111111,9.0,False
+peterpreston,0.3333333333333333,0.7083333333333333,9.0,False
+pollytoynbee,0.0,0.4861111111111111,9.0,False
+royhattersley,0.0,0.375,3.0,False
+simonhoggart,0.2,0.65,5.0,False
+willhutton,0.3,0.6625,10.0,False
+zoewilliams,0.0,0.275,10.0,False

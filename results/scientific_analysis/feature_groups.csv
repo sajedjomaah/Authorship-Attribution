@@ -1,0 +1,94 @@
+feature,calculation,Group
+sentence_words_mean,Mean word-token count across nonempty sentence segments.,Sentence length
+sentence_words_std,Population standard deviation (ddof=0) of sentence word counts.,Sentence length
+word_chars_mean,Mean Unicode letter count per word; internal apostrophes excluded.,Word length
+word_chars_std,Population standard deviation of word letter counts.,Word length
+type_token_ratio,Distinct casefolded word types / word tokens; length-sensitive.,Vocabulary richness
+hapax_token_ratio,Types occurring exactly once / word tokens; length-sensitive.,Vocabulary richness
+short_word_ratio,Words with at most 3 letters / word tokens.,Word length
+long_word_ratio,Words with at least 7 letters / word tokens.,Word length
+contracted_word_ratio,Tokens containing a straight/curly apostrophe / word tokens; includes possessives.,Other character/token ratios
+uppercase_letter_ratio,Uppercase Unicode letters / all Unicode letters.,Other character/token ratios
+digit_char_ratio,Unicode digit characters / all original text characters.,Other character/token ratios
+whitespace_char_ratio,Unicode whitespace characters / all original text characters.,Other character/token ratios
+punctuation_char_ratio,Unicode category P characters / all original text characters.,Punctuation
+punct_comma_ratio,"Occurrences of characters ',' / all original text characters.",Punctuation
+punct_period_ratio,Occurrences of characters '.' / all original text characters.,Punctuation
+punct_semicolon_ratio,Occurrences of characters ';' / all original text characters.,Punctuation
+punct_colon_ratio,Occurrences of characters ':' / all original text characters.,Punctuation
+punct_question_ratio,Occurrences of characters '?' / all original text characters.,Punctuation
+punct_exclamation_ratio,Occurrences of characters '!' / all original text characters.,Punctuation
+punct_hyphen_ratio,Occurrences of characters '-' / all original text characters.,Punctuation
+punct_dash_ratio,Occurrences of characters '–—' / all original text characters.,Punctuation
+punct_apostrophe_ratio,"Occurrences of characters ""'’"" / all original text characters.",Punctuation
+punct_double_quote_ratio,"Occurrences of characters '""“”' / all original text characters.",Punctuation
+punct_parenthesis_ratio,Occurrences of characters '()' / all original text characters.,Punctuation
+function_a_ratio,Exact casefolded token 'a' count / all word tokens; contractions not expanded.,Function words
+function_an_ratio,Exact casefolded token 'an' count / all word tokens; contractions not expanded.,Function words
+function_the_ratio,Exact casefolded token 'the' count / all word tokens; contractions not expanded.,Function words
+function_and_ratio,Exact casefolded token 'and' count / all word tokens; contractions not expanded.,Function words
+function_or_ratio,Exact casefolded token 'or' count / all word tokens; contractions not expanded.,Function words
+function_but_ratio,Exact casefolded token 'but' count / all word tokens; contractions not expanded.,Function words
+function_if_ratio,Exact casefolded token 'if' count / all word tokens; contractions not expanded.,Function words
+function_because_ratio,Exact casefolded token 'because' count / all word tokens; contractions not expanded.,Function words
+function_as_ratio,Exact casefolded token 'as' count / all word tokens; contractions not expanded.,Function words
+function_while_ratio,Exact casefolded token 'while' count / all word tokens; contractions not expanded.,Function words
+function_of_ratio,Exact casefolded token 'of' count / all word tokens; contractions not expanded.,Function words
+function_to_ratio,Exact casefolded token 'to' count / all word tokens; contractions not expanded.,Function words
+function_in_ratio,Exact casefolded token 'in' count / all word tokens; contractions not expanded.,Function words
+function_on_ratio,Exact casefolded token 'on' count / all word tokens; contractions not expanded.,Function words
+function_at_ratio,Exact casefolded token 'at' count / all word tokens; contractions not expanded.,Function words
+function_by_ratio,Exact casefolded token 'by' count / all word tokens; contractions not expanded.,Function words
+function_for_ratio,Exact casefolded token 'for' count / all word tokens; contractions not expanded.,Function words
+function_from_ratio,Exact casefolded token 'from' count / all word tokens; contractions not expanded.,Function words
+function_with_ratio,Exact casefolded token 'with' count / all word tokens; contractions not expanded.,Function words
+function_without_ratio,Exact casefolded token 'without' count / all word tokens; contractions not expanded.,Function words
+function_about_ratio,Exact casefolded token 'about' count / all word tokens; contractions not expanded.,Function words
+function_into_ratio,Exact casefolded token 'into' count / all word tokens; contractions not expanded.,Function words
+function_over_ratio,Exact casefolded token 'over' count / all word tokens; contractions not expanded.,Function words
+function_under_ratio,Exact casefolded token 'under' count / all word tokens; contractions not expanded.,Function words
+function_between_ratio,Exact casefolded token 'between' count / all word tokens; contractions not expanded.,Function words
+function_through_ratio,Exact casefolded token 'through' count / all word tokens; contractions not expanded.,Function words
+function_is_ratio,Exact casefolded token 'is' count / all word tokens; contractions not expanded.,Function words
+function_am_ratio,Exact casefolded token 'am' count / all word tokens; contractions not expanded.,Function words
+function_are_ratio,Exact casefolded token 'are' count / all word tokens; contractions not expanded.,Function words
+function_was_ratio,Exact casefolded token 'was' count / all word tokens; contractions not expanded.,Function words
+function_were_ratio,Exact casefolded token 'were' count / all word tokens; contractions not expanded.,Function words
+function_be_ratio,Exact casefolded token 'be' count / all word tokens; contractions not expanded.,Function words
+function_been_ratio,Exact casefolded token 'been' count / all word tokens; contractions not expanded.,Function words
+function_being_ratio,Exact casefolded token 'being' count / all word tokens; contractions not expanded.,Function words
+function_have_ratio,Exact casefolded token 'have' count / all word tokens; contractions not expanded.,Function words
+function_has_ratio,Exact casefolded token 'has' count / all word tokens; contractions not expanded.,Function words
+function_had_ratio,Exact casefolded token 'had' count / all word tokens; contractions not expanded.,Function words
+function_do_ratio,Exact casefolded token 'do' count / all word tokens; contractions not expanded.,Function words
+function_does_ratio,Exact casefolded token 'does' count / all word tokens; contractions not expanded.,Function words
+function_did_ratio,Exact casefolded token 'did' count / all word tokens; contractions not expanded.,Function words
+function_can_ratio,Exact casefolded token 'can' count / all word tokens; contractions not expanded.,Function words
+function_could_ratio,Exact casefolded token 'could' count / all word tokens; contractions not expanded.,Function words
+function_will_ratio,Exact casefolded token 'will' count / all word tokens; contractions not expanded.,Function words
+function_would_ratio,Exact casefolded token 'would' count / all word tokens; contractions not expanded.,Function words
+function_shall_ratio,Exact casefolded token 'shall' count / all word tokens; contractions not expanded.,Function words
+function_should_ratio,Exact casefolded token 'should' count / all word tokens; contractions not expanded.,Function words
+function_may_ratio,Exact casefolded token 'may' count / all word tokens; contractions not expanded.,Function words
+function_might_ratio,Exact casefolded token 'might' count / all word tokens; contractions not expanded.,Function words
+function_must_ratio,Exact casefolded token 'must' count / all word tokens; contractions not expanded.,Function words
+function_not_ratio,Exact casefolded token 'not' count / all word tokens; contractions not expanded.,Function words
+function_no_ratio,Exact casefolded token 'no' count / all word tokens; contractions not expanded.,Function words
+function_it_ratio,Exact casefolded token 'it' count / all word tokens; contractions not expanded.,Function words
+function_its_ratio,Exact casefolded token 'its' count / all word tokens; contractions not expanded.,Function words
+function_this_ratio,Exact casefolded token 'this' count / all word tokens; contractions not expanded.,Function words
+function_that_ratio,Exact casefolded token 'that' count / all word tokens; contractions not expanded.,Function words
+function_these_ratio,Exact casefolded token 'these' count / all word tokens; contractions not expanded.,Function words
+function_those_ratio,Exact casefolded token 'those' count / all word tokens; contractions not expanded.,Function words
+function_i_ratio,Exact casefolded token 'i' count / all word tokens; contractions not expanded.,Function words
+function_we_ratio,Exact casefolded token 'we' count / all word tokens; contractions not expanded.,Function words
+function_you_ratio,Exact casefolded token 'you' count / all word tokens; contractions not expanded.,Function words
+function_he_ratio,Exact casefolded token 'he' count / all word tokens; contractions not expanded.,Function words
+function_she_ratio,Exact casefolded token 'she' count / all word tokens; contractions not expanded.,Function words
+function_they_ratio,Exact casefolded token 'they' count / all word tokens; contractions not expanded.,Function words
+function_my_ratio,Exact casefolded token 'my' count / all word tokens; contractions not expanded.,Function words
+function_our_ratio,Exact casefolded token 'our' count / all word tokens; contractions not expanded.,Function words
+function_your_ratio,Exact casefolded token 'your' count / all word tokens; contractions not expanded.,Function words
+function_his_ratio,Exact casefolded token 'his' count / all word tokens; contractions not expanded.,Function words
+function_her_ratio,Exact casefolded token 'her' count / all word tokens; contractions not expanded.,Function words
+function_their_ratio,Exact casefolded token 'their' count / all word tokens; contractions not expanded.,Function words

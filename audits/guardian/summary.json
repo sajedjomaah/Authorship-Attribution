@@ -1,0 +1,440 @@
+{
+  "records": 444,
+  "authors": 13,
+  "topics": 5,
+  "genres": {
+    "opinion article": 381,
+    "book review": 63
+  },
+  "topic_counts": {
+    "World": 117,
+    "Politics": 112,
+    "UK": 90,
+    "Books": 63,
+    "Society": 62
+  },
+  "empty": 0,
+  "invalid_utf8": 131,
+  "multiline": 13,
+  "truncated_nonwhitespace": 13,
+  "duplicates": {
+    "raw_sha256": {
+      "records": 6,
+      "groups": 3
+    },
+    "text_sha256": {
+      "records": 6,
+      "groups": 3
+    },
+    "normalized_sha256": {
+      "records": 7,
+      "groups": 3
+    }
+  },
+  "near_duplicate_pairs": 8,
+  "full_text_near_duplicate_pairs": 8,
+  "near_threshold": 0.8,
+  "missing_cells": 2,
+  "cells_below_5": 19,
+  "configurations": [
+    {
+      "name": "cross_topic_1",
+      "train": [
+        "Politics"
+      ],
+      "validation": [
+        "Society"
+      ],
+      "test": [
+        "UK",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 112,
+        "validation": 62,
+        "test": 207
+      }
+    },
+    {
+      "name": "cross_topic_2",
+      "train": [
+        "Politics"
+      ],
+      "validation": [
+        "UK"
+      ],
+      "test": [
+        "Society",
+        "World"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 112,
+        "validation": 90,
+        "test": 179
+      }
+    },
+    {
+      "name": "cross_topic_3",
+      "train": [
+        "Politics"
+      ],
+      "validation": [
+        "World"
+      ],
+      "test": [
+        "Society",
+        "UK"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 2,
+      "sizes": {
+        "train": 112,
+        "validation": 117,
+        "test": 152
+      }
+    },
+    {
+      "name": "cross_topic_4",
+      "train": [
+        "Society"
+      ],
+      "validation": [
+        "Politics"
+      ],
+      "test": [
+        "UK",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 62,
+        "validation": 112,
+        "test": 207
+      }
+    },
+    {
+      "name": "cross_topic_5",
+      "train": [
+        "Society"
+      ],
+      "validation": [
+        "UK"
+      ],
+      "test": [
+        "Politics",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 62,
+        "validation": 90,
+        "test": 229
+      }
+    },
+    {
+      "name": "cross_topic_6",
+      "train": [
+        "Society"
+      ],
+      "validation": [
+        "World"
+      ],
+      "test": [
+        "Politics",
+        "UK"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 62,
+        "validation": 117,
+        "test": 202
+      }
+    },
+    {
+      "name": "cross_topic_7",
+      "train": [
+        "UK"
+      ],
+      "validation": [
+        "Politics"
+      ],
+      "test": [
+        "Society",
+        "World"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 90,
+        "validation": 112,
+        "test": 179
+      }
+    },
+    {
+      "name": "cross_topic_8",
+      "train": [
+        "UK"
+      ],
+      "validation": [
+        "Society"
+      ],
+      "test": [
+        "Politics",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 90,
+        "validation": 62,
+        "test": 229
+      }
+    },
+    {
+      "name": "cross_topic_9",
+      "train": [
+        "UK"
+      ],
+      "validation": [
+        "World"
+      ],
+      "test": [
+        "Politics",
+        "Society"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 90,
+        "validation": 117,
+        "test": 174
+      }
+    },
+    {
+      "name": "cross_topic_10",
+      "train": [
+        "World"
+      ],
+      "validation": [
+        "Politics"
+      ],
+      "test": [
+        "Society",
+        "UK"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 2,
+      "sizes": {
+        "train": 117,
+        "validation": 112,
+        "test": 152
+      }
+    },
+    {
+      "name": "cross_topic_11",
+      "train": [
+        "World"
+      ],
+      "validation": [
+        "Society"
+      ],
+      "test": [
+        "Politics",
+        "UK"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 4,
+      "sizes": {
+        "train": 117,
+        "validation": 62,
+        "test": 202
+      }
+    },
+    {
+      "name": "cross_topic_12",
+      "train": [
+        "World"
+      ],
+      "validation": [
+        "UK"
+      ],
+      "test": [
+        "Politics",
+        "Society"
+      ],
+      "same_candidate_authors": true,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 117,
+        "validation": 90,
+        "test": 174
+      }
+    },
+    {
+      "name": "cross_genre_1",
+      "train": [
+        "Books"
+      ],
+      "validation": [
+        "Politics"
+      ],
+      "test": [
+        "Society",
+        "UK",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 1,
+      "sizes": {
+        "train": 63,
+        "validation": 112,
+        "test": 269
+      }
+    },
+    {
+      "name": "cross_genre_2",
+      "train": [
+        "Books"
+      ],
+      "validation": [
+        "Society"
+      ],
+      "test": [
+        "Politics",
+        "UK",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 63,
+        "validation": 62,
+        "test": 319
+      }
+    },
+    {
+      "name": "cross_genre_3",
+      "train": [
+        "Books"
+      ],
+      "validation": [
+        "UK"
+      ],
+      "test": [
+        "Politics",
+        "Society",
+        "World"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 3,
+      "sizes": {
+        "train": 63,
+        "validation": 90,
+        "test": 291
+      }
+    },
+    {
+      "name": "cross_genre_4",
+      "train": [
+        "Books"
+      ],
+      "validation": [
+        "World"
+      ],
+      "test": [
+        "Politics",
+        "Society",
+        "UK"
+      ],
+      "same_candidate_authors": false,
+      "cross_split_flagged_pairs": 1,
+      "sizes": {
+        "train": 63,
+        "validation": 117,
+        "test": 264
+      }
+    }
+  ],
+  "standard_split_blocked_groups": [],
+  "standard_split_sizes": {
+    "train": 228,
+    "test": 78,
+    "validation": 75
+  },
+  "length_statistics": {
+    "words": {
+      "count": 444.0,
+      "mean": 1036.2725225225,
+      "std": 401.2434961106,
+      "min": 7.0,
+      "5%": 459.5,
+      "25%": 819.25,
+      "50%": 1132.0,
+      "75%": 1194.0,
+      "95%": 1478.85,
+      "max": 4484.0
+    },
+    "chars": {
+      "count": 444.0,
+      "mean": 6152.7252252252,
+      "std": 2356.0338571562,
+      "min": 39.0,
+      "5%": 2674.2,
+      "25%": 4802.75,
+      "50%": 6699.5,
+      "75%": 7131.25,
+      "95%": 8777.85,
+      "max": 25810.0
+    },
+    "full_words": {
+      "count": 444.0,
+      "mean": 1051.5698198198,
+      "std": 383.7218319618,
+      "min": 102.0,
+      "5%": 509.15,
+      "25%": 823.75,
+      "50%": 1138.5,
+      "75%": 1195.0,
+      "95%": 1478.85,
+      "max": 4484.0
+    },
+    "full_chars": {
+      "count": 444.0,
+      "mean": 6244.4369369369,
+      "std": 2252.3390987768,
+      "min": 674.0,
+      "5%": 2972.8,
+      "25%": 4841.75,
+      "50%": 6751.5,
+      "75%": 7144.5,
+      "95%": 8777.85,
+      "max": 25810.0
+    }
+  },
+  "provenance": {
+    "revision": "c597cae2314ea05de6792a5a7d5f1185f639d2a0",
+    "archive_url": "https://www.dropbox.com/s/lc5mje0owl9shms/Guardian.zip?dl=1",
+    "files": {
+      "Guardian.zip": "8bb1130a697ee5943bcb6e24989aa477341a8ce1b9e057955cf010b27e8a9d06",
+      "guardian_authorship.py": "9a202dbf7fdd85a8f27e0adef45790eb40dbb462bcb27cf0a4e6c772d1354a4d",
+      "hf_api.json": "dcd9670fe13d359e9fba9430620d588dcc410ab92c5df6fef464d93f57709ee6",
+      "README.md": "cfd2994960bcdf9a12eb0385b0918cff34cd9e1a7306a078d576ae609b1d2d79"
+    },
+    "executed_utc": "2026-11-12T15:35:30.636672+00:00"
+  },
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.1",
+    "requests": "2.32.3"
+  }
+}

@@ -1,0 +1,9 @@
+left,right,jaccard,containment,common_shingles,same_author,same_topic
+Guardian/Guardian_original/Politics/hugoyoung/005.txt,Guardian/Guardian_original/Society/hugoyoung/005.txt,0.9571544058205336,0.9785123966942149,1184,True,False
+Guardian/Guardian_original/Society/maryriddell/004.txt,Guardian/Guardian_original/Society/maryriddell/005.txt,1.0,1.0,1219,True,True
+Guardian/Guardian_original/Society/simonhoggart/004.txt,Guardian/Guardian_original/Society/simonhoggart/005.txt,1.0,1.0,595,True,True
+Guardian/Guardian_original/Society/simonhoggart/004.txt,Guardian/Guardian_original/UK/simonhoggart/003.txt,1.0,1.0,595,True,False
+Guardian/Guardian_original/Society/simonhoggart/005.txt,Guardian/Guardian_original/UK/simonhoggart/003.txt,1.0,1.0,595,True,False
+Guardian/Guardian_original/Society/zoewilliams/003.txt,Guardian/Guardian_original/Society/zoewilliams/005.txt,1.0,1.0,651,True,True
+Guardian/Guardian_original/UK/catherinebennett/005.txt,Guardian/Guardian_original/World/catherinebennett/003.txt,0.4219345011424219,1.0,554,True,False
+Guardian/Guardian_original/UK/nickcohen/004.txt,Guardian/Guardian_original/UK/nickcohen/005.txt,0.9793741109530584,0.9899352983465133,1377,True,True

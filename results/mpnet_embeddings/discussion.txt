@@ -1,0 +1,19 @@
+Design: Phase 5B is an exploratory follow-up chosen after observing MiniLM test results. It is neither preregistered nor an independent confirmation. Original MiniLM results are preserved and reported.
+
+Observed A: MPNet accuracy=0.3211, macro-F1=0.3017; validation selected C=10.0. MiniLM accuracy=0.3394, macro-F1=0.3239. MPNet-minus-MiniLM differences: -1.83 accuracy percentage points, -0.0222 macro-F1. MPNet-minus-stylometry differences: -42.20 accuracy points, -0.4275 macro-F1. Highest observed test macro-F1 among the four representations: Stylometry.
+
+Observed MPNet author variation in A: high F1 among simonhoggart (0.533, n=5), zoewilliams (0.500, n=10), hugoyoung (0.476, n=9); low among royhattersley (0.000, n=3), martinkettle (0.125, n=10), maryriddell (0.125, n=8).
+
+Observed B: MPNet accuracy=0.2936, macro-F1=0.2708; validation selected C=10.0. MiniLM accuracy=0.3853, macro-F1=0.3667. MPNet-minus-MiniLM differences: -9.17 accuracy percentage points, -0.0960 macro-F1. MPNet-minus-stylometry differences: -39.45 accuracy points, -0.3970 macro-F1. Highest observed test macro-F1 among the four representations: Stylometry.
+
+Observed MPNet author variation in B: high F1 among jonathanfreedland (0.519, n=10), peterpreston (0.500, n=9), catherinebennett (0.429, n=8); low among pollytoynbee (0.000, n=9), royhattersley (0.000, n=3), hugoyoung (0.100, n=9).
+
+Observed TF-IDF: B-minus-A accuracy=+0.0092, macro-F1=+0.0087.
+
+Observed Stylometry: B-minus-A accuracy=-0.0550, macro-F1=-0.0615.
+
+Observed MiniLM embeddings: B-minus-A accuracy=+0.0459, macro-F1=+0.0429.
+
+Observed MPNet embeddings: B-minus-A accuracy=-0.0275, macro-F1=-0.0309.
+
+Interpretation: any MPNet gain would show that the original numeric performance is not universal across these two encoders, but two tested sentence-embedding models cannot characterize Transformers in general. Compare the remaining measured gap to stylometry rather than assuming a larger model captures author style. Model size, pretrained objectives and model-specific tokenization/chunk limits change together, so differences do not isolate one cause. Hypothesis: semantics, entities and quotations may affect sentence embeddings' topic transfer. A/B content differences, shared pools, 97 training articles for 13 imbalanced authors, test supports as low as three, a single random A split, and unknown temporal/editorial/pretraining exposure limit inference. The 768-dimensional classifier can overfit sparse training data. Chunk means lose structure and long-range attention. No post-MPNet-test tuning or fine-tuning was performed, and causal topic dependence, style specificity and significance are not established.

@@ -1,0 +1,4 @@
+split_A,test,train,validation
+test,49,34,26
+train,35,34,28
+validation,25,29,24

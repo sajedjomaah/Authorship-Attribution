@@ -1,0 +1,24 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "embedding_dimension": 384,
+  "implementation": "Hugging Face AutoModel + model-card masked mean pooling",
+  "max_sequence_length": 256,
+  "special_tokens_per_chunk": 2,
+  "content_token_limit": 254,
+  "chunk_overlap": 0,
+  "chunk_pooling": "attention-mask mean including special tokens, then L2 normalization",
+  "document_pooling": "article-token-count-weighted mean of normalized chunks, then L2 normalization",
+  "truncation": false,
+  "encoder_frozen": true,
+  "dtype": "float32",
+  "device": "cpu",
+  "preprocessing_version": "05-v1",
+  "extractor_sha256": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+  "versions": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.1",
+    "numpy": "2.1.3"
+  }
+}

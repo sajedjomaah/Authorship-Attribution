@@ -1,0 +1,70 @@
+{
+  "model_name": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "embedding_dimension": 768,
+  "implementation": "Hugging Face AutoModel + model-card masked mean pooling; MPNet token-type adapter",
+  "tokenizer_class": "MPNetTokenizerFast",
+  "tokenizer_configuration": {
+    "do_lower_case": true,
+    "bos_token": "<s>",
+    "eos_token": "</s>",
+    "sep_token": "</s>",
+    "cls_token": "<s>",
+    "unk_token": "[UNK]",
+    "pad_token": "<pad>",
+    "mask_token": "<mask>",
+    "tokenize_chinese_chars": true,
+    "strip_accents": null,
+    "model_max_length": 512,
+    "special_tokens_map_file": null,
+    "name_or_path": "microsoft/mpnet-base",
+    "tokenizer_class": "MPNetTokenizer"
+  },
+  "tokenizer_special_tokens": {
+    "bos_token": "<s>",
+    "eos_token": "</s>",
+    "unk_token": "[UNK]",
+    "sep_token": "</s>",
+    "pad_token": "<pad>",
+    "cls_token": "<s>",
+    "mask_token": "<mask>"
+  },
+  "backbone_max_position_embeddings": 514,
+  "backbone_nonpadding_position_capacity": 512,
+  "sentence_configuration": {
+    "max_seq_length": 384,
+    "do_lower_case": false
+  },
+  "model_artifact_sha256": {
+    "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+    "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+    "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+    "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+    "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+    "sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+    "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56",
+    "README.md": "89a1a9c3290fe58e76c939b578c48a14331dc7bfcaaf5a53102adb183da6f96a"
+  },
+  "max_sequence_length": 384,
+  "special_tokens_per_chunk": 2,
+  "content_token_limit": 382,
+  "chunk_overlap": 0,
+  "chunk_pooling": "attention-mask mean including special tokens, then L2 normalization",
+  "document_pooling": "article-token-count-weighted mean of normalized chunks, then L2 normalization",
+  "truncation": false,
+  "encoder_frozen": true,
+  "dtype": "float32",
+  "device": "cpu",
+  "preprocessing_version": "05b-v1",
+  "shared_extractor_sha256": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+  "adapter_sha256": "5d85bf6d0d2117719f7be7cbb12c5490b22086f282af44555a55e5f8b865d407",
+  "versions": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.1",
+    "numpy": "2.1.3"
+  }
+}

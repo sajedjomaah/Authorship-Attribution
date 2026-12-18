@@ -1,0 +1,6 @@
+byte_hex,count,cp1252_codepoint
+85,8,U+2026
+96,79,U+2013
+A3,265,U+00A3
+AD,1,U+00AD
+B7,4,U+00B7

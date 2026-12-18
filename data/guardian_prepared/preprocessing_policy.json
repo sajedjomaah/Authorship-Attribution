@@ -1,0 +1,16 @@
+{
+  "version": "02-v1",
+  "text_recovery": "strict UTF-8, else strict CP1252; full file; CRLF/CR to LF only",
+  "source_character_policy": "quarantine controls other than newline/tab, and U+FFFD; never infer missing characters",
+  "duplicate_detection": "NFKC/casefold/whitespace hashes; word 5-shingle Jaccard >=0.80 or containment >=0.90 with >=50 common shingles",
+  "duplicate_policy": "confirmed same-topic: first eligible lexical path; cross-topic or unresolved group: quarantine whole group",
+  "eligible_authors": "at least 3 documents in each of Politics, UK, World after cleaning",
+  "experiment_B": {
+    "train": "Politics",
+    "validation": "UK",
+    "test": "World"
+  },
+  "experiment_A": "author-stratified random permutation, seed 42; exact per-author B split quotas",
+  "primary_pool": "same eligible Politics/UK/World documents for A and B; Society diagnostic only; Books excluded",
+  "normalization_warning": "duplicate normalization is not applied to model-facing text"
+}

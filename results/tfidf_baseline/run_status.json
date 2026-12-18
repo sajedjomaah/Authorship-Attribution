@@ -1,0 +1,103 @@
+{
+  "status": "completed",
+  "timestamp_utc": "2026-11-13T15:21:24.839784+00:00",
+  "permission_reference": "",
+  "rights_holder_permission_confirmed": false,
+  "execution_reference": "User instruction to finish the technical Phase 3 run after acknowledging documented uncertainty.",
+  "restriction_sources": [
+    "audits/guardian/AUDIT_REPORT.md",
+    "data/guardian_prepared/PROTOCOL.md"
+  ],
+  "licensing_review": {
+    "path": "results/tfidf_baseline/licensing_review.md",
+    "review_date": "2026-11-13",
+    "decision": "training_permission_not_established",
+    "sha256": "1a0f296b157f0f68bec6cc35cc38457e2cda8e6a8d64b96930efcbfefd8c1ce4"
+  },
+  "matrix_dimensions": {
+    "A": {
+      "train": [
+        97,
+        5863
+      ],
+      "validation": [
+        78,
+        5863
+      ],
+      "test": [
+        109,
+        5863
+      ]
+    },
+    "B": {
+      "train": [
+        97,
+        5715
+      ],
+      "validation": [
+        78,
+        5715
+      ],
+      "test": [
+        109,
+        5715
+      ]
+    }
+  },
+  "tfidf_config": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "lowercase": true,
+    "stop_words": null,
+    "min_df": 2,
+    "max_df": 1.0,
+    "sublinear_tf": true,
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "logistic_regression_config": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "tol": 0.0001
+  },
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection": "validation macro-F1, then accuracy, then smaller C",
+  "selected_C": {
+    "A": 10.0,
+    "B": 10.0
+  },
+  "versions": {
+    "python": "3.11.4",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.1"
+  },
+  "input_sha256": {
+    "data\\guardian_prepared\\local\\primary_document_pool.jsonl": "5b482ae667ccb6342a11311cd53419633ced86c33c3e5b3987e9a49d55ac7b3d",
+    "data\\guardian_prepared\\manifests\\experiment_A.csv": "57a2b03f6bddfc0b49e9528fc2d827528c8adffc54dea8f029bc39001d0e5f6b",
+    "data\\guardian_prepared\\manifests\\experiment_B.csv": "bb62be1e33ac8e94aff373bdced092db53381616648000308e3874ab0a9eaa7d"
+  },
+  "split_sizes": {
+    "A": {
+      "Train": 97,
+      "Validation": 78,
+      "Test": 109
+    },
+    "B": {
+      "Train": 97,
+      "Validation": 78,
+      "Test": 109
+    }
+  },
+  "notebook_sha256": "cc0769b1bb4c22df17365fbdef348f9844553523059e3d722b6fbb7e6a3089fb"
+}

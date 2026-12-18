@@ -1,0 +1,14 @@
+author,Politics,UK,World,minimum_support,eligible_min3,eligible_min5_sensitivity
+catherinebennett,10,9,8,8,True,True
+georgemonbiot,6,3,9,3,True,False
+hugoyoung,7,5,9,5,True,True
+jonathanfreedland,8,10,10,8,True,True
+martinkettle,5,3,10,3,True,False
+maryriddell,5,8,8,5,True,True
+nickcohen,8,4,9,4,True,False
+peterpreston,10,9,9,9,True,True
+pollytoynbee,8,5,9,5,True,True
+royhattersley,8,7,3,3,True,False
+simonhoggart,8,5,5,5,True,True
+willhutton,10,4,10,4,True,False
+zoewilliams,4,6,10,4,True,False

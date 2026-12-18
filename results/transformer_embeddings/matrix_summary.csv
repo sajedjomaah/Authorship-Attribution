@@ -1,0 +1,7 @@
+Experiment,Split,Rows,Features
+A,train,97,384
+A,validation,78,384
+A,test,109,384
+B,train,97,384
+B,validation,78,384
+B,test,109,384

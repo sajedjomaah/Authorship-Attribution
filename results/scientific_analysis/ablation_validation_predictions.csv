@@ -1,0 +1,937 @@
+Experiment,Removed_group,record_id,author,predicted_author
+A,Punctuation,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,simonhoggart
+A,Punctuation,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Punctuation,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,hugoyoung
+A,Punctuation,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,simonhoggart
+A,Punctuation,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,martinkettle
+A,Punctuation,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,martinkettle
+A,Punctuation,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Punctuation,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Punctuation,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Punctuation,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,nickcohen
+A,Punctuation,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,catherinebennett
+A,Punctuation,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Punctuation,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Punctuation,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,georgemonbiot
+A,Punctuation,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,royhattersley
+A,Punctuation,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Punctuation,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,willhutton
+A,Punctuation,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+A,Punctuation,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,royhattersley
+A,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,martinkettle
+A,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,georgemonbiot
+A,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,peterpreston
+A,Punctuation,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,maryriddell
+A,Punctuation,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+A,Punctuation,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Punctuation,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Punctuation,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Punctuation,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Punctuation,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Punctuation,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Punctuation,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,willhutton
+A,Punctuation,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,catherinebennett
+A,Punctuation,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,willhutton
+A,Punctuation,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,willhutton
+A,Punctuation,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,maryriddell
+A,Punctuation,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,jonathanfreedland
+A,Punctuation,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Punctuation,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Punctuation,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Punctuation,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Punctuation,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Punctuation,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Punctuation,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,hugoyoung
+A,Punctuation,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Punctuation,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,catherinebennett
+A,Punctuation,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+A,Function words,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,simonhoggart
+A,Function words,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Function words,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,pollytoynbee
+A,Function words,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Function words,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,hugoyoung
+A,Function words,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,georgemonbiot
+A,Function words,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Function words,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Function words,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Function words,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,maryriddell
+A,Function words,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,royhattersley
+A,Function words,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Function words,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Function words,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,royhattersley
+A,Function words,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,hugoyoung
+A,Function words,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,pollytoynbee
+A,Function words,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,royhattersley
+A,Function words,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,nickcohen
+A,Function words,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Function words,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Function words,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,willhutton
+A,Function words,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Function words,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,maryriddell
+A,Function words,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Function words,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+A,Function words,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,georgemonbiot
+A,Function words,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,pollytoynbee
+A,Function words,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,hugoyoung
+A,Function words,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+A,Function words,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,maryriddell
+A,Function words,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Function words,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Function words,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Function words,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Function words,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Function words,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+A,Function words,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Function words,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Function words,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Function words,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,royhattersley
+A,Function words,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,pollytoynbee
+A,Function words,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Function words,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,royhattersley
+A,Function words,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,nickcohen
+A,Function words,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,royhattersley
+A,Function words,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,hugoyoung
+A,Function words,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,hugoyoung
+A,Function words,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,nickcohen
+A,Function words,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,maryriddell
+A,Function words,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Function words,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Function words,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Function words,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Function words,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Function words,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Function words,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,peterpreston
+A,Function words,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Function words,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Function words,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+A,Sentence length,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,hugoyoung
+A,Sentence length,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Sentence length,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,hugoyoung
+A,Sentence length,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,hugoyoung
+A,Sentence length,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,martinkettle
+A,Sentence length,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Sentence length,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Sentence length,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Sentence length,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,nickcohen
+A,Sentence length,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,nickcohen
+A,Sentence length,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Sentence length,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Sentence length,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,willhutton
+A,Sentence length,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,royhattersley
+A,Sentence length,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Sentence length,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,willhutton
+A,Sentence length,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+A,Sentence length,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+A,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,martinkettle
+A,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,georgemonbiot
+A,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+A,Sentence length,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+A,Sentence length,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+A,Sentence length,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Sentence length,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Sentence length,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Sentence length,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+A,Sentence length,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,catherinebennett
+A,Sentence length,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Sentence length,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Sentence length,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,willhutton
+A,Sentence length,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,hugoyoung
+A,Sentence length,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,jonathanfreedland
+A,Sentence length,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,willhutton
+A,Sentence length,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,maryriddell
+A,Sentence length,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,maryriddell
+A,Sentence length,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,nickcohen
+A,Sentence length,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Sentence length,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Sentence length,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Sentence length,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Sentence length,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Sentence length,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Sentence length,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,hugoyoung
+A,Sentence length,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Sentence length,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Sentence length,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+A,Word length,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,hugoyoung
+A,Word length,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Word length,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,hugoyoung
+A,Word length,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Word length,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,hugoyoung
+A,Word length,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,georgemonbiot
+A,Word length,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Word length,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,nickcohen
+A,Word length,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+A,Word length,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Word length,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Word length,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,pollytoynbee
+A,Word length,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,nickcohen
+A,Word length,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Word length,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Word length,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,willhutton
+A,Word length,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,royhattersley
+A,Word length,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Word length,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+A,Word length,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+A,Word length,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,royhattersley
+A,Word length,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,martinkettle
+A,Word length,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,georgemonbiot
+A,Word length,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+A,Word length,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+A,Word length,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Word length,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Word length,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Word length,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+A,Word length,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,catherinebennett
+A,Word length,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Word length,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Word length,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,willhutton
+A,Word length,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Word length,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,hugoyoung
+A,Word length,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,willhutton
+A,Word length,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,maryriddell
+A,Word length,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,nickcohen
+A,Word length,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,maryriddell
+A,Word length,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Word length,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Word length,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Word length,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Word length,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Word length,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Word length,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,hugoyoung
+A,Word length,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Word length,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Word length,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,georgemonbiot
+A,Vocabulary richness,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Vocabulary richness,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,nickcohen
+A,Vocabulary richness,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,nickcohen
+A,Vocabulary richness,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Vocabulary richness,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Vocabulary richness,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+A,Vocabulary richness,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+A,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Vocabulary richness,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+A,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Vocabulary richness,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Vocabulary richness,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Vocabulary richness,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,jonathanfreedland
+A,Vocabulary richness,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,maryriddell
+A,Vocabulary richness,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,nickcohen
+A,Vocabulary richness,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Vocabulary richness,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Vocabulary richness,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Vocabulary richness,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Vocabulary richness,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Vocabulary richness,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,hugoyoung
+A,Vocabulary richness,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Vocabulary richness,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,zoewilliams
+A,Vocabulary richness,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/Politics/catherinebennett/001.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/Politics/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/Politics/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/Politics/catherinebennett/010.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/Politics/hugoyoung/001.txt,hugoyoung,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/Politics/hugoyoung/007.txt,hugoyoung,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/Politics/hugoyoung/008.txt,hugoyoung,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/Politics/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/Politics/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/Politics/martinkettle/001.txt,martinkettle,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/Politics/martinkettle/007.txt,martinkettle,georgemonbiot
+A,Other character/token ratios,Guardian/Guardian_original/Politics/maryriddell/003.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/Politics/nickcohen/003.txt,nickcohen,nickcohen
+A,Other character/token ratios,Guardian/Guardian_original/Politics/nickcohen/010.txt,nickcohen,nickcohen
+A,Other character/token ratios,Guardian/Guardian_original/Politics/peterpreston/002.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/Politics/peterpreston/009.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/Politics/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/Politics/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/Politics/pollytoynbee/006.txt,pollytoynbee,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/Politics/pollytoynbee/010.txt,pollytoynbee,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/Politics/royhattersley/002.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/Politics/royhattersley/003.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,nickcohen
+A,Other character/token ratios,Guardian/Guardian_original/Politics/royhattersley/009.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/Politics/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Other character/token ratios,Guardian/Guardian_original/Politics/simonhoggart/009.txt,simonhoggart,simonhoggart
+A,Other character/token ratios,Guardian/Guardian_original/Politics/willhutton/010.txt,willhutton,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+A,Other character/token ratios,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,georgemonbiot
+A,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+A,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+A,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+A,Other character/token ratios,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/World/catherinebennett/004.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/World/catherinebennett/007.txt,catherinebennett,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/World/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+A,Other character/token ratios,Guardian/Guardian_original/World/hugoyoung/002.txt,hugoyoung,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/World/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/World/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/World/martinkettle/010.txt,martinkettle,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/World/maryriddell/002.txt,maryriddell,jonathanfreedland
+A,Other character/token ratios,Guardian/Guardian_original/World/maryriddell/006.txt,maryriddell,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/World/maryriddell/007.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/World/maryriddell/010.txt,maryriddell,maryriddell
+A,Other character/token ratios,Guardian/Guardian_original/World/nickcohen/005.txt,nickcohen,nickcohen
+A,Other character/token ratios,Guardian/Guardian_original/World/peterpreston/001.txt,peterpreston,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/World/peterpreston/002.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/World/peterpreston/005.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/World/peterpreston/007.txt,peterpreston,peterpreston
+A,Other character/token ratios,Guardian/Guardian_original/World/pollytoynbee/007.txt,pollytoynbee,pollytoynbee
+A,Other character/token ratios,Guardian/Guardian_original/World/simonhoggart/003.txt,simonhoggart,simonhoggart
+A,Other character/token ratios,Guardian/Guardian_original/World/simonhoggart/005.txt,simonhoggart,simonhoggart
+A,Other character/token ratios,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/World/willhutton/010.txt,willhutton,willhutton
+A,Other character/token ratios,Guardian/Guardian_original/World/zoewilliams/001.txt,zoewilliams,hugoyoung
+A,Other character/token ratios,Guardian/Guardian_original/World/zoewilliams/004.txt,zoewilliams,zoewilliams
+A,Other character/token ratios,Guardian/Guardian_original/World/zoewilliams/005.txt,zoewilliams,catherinebennett
+A,Other character/token ratios,Guardian/Guardian_original/World/zoewilliams/010.txt,zoewilliams,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,simonhoggart
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,martinkettle
+B,Punctuation,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Punctuation,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+B,Punctuation,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,georgemonbiot
+B,Punctuation,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,georgemonbiot
+B,Punctuation,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,georgemonbiot
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Punctuation,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Punctuation,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,nickcohen
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,hugoyoung
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,royhattersley
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Punctuation,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Punctuation,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Punctuation,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,royhattersley
+B,Punctuation,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,simonhoggart
+B,Punctuation,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,simonhoggart
+B,Punctuation,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,pollytoynbee
+B,Punctuation,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Punctuation,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,catherinebennett
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,willhutton
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Punctuation,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,peterpreston
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,peterpreston
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,maryriddell
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Function words,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,georgemonbiot
+B,Function words,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,martinkettle
+B,Function words,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Function words,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,martinkettle
+B,Function words,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,martinkettle
+B,Function words,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+B,Function words,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Function words,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Function words,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,maryriddell
+B,Function words,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Function words,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Function words,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Function words,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Function words,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Function words,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Function words,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,hugoyoung
+B,Function words,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Function words,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,pollytoynbee
+B,Function words,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,royhattersley
+B,Function words,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Function words,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Function words,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,jonathanfreedland
+B,Function words,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,nickcohen
+B,Function words,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,nickcohen
+B,Function words,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,willhutton
+B,Function words,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,willhutton
+B,Function words,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Function words,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,zoewilliams
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,zoewilliams
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Function words,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,zoewilliams
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,martinkettle
+B,Sentence length,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Sentence length,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Sentence length,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,georgemonbiot
+B,Sentence length,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,georgemonbiot
+B,Sentence length,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,georgemonbiot
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,hugoyoung
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+B,Sentence length,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Sentence length,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,hugoyoung
+B,Sentence length,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,hugoyoung
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,hugoyoung
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Sentence length,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,martinkettle
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Sentence length,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Sentence length,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Sentence length,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,royhattersley
+B,Sentence length,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,simonhoggart
+B,Sentence length,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,nickcohen
+B,Sentence length,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,catherinebennett
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,peterpreston
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Sentence length,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,peterpreston
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,peterpreston
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,georgemonbiot
+B,Word length,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Word length,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+B,Word length,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Word length,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,georgemonbiot
+B,Word length,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,georgemonbiot
+B,Word length,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,georgemonbiot
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,hugoyoung
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,willhutton
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+B,Word length,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Word length,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,hugoyoung
+B,Word length,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,hugoyoung
+B,Word length,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,hugoyoung
+B,Word length,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Word length,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Word length,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+B,Word length,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Word length,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Word length,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,peterpreston
+B,Word length,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Word length,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Word length,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,willhutton
+B,Word length,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Word length,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Word length,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,royhattersley
+B,Word length,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,simonhoggart
+B,Word length,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,nickcohen
+B,Word length,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,willhutton
+B,Word length,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,willhutton
+B,Word length,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Word length,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,catherinebennett
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,willhutton
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Word length,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,martinkettle
+B,Vocabulary richness,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Vocabulary richness,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,georgemonbiot
+B,Vocabulary richness,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+B,Vocabulary richness,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Vocabulary richness,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,hugoyoung
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Vocabulary richness,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Vocabulary richness,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+B,Vocabulary richness,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Vocabulary richness,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,martinkettle
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,martinkettle
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,royhattersley
+B,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,simonhoggart
+B,Vocabulary richness,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,nickcohen
+B,Vocabulary richness,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,catherinebennett
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,willhutton
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Vocabulary richness,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/001.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/002.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/003.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/004.txt,catherinebennett,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/006.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/007.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/008.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/009.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/catherinebennett/010.txt,catherinebennett,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/georgemonbiot/001.txt,georgemonbiot,martinkettle
+B,Other character/token ratios,Guardian/Guardian_original/UK/georgemonbiot/002.txt,georgemonbiot,georgemonbiot
+B,Other character/token ratios,Guardian/Guardian_original/UK/georgemonbiot/003.txt,georgemonbiot,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/004.txt,hugoyoung,hugoyoung
+B,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/005.txt,hugoyoung,georgemonbiot
+B,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/006.txt,hugoyoung,georgemonbiot
+B,Other character/token ratios,Guardian/Guardian_original/UK/hugoyoung/007.txt,hugoyoung,georgemonbiot
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/001.txt,jonathanfreedland,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/002.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/003.txt,jonathanfreedland,hugoyoung
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/004.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/005.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/006.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/007.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/008.txt,jonathanfreedland,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/009.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/jonathanfreedland/010.txt,jonathanfreedland,jonathanfreedland
+B,Other character/token ratios,Guardian/Guardian_original/UK/martinkettle/001.txt,martinkettle,martinkettle
+B,Other character/token ratios,Guardian/Guardian_original/UK/martinkettle/002.txt,martinkettle,hugoyoung
+B,Other character/token ratios,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,hugoyoung
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/001.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/002.txt,maryriddell,hugoyoung
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/003.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/004.txt,maryriddell,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/005.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/006.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/007.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/maryriddell/009.txt,maryriddell,maryriddell
+B,Other character/token ratios,Guardian/Guardian_original/UK/nickcohen/001.txt,nickcohen,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/nickcohen/003.txt,nickcohen,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/nickcohen/004.txt,nickcohen,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/nickcohen/006.txt,nickcohen,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/001.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/002.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/004.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/005.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/006.txt,peterpreston,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/008.txt,peterpreston,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/009.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/peterpreston/010.txt,peterpreston,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/pollytoynbee/001.txt,pollytoynbee,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/pollytoynbee/002.txt,pollytoynbee,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/pollytoynbee/003.txt,pollytoynbee,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/pollytoynbee/004.txt,pollytoynbee,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/pollytoynbee/005.txt,pollytoynbee,pollytoynbee
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/001.txt,royhattersley,royhattersley
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/002.txt,royhattersley,royhattersley
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/003.txt,royhattersley,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/005.txt,royhattersley,royhattersley
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/006.txt,royhattersley,martinkettle
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/008.txt,royhattersley,royhattersley
+B,Other character/token ratios,Guardian/Guardian_original/UK/royhattersley/010.txt,royhattersley,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/001.txt,simonhoggart,zoewilliams
+B,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/002.txt,simonhoggart,simonhoggart
+B,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/004.txt,simonhoggart,royhattersley
+B,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/005.txt,simonhoggart,simonhoggart
+B,Other character/token ratios,Guardian/Guardian_original/UK/simonhoggart/006.txt,simonhoggart,nickcohen
+B,Other character/token ratios,Guardian/Guardian_original/UK/willhutton/001.txt,willhutton,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/willhutton/003.txt,willhutton,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/willhutton/004.txt,willhutton,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/willhutton/005.txt,willhutton,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/001.txt,zoewilliams,catherinebennett
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/002.txt,zoewilliams,peterpreston
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/003.txt,zoewilliams,zoewilliams
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/004.txt,zoewilliams,willhutton
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/005.txt,zoewilliams,zoewilliams
+B,Other character/token ratios,Guardian/Guardian_original/UK/zoewilliams/006.txt,zoewilliams,peterpreston

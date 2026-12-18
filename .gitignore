@@ -1,0 +1,42 @@
+# Article text and original corpus snapshots: redistribution rights are unresolved.
+/audits/guardian/source/
+/data/guardian_prepared/local/
+
+# Downloaded encoders and reproducible embedding caches.
+/models/
+/results/transformer_embeddings/cache/
+/results/mpnet_embeddings/cache/
+
+# Local Python environments, report-only dependencies and bytecode.
+/.venv_transformer/
+/.venv/
+/venv/
+**/.deps/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Redundant page renders; final figures and contact sheets are included.
+/reports/final/qa/previews/
+
+# Local IDE, credential and operating-system files.
+/.vscode/
+/.idea/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
