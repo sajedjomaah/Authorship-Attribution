@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    "guardian_A: all six saved models verified against published predictions",
+    "guardian_A: live tfidf custom-input top-three scores and measurements verified",
+    "guardian_A: live stylometry custom-input top-three scores and measurements verified",
+    "guardian_B: all six saved models verified against published predictions",
+    "guardian_B: live tfidf custom-input top-three scores and measurements verified",
+    "guardian_B: live stylometry custom-input top-three scores and measurements verified",
+    "reuters: all six saved models verified against published predictions",
+    "reuters: live tfidf custom-input top-three scores and measurements verified",
+    "reuters: live stylometry custom-input top-three scores and measurements verified",
+    "Saved representation comparison rendered",
+    "Actual Windows launcher: loopback HTTP health passed",
+    "Actual Windows fallback: six saved predictions passed",
+    "Documented manual launch: loopback HTTP health passed"
+  ],
+  "official_training_executed": false,
+  "article_bodies_exported": false,
+  "elapsed_seconds": 13.580190500011668
+}

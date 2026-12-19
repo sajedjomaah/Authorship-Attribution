@@ -11,7 +11,7 @@
   "sources": {
     "results/guardian_authorid_v1/six_configuration_comparison.csv": "fd6eaea0e30604d9a51ea519a3528b80ff0a02234f25f5c897ac020d95c98c7f",
     "results/guardian_authorid_v1/science/3A/comparison.csv": "7dd1b5e93af5f3e20ae4295ab748256e294d17cc28a76a292baa72cc58962aa6",
-    "results/guardian_authorid_v1/science/3B/learning_curve_runs.csv": "21fd6a4fb654f6730bc91aed750fac668b1cc92c30c3a3bf9f636f08b39796db",
+    "results/scientific_analysis_phase3/3B/learning_curve_runs.csv": "21fd6a4fb654f6730bc91aed750fac668b1cc92c30c3a3bf9f636f08b39796db",
     "results/guardian_authorid_v1/science/3C/reuters_ablation_validation.csv": "9b58cbd3e31f547f09e2ef608b7edecaad60261a48d4fb9cf275bb59fe275483",
     "results/guardian_authorid_v1/science/3C/group_variance.csv": "660c38a3015dca2faabeffdd2f628dc38a8fae70cd143a3dac0e4574f23dd6aa",
     "results/guardian_authorid_v1/science/3D/topic_results.csv": "b4a6d4e1577449671c26722b3909f5a72ffc2143e4a8d99ed14ff569c77f99fa",

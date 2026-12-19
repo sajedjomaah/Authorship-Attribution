@@ -1,0 +1,52 @@
+{
+  "test_methods_run": 65,
+  "successful_methods": 58,
+  "skipped_methods": 7,
+  "skip_records": 8,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "test_demo.DemoTests.test_classical_live_predictions_match_preserved_examples",
+      "method": "test_demo.DemoTests.test_classical_live_predictions_match_preserved_examples",
+      "reason": "Live integration requires separately obtained authorized local pools."
+    },
+    {
+      "test": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction (method='transformer_embeddings')",
+      "method": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction",
+      "reason": "Local embedding caches are not available; no inference is performed."
+    },
+    {
+      "test": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction (method='mpnet_embeddings')",
+      "method": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction",
+      "reason": "Local embedding caches are not available; no inference is performed."
+    },
+    {
+      "test": "test_minilm_finetuning.MiniLMTests.test_fixed_protocols_labels_and_no_official_test_in_development",
+      "method": "test_minilm_finetuning.MiniLMTests.test_fixed_protocols_labels_and_no_official_test_in_development",
+      "reason": "Authorized local pool/cache absent in publication view"
+    },
+    {
+      "test": "test_phase3_science.ScientificTests.test_mask_determinism_punctuation_numbers_and_auxiliaries",
+      "method": "test_phase3_science.ScientificTests.test_mask_determinism_punctuation_numbers_and_auxiliaries",
+      "reason": "POS masking requires separately acquired NLTK tagger and Punkt resources."
+    },
+    {
+      "test": "test_phase3_science.ScientificTests.test_preserved_style_groups_with_original_denominators",
+      "method": "test_phase3_science.ScientificTests.test_preserved_style_groups_with_original_denominators",
+      "reason": "POS masking requires separately acquired NLTK tagger and Punkt resources."
+    },
+    {
+      "test": "test_regression.SavedArtifactTests.test_prepared_data_and_all_saved_features",
+      "method": "test_regression.SavedArtifactTests.test_prepared_data_and_all_saved_features",
+      "reason": "Authorized local article pool is not available."
+    },
+    {
+      "test": "test_reuters_neural.ReutersNeuralTests.test_cache_identity_and_norm_and_reject_changed_text",
+      "method": "test_reuters_neural.ReutersNeuralTests.test_cache_identity_and_norm_and_reject_changed_text",
+      "reason": "Authorized local pool/cache absent in publication view"
+    }
+  ],
+  "status": "passed",
+  "accounting": "Successful methods reported by addSuccess; subtest skips count as events and their parent as a skipped method."
+}

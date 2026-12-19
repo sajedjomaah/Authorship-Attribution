@@ -1,12 +1,17 @@
-﻿"""Build a reviewable corrected-data candidate;never fit or evaluate any model."""
+"""Build a reviewable corrected-data candidate;never fit or evaluate any model."""
 from pathlib import Path
 import json,hashlib,re,sys,shutil
 import pandas as pd
-ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT))
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[3])
+parser.add_argument('--output',type=Path,required=True,help='Fresh separate corrected-data directory; never overwritten.')
+args=parser.parse_args()
+ROOT=args.root.resolve();sys.path.insert(0,str(ROOT))
 from src.guardian_preparation import normalize
 from src.guardian_audit import shingle_pairs
 from src.experiment_data import load_prepared_files,attach_texts
-OUT=ROOT/'data/guardian_prepared_authorid_v1';AUDIT=ROOT/'verification/guardian_correction'
+OUT=args.output.resolve();AUDIT=ROOT/'verification/guardian_correction'
 if OUT.exists():raise FileExistsError('Preserve the existing candidate;do not silently rebuild over it.')
 for name in ['local','manifests','diagnostics']:(OUT/name).mkdir(parents=True,exist_ok=True)
 (OUT/'.gitignore').write_text('/local/\n',encoding='utf-8')

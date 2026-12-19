@@ -210,7 +210,7 @@ class MiniLMTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 model(mode)(cached)
 
-    @unittest.skipUnless((ROOT/'data/guardian_prepared/local/primary_document_pool.jsonl').is_file(), "Authorized local pool/cache absent in publication view")
+    @unittest.skipUnless(all((ROOT/f'data/{d}/local/primary_document_pool.jsonl').is_file() for d in ['guardian_prepared','reuters_prepared']), "Authorized local pool/cache absent in publication view")
     def test_fixed_protocols_labels_and_no_official_test_in_development(self):
         for protocol, counts in [("guardian_A", (97, 78, 109)), ("guardian_B", (97, 78, 109)), ("reuters", (503, 130, 636))]:
             development, labels, _ = load_protocol(ROOT, protocol)

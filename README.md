@@ -6,6 +6,8 @@ We compare six configurations on Guardian and Reuters: TF-IDF + LR, 93-feature s
 
 ## Start here
 
+- [Standalone quick-start and corrected replay](docs/REPRODUCTION.md): no private Git metadata; training is explicit and isolated.
+
 - [Final deliverables index](deliverables/corrected/README.md): public ten-slide presentation and demonstration guide. Personal preparation materials are excluded.
 - **Live demonstration:** double-click [demo/Launch_Demo.cmd](demo/Launch_Demo.cmd). It opens a local CPU Streamlit dashboard. [Demo guide](deliverables/corrected/demonstration_guide.md).
 - [Official six-configuration results](results/guardian_authorid_v1/six_configuration_comparison.csv).
@@ -117,7 +119,7 @@ configs/                   frozen experiment protocols
 notebooks/                 historical workflow plus 15_corrected_guardian_benchmark.ipynb
 scripts/                   explicit execution,verification,deliverable builders
 results/                   official baselines,15 neural runs,scientific diagnostics
-reports/final/             preserved historical Guardian report (not the new main submission)
+docs/final_packaging/      cleanup manifest, preservation checks and handoff
 requirements/              scientific and UI dependency records
 tests/                     regression and inference checks
 demo/                      local Streamlit app,Windows launchers,saved-output fallback

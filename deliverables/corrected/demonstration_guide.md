@@ -1,3 +1,5 @@
+> Standalone launch and missing-asset instructions: [quick-start](../../docs/REPRODUCTION.md). Saved mode is selected by default when corpus text is absent. Custom TF-IDF/stylometry inference remains live and uses the included fitted objects.
+
 Current Guardian results use approved minimal footer removal; uncertain Catherine Bennett activity-box content remains disclosed and unchanged. Reuters experiments are unchanged.
 
 

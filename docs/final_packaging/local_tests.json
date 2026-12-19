@@ -1,0 +1,11 @@
+{
+  "test_methods_run": 65,
+  "successful_methods": 65,
+  "skipped_methods": 0,
+  "skip_records": 0,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [],
+  "status": "passed",
+  "accounting": "Successful methods reported by addSuccess; subtest skips count as events and their parent as a skipped method."
+}

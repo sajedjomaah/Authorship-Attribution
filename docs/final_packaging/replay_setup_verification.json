@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "standalone_folder_has_no_git": true,
+  "setup_uses_only_public_source": true,
+  "original_and_corrected_pool_hashes_verified": true,
+  "changed_articles": 8,
+  "unchanged_articles": 276,
+  "record_ids_and_splits_preserved": true,
+  "pinned_encoder_artifacts_verified": true,
+  "original_embedding_cache_verified": true,
+  "corrected_embedding_cache_prepared": true,
+  "scratch_routing": {
+    "scratch_source_changes": {
+      "src/phase3_methods.py": {
+        "before": "93994c2421efaed1f4ab85048a49e385e926fa775100f0eb40b5184a3a024e20",
+        "after": "93a190dbe4bf53ec496444166b6c890f76180f6b7f58c53e4e205a7492b283c0"
+      }
+    },
+    "data_alias": "corrected_data -> corrected/data/guardian_prepared",
+    "public_results_overwritten": false
+  },
+  "official_training_executed": false,
+  "expensive_training_stages": "Implemented and opt-in tested; deliberately not executed during packaging",
+  "missing_cache_full_reencoding": "Implemented; exact matrix hash required; existing verified aggregate supplied in this setup verification"
+}

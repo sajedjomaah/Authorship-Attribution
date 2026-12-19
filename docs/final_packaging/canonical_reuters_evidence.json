@@ -1,0 +1,7 @@
+{
+  "alias_to_canonical": {
+    "results/guardian_authorid_v1/science/3B/": "results/scientific_analysis_phase3/3B/",
+    "results/guardian_authorid_v1/science/3A/reuters/": "results/scientific_analysis_phase3/3A/reuters/"
+  },
+  "removed_copies_verified_byte_identical": true
+}

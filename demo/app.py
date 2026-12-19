@@ -23,7 +23,9 @@ with st.sidebar:
     dataset=st.selectbox('Dataset',['Guardian','Reuters'])
     experiment=st.selectbox('Guardian protocol',['A — mixed topics','B — topic holdout']) if dataset=='Guardian' else None
     protocol='guardian_'+experiment[0] if experiment else 'reuters'
-    mode=st.radio('Execution',['Live CPU inference','Saved-output fallback'])
+    pool_directory=('guardian_prepared_authorid_v1' if CORRECTED else 'guardian_prepared') if dataset=='Guardian' else 'reuters_prepared'
+    local_pool=(ROOT/'data'/pool_directory/'local/primary_document_pool.jsonl').is_file()
+    mode=st.radio('Execution',['Live CPU inference','Saved-output fallback'],index=0 if local_pool else 1)
     saved=mode=='Saved-output fallback'
     available=MODELS if saved or dataset=='Reuters' or CORRECTED else [m for m in MODELS if m!='tfidf']
     default='stylometry' if dataset=='Guardian' else 'tfidf'

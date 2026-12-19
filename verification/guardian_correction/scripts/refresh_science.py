@@ -4,7 +4,10 @@ import sys,json,time,hashlib,shutil,os
 import numpy as np
 import pandas as pd
 HOME=Path(__file__).resolve().parents[3]
-W=Path(os.environ.get('NLP_CORRECTION_WORKSPACE',str(HOME/'verification/guardian_correction/local/workspace')));REF=HOME/'verification/phase5/local/reference'
+W=Path(os.environ['NLP_CORRECTION_WORKSPACE']).resolve()
+REF=Path(os.environ['NLP_REFERENCE_ROOT']).resolve()
+if __name__=='__main__' and '--execute-training' not in sys.argv:
+    raise SystemExit('Use scripts/reproduce_corrected.py with explicit isolated workspace and training opt-in.')
 sys.path.insert(0,str(W))
 from src.phase3_methods import *
 from src.phase3_transformations import ContentMasker,strip_formatting,BROAD_HTML,KNOWN_HTML
@@ -15,8 +18,8 @@ from sklearn.linear_model import LinearRegression
 HIST=REF/'results/scientific_analysis_phase3'
 
 def variants():
-    masked=json.loads((HOME/'results/scientific_analysis_phase3/local/masked_texts.json').read_text(encoding='utf-8'))
-    formatted=json.loads((HOME/'results/scientific_analysis_phase3/local/format_clean_texts.json').read_text(encoding='utf-8'))
+    masked=json.loads((REF/'results/scientific_analysis_phase3/local/masked_texts.json').read_text(encoding='utf-8'))
+    formatted=json.loads((REF/'results/scientific_analysis_phase3/local/format_clean_texts.json').read_text(encoding='utf-8'))
     ledger=pd.read_csv(HIST/'masking_ledger.csv').set_index('record_id');flags=pd.read_csv(HIST/'formatting_flags.csv').set_index('record_id')
     oldpool=pd.read_json(REF/'data/guardian_prepared/local/primary_document_pool.jsonl',lines=True).set_index('record_id')
     frames,_,_=load_frames('guardian_A');pool=pd.concat(frames.values(),ignore_index=True);masker=ContentMasker()

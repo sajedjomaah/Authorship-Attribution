@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "predictions_checked": [
+    {
+      "protocol": "guardian_A",
+      "method": "tfidf",
+      "n": 109,
+      "accuracy": 0.5137614678899083,
+      "macro_f1": 0.471769510159603,
+      "macro_precision": 0.525997150997151,
+      "macro_recall": 0.5444444444444444,
+      "balanced_accuracy": 0.5444444444444444
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "stylometry",
+      "n": 109,
+      "accuracy": 0.7431192660550459,
+      "macro_f1": 0.7292357867054223,
+      "macro_precision": 0.7848110223110223,
+      "macro_recall": 0.7538461538461539,
+      "balanced_accuracy": 0.7538461538461539
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "minilm",
+      "n": 109,
+      "accuracy": 0.3394495412844037,
+      "macro_f1": 0.3238500564292419,
+      "macro_precision": 0.3239691931999624,
+      "macro_recall": 0.34337606837606843,
+      "balanced_accuracy": 0.34337606837606843
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "frozen",
+      "n": 109,
+      "accuracy": 0.1651376146788991,
+      "macro_f1": 0.10887417025524442,
+      "macro_precision": 0.08613240716919647,
+      "macro_recall": 0.1831196581196581,
+      "balanced_accuracy": 0.1831196581196581
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "partial",
+      "n": 109,
+      "accuracy": 0.22935779816513763,
+      "macro_f1": 0.18789868667917448,
+      "macro_precision": 0.24870067897363185,
+      "macro_recall": 0.2260683760683761,
+      "balanced_accuracy": 0.2260683760683761
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "full",
+      "n": 109,
+      "accuracy": 0.28440366972477066,
+      "macro_f1": 0.23920592651242806,
+      "macro_precision": 0.25693020073636247,
+      "macro_recall": 0.28760683760683764,
+      "balanced_accuracy": 0.28760683760683764
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "tfidf",
+      "n": 109,
+      "accuracy": 0.5229357798165137,
+      "macro_f1": 0.4804967983248526,
+      "macro_precision": 0.5004079254079253,
+      "macro_recall": 0.5418803418803418,
+      "balanced_accuracy": 0.5418803418803418
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "stylometry",
+      "n": 109,
+      "accuracy": 0.6880733944954128,
+      "macro_f1": 0.6677447476447238,
+      "macro_precision": 0.7276334776334775,
+      "macro_recall": 0.6871794871794872,
+      "balanced_accuracy": 0.6871794871794872
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "minilm",
+      "n": 109,
+      "accuracy": 0.3853211009174312,
+      "macro_f1": 0.3667189310914007,
+      "macro_precision": 0.44914252414252415,
+      "macro_recall": 0.36175213675213674,
+      "balanced_accuracy": 0.36175213675213674
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "frozen",
+      "n": 109,
+      "accuracy": 0.14678899082568808,
+      "macro_f1": 0.04060892120593613,
+      "macro_precision": 0.023851434606583347,
+      "macro_recall": 0.13653846153846153,
+      "balanced_accuracy": 0.13653846153846153
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "partial",
+      "n": 109,
+      "accuracy": 0.3119266055045872,
+      "macro_f1": 0.28926602987545647,
+      "macro_precision": 0.42742673992673996,
+      "macro_recall": 0.31025641025641026,
+      "balanced_accuracy": 0.31025641025641026
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "full",
+      "n": 109,
+      "accuracy": 0.3853211009174312,
+      "macro_f1": 0.34076912247643953,
+      "macro_precision": 0.44798825726245084,
+      "macro_recall": 0.38098290598290596,
+      "balanced_accuracy": 0.38098290598290596
+    },
+    {
+      "protocol": "reuters",
+      "method": "tfidf",
+      "n": 636,
+      "accuracy": 0.8034591194968553,
+      "macro_f1": 0.7992369916064515,
+      "macro_precision": 0.8042489805794149,
+      "macro_recall": 0.8017883307169021,
+      "balanced_accuracy": 0.8017883307169021
+    },
+    {
+      "protocol": "reuters",
+      "method": "stylometry",
+      "n": 636,
+      "accuracy": 0.5062893081761006,
+      "macro_f1": 0.5154788887330491,
+      "macro_precision": 0.5363292191365546,
+      "macro_recall": 0.5056750392464678,
+      "balanced_accuracy": 0.5056750392464678
+    },
+    {
+      "protocol": "reuters",
+      "method": "minilm",
+      "n": 636,
+      "accuracy": 0.7468553459119497,
+      "macro_f1": 0.7477419256403035,
+      "macro_precision": 0.756719946751971,
+      "macro_recall": 0.7448940345368916,
+      "balanced_accuracy": 0.7448940345368916
+    },
+    {
+      "protocol": "reuters",
+      "method": "frozen",
+      "n": 636,
+      "accuracy": 0.75,
+      "macro_f1": 0.7226239525772381,
+      "macro_precision": 0.7871679661601406,
+      "macro_recall": 0.7498639455782313,
+      "balanced_accuracy": 0.7498639455782313
+    },
+    {
+      "protocol": "reuters",
+      "method": "partial",
+      "n": 636,
+      "accuracy": 0.7389937106918238,
+      "macro_f1": 0.6928371628977106,
+      "macro_precision": 0.8061145048799976,
+      "macro_recall": 0.7387833594976452,
+      "balanced_accuracy": 0.7387833594976452
+    },
+    {
+      "protocol": "reuters",
+      "method": "full",
+      "n": 636,
+      "accuracy": 0.7610062893081762,
+      "macro_f1": 0.7367906614576852,
+      "macro_precision": 0.8035714597035353,
+      "macro_recall": 0.7607260596546312,
+      "balanced_accuracy": 0.7607260596546312
+    }
+  ]
+}

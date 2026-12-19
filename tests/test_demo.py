@@ -5,10 +5,11 @@ from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from demo.run_demo import infer,saved_prediction
-from src.minilm_experiments import load_protocol
+from src.current_benchmark import load_current_protocol as load_protocol, corrected_directory
+GUARDIAN_POOL="guardian_prepared_authorid_v1" if corrected_directory(ROOT) else "guardian_prepared"
 
 class DemoTests(unittest.TestCase):
-    @unittest.skipUnless((ROOT/'data/guardian_prepared/local/primary_document_pool.jsonl').is_file() and (ROOT/'data/reuters_prepared/local/primary_document_pool.jsonl').is_file(),'Live integration requires separately obtained authorized local pools.')
+    @unittest.skipUnless((ROOT/f'data/{GUARDIAN_POOL}/local/primary_document_pool.jsonl').is_file() and (ROOT/'data/reuters_prepared/local/primary_document_pool.jsonl').is_file(),'Live integration requires separately obtained authorized local pools.')
     def test_classical_live_predictions_match_preserved_examples(self):
         examples=json.loads((ROOT/'demo/examples.json').read_text())
         for protocol,choices in examples.items():

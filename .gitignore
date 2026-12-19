@@ -40,3 +40,11 @@ Thumbs.db
 desktop.ini
 ~$*
 *.tmp
+
+# Approved final publication exclusions; research originals remain outside this worktree.
+/reports/final/
+/results/guardian_authorid_v1/science/3B/
+/results/guardian_authorid_v1/science/3A/reuters/
+/results/guardian_authorid_v1/sensitivity/
+*.memory.csv
+/verification/local/

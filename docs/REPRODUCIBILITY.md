@@ -1,3 +1,5 @@
+> Historical phase record. For the current standalone workflow and optimized publication scope, use [REPRODUCTION.md](REPRODUCTION.md). Historical outputs mentioned here may be local-only; see [exclusion manifest](final_packaging/excluded_files.csv).
+
 # Reviewing, verifying and reproducing the project
 
 Run commands from the repository root using Python 3.11 (historical runs used 3.11.4).
@@ -8,7 +10,7 @@ The historical source checkpoint is `ff948842840d9911ee1a972137e8fabce6df44f9`.
 
 Read `results/mpnet_embeddings/phases_3_to_5b_comparison.csv`, the individual
 `test_comparison.csv` files, classification reports and confusion matrices.
-`reports/final/report.md` remains the frozen scientific interpretation.
+The historical Guardian-only report remains preserved locally; current interpretation is in `results/guardian_authorid_v1/science/scientific_synthesis.md`.
 All notebook outputs are retained from their original runs. Refactored cells have
 not been executed end to end; historical outputs are not evidence of executing the new source.
 Original run metadata and notebook-source hashes intentionally still describe the original code.
@@ -94,7 +96,7 @@ byte-for-byte unchanged, preserving the existing cache configuration hashes.
 
 `scripts/build_preparation_notebook.py` generates notebook structure and clears outputs.
 It now requires explicit `--overwrite`; normal execution uses the notebook or runner instead.
-`reports/final/build_report.py` and all report artifacts are frozen in this phase.
+The historical report builder and artifacts are preserved locally and omitted from the optimized publication view.
 The report builder is not part of regression testing and was not expanded or executed.
 
 ## Shared code map

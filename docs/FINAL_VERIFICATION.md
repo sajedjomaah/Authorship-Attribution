@@ -51,3 +51,7 @@ Small data, author imbalance, 97 Guardian training documents, different A/B test
 Current local presentation: `deliverables/corrected/main_presentation.pptx` and PDF. It has 10 slides; the 424-word speech targets 260 seconds, with the demonstration separate. Backup, speech and Q&A stay local. Identity placeholders and an actual student rehearsal remain outstanding.
 
 No ZIP, push or submission is performed. The current verification branch contains private local preparation history and must not be pushed. Only the separately reviewed publication branch based on `origin/main` is a future publication candidate.
+
+## Final packaging handoff
+
+The targeted packaging checks are recorded in [final_packaging/HANDOFF.md](final_packaging/HANDOFF.md). All 21 checkpoint hashes and unchanged presentation bytes were verified. The asset-enabled suite passes all 65 methods; the standalone suite has 58 successful methods, seven skipped methods/eight skip events, zero failures/errors. No official fitting occurred. [Portable reproduction](REPRODUCTION.md) supersedes private historical workspace setup instructions.

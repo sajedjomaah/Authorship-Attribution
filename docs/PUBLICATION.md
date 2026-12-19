@@ -1,3 +1,5 @@
+> Historical phase record. For the current standalone workflow and optimized publication scope, use [REPRODUCTION.md](REPRODUCTION.md). Historical outputs mentioned here may be local-only; see [exclusion manifest](final_packaging/excluded_files.csv).
+
 # GitHub publication scope
 
 Publication preparation: 18 December 2026. Existing repository: `sajedjomaah/Authorship-Attribution`, existing default branch `main`, existing private visibility retained. No repository is created and no force push is used.

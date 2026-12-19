@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-19T17:18:17.918962+00:00",
+  "original_publication_files_preserved": 2069,
+  "official_result_data_config_audit_files_unchanged": true,
+  "protected_checkpoints": [
+    {
+      "path": "results/minilm_finetuning/guardian/A/frozen/seed_42/best_checkpoint.pt",
+      "sha256": "27cd03c6653ebc43cdc83468c031989077ae470e7efb005b6ad147482cce6c44",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/guardian/A/full/seed_42/best_checkpoint.pt",
+      "sha256": "783b4567924c5b8298d0b4b569a76ac06f0f1088c1f73d678b20008c3767e62c",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/guardian/A/partial/seed_42/best_checkpoint.pt",
+      "sha256": "9b5719d9f425f5e23e694938336760d0e277f39156966068cb234f77de59d46b",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/guardian/B/frozen/seed_42/best_checkpoint.pt",
+      "sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/guardian/B/full/seed_42/best_checkpoint.pt",
+      "sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/guardian/B/partial/seed_42/best_checkpoint.pt",
+      "sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/frozen/seed_42/best_checkpoint.pt",
+      "sha256": "50d4285bbbf0f95d3f38f01aae39fecff057ed9f0eabe757970c479e45c3ef07",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/frozen/seed_43/best_checkpoint.pt",
+      "sha256": "ce3afd2be3b832d7dd1d8b20fa42ea813261fc57a85598dbfa92e52b083efe50",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/frozen/seed_44/best_checkpoint.pt",
+      "sha256": "423a0cf2a8b28a7ed782f5bd446e228df599eaf95b1ec3864ade8a90e71de32b",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/full/seed_42/best_checkpoint.pt",
+      "sha256": "5bd3ddaf8471c1ed5e34ed53a4b29715b8c972896206717ca181a10ff43ecf4d",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/full/seed_43/best_checkpoint.pt",
+      "sha256": "7feaaf605c197df8cb99d565f9357c7aa092b612dc5983bd94978e3f17b57600",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/full/seed_44/best_checkpoint.pt",
+      "sha256": "0da24d6c27c3154a40392e62753ddb9398b0ff68dc2bb2c7d9d4d42bc0e9117c",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/partial/seed_42/best_checkpoint.pt",
+      "sha256": "1711b7feb25138ef7f1efdf75fd60636bbd29c1dfe6a6b721e0c3af1b2852326",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/partial/seed_43/best_checkpoint.pt",
+      "sha256": "e90e6ae2a8a1d2ecf94aeca3a1574e6eefac789548202fc250f51bcd6eefdd30",
+      "matches": true
+    },
+    {
+      "path": "results/minilm_finetuning/reuters/official/partial/seed_44/best_checkpoint.pt",
+      "sha256": "0521415eeb5a96218f2a03192822a1c948a6f20c7572520671612bfc847a4db1",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/A/frozen/seed_42/best_checkpoint.pt",
+      "sha256": "92df700493eb4c573c565826b6ca146acefa64b57ce7713c832e92c1eaaccee6",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/A/full/seed_42/best_checkpoint.pt",
+      "sha256": "6ec09dff0b5f8fe427d9a84d80634defc0f630ae59a7511e265d7eddbca2ff8e",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/A/partial/seed_42/best_checkpoint.pt",
+      "sha256": "36a2b6e903805327c33bdf76e8c0f8685b10fc0df502747cde66570aeea9f52d",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/B/frozen/seed_42/best_checkpoint.pt",
+      "sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/B/full/seed_42/best_checkpoint.pt",
+      "sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+      "matches": true
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural/guardian/B/partial/seed_42/best_checkpoint.pt",
+      "sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+      "matches": true
+    }
+  ],
+  "presentation_sha256": {
+    "deliverables/corrected/main_presentation.pptx": "16119596064feef182730f576257c57948e6352cb7f9ba4e4a94d171949bd811",
+    "deliverables/corrected/main_presentation.pdf": "ecbc828670a9d1b1ced8cbe2f789d461fef0d456c2a5fbf3483bb06df931da30"
+  },
+  "slides": 10,
+  "identity_placeholders": [
+    "[Student name]",
+    "[Student ID]",
+    "[University / course]",
+    "[Date]"
+  ],
+  "private_speech": "Preserved outside publication; original 424-word speech unchanged",
+  "official_model_fitting_performed": false
+}

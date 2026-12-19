@@ -8,8 +8,10 @@ import numpy as np
 import pandas as pd
 import joblib
 HOME=Path(__file__).resolve().parents[3]
-W=HOME/'verification/guardian_correction/local/workspace'
-REF=HOME/'verification/phase5/local/reference'
+W=Path(os.environ['NLP_CORRECTION_WORKSPACE']).resolve()
+REF=Path(os.environ['NLP_REFERENCE_ROOT']).resolve()
+if __name__=='__main__' and '--execute-training' not in sys.argv and '--prepare-only' not in sys.argv:
+    raise SystemExit('Use scripts/reproduce_corrected.py with explicit isolated workspace and training opt-in.')
 sys.path.insert(0,str(W))
 from src.minilm_experiments import load_protocol,file_sha256,verified_guardian_embeddings,prepare_documents
 from src.classification import classification_metrics,export_evaluation
@@ -164,5 +166,10 @@ def classical():
     print('Corrected classical selections locked and evaluated',flush=True)
 
 if __name__=='__main__':
-    started=time.perf_counter();vectors=prepare_embeddings();sensitivity(vectors);classical()
+    started=time.perf_counter()
+    if '--prepare-only' in sys.argv:
+        prepare_embeddings();raise SystemExit(0)
+    if '--classical-only' in sys.argv:
+        classical();raise SystemExit(0)
+    vectors=prepare_embeddings();sensitivity(vectors);classical()
     save(OUT/'stages_0_2_classical.json',{'status':'completed','seconds':time.perf_counter()-started,'uncertain_activity_box':'retained','data_version':'guardian-authorid-v1'})

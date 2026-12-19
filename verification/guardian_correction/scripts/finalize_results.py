@@ -1,10 +1,14 @@
 """Consolidate completed corrected runs without replacing historical artifacts."""
 from pathlib import Path
-import sys,json,subprocess,shutil,hashlib,datetime
+import sys,json,subprocess,shutil,hashlib,datetime,os
 import numpy as np
 import pandas as pd
 import joblib
-HOME=Path(__file__).resolve().parents[3];W=HOME/'verification/guardian_correction/local/workspace';REF=HOME/'verification/phase5/local/reference'
+HOME=Path(__file__).resolve().parents[3]
+W=Path(os.environ['NLP_CORRECTION_WORKSPACE']).resolve()
+REF=Path(os.environ['NLP_REFERENCE_ROOT']).resolve()
+if __name__=='__main__' and '--execute-training' not in sys.argv:
+    raise SystemExit('Use scripts/reproduce_corrected.py with explicit isolated workspace and training opt-in.')
 sys.path.insert(0,str(W))
 from src.phase3_methods import save_json,score_predictions,official_predictions,load_frames
 from src.phase3_bootstrap import stratified_weights,resampled_metrics
@@ -42,7 +46,7 @@ def main():
         for author,values in zip(model.classes_,model.coef_):
             for feature,value in zip(names,values):coefficients.append(dict(Experiment=key,Author=author,Feature=feature,Coefficient=value))
     pd.DataFrame(coefficients).to_csv(W/'results/guardian_correction/stylometric_coefficients.csv',index=False)
-    subprocess.run([sys.executable,'-B',str(HOME/'verification/guardian_correction/scripts/refresh_science.py'),'post'],cwd=HOME,check=True)
+    subprocess.run([sys.executable,'-B',str(HOME/'verification/guardian_correction/scripts/refresh_science.py'),'post','--execute-training'],cwd=HOME,check=True)
     pairs=[]
     for index,key in enumerate(['A','B']):
         protocol='guardian_'+key;frames,labels,_=load_frames(protocol);truth=frames['test'].author.to_numpy();weights=stratified_weights(truth,labels,10000,2027+index)
@@ -69,13 +73,18 @@ def main():
             np.testing.assert_array_equal(cm,confusion_matrix(pred.true_label,pred.predicted_label,labels=labels))
             checks.append(dict(protocol=protocol,method=method,articles=len(pred),metrics_match=True,confusion_matches=True))
     save_json(W/'results/guardian_correction/result_verification.json',dict(status='passed',checks=checks))
-    destination=HOME/'results/guardian_authorid_v1';assert not destination.exists();destination.mkdir()
+    destination=Path(os.environ['NLP_CORRECTED_RELEASE']).resolve();assert not destination.exists();destination.mkdir()
     shutil.copytree(W/'results/guardian_correction',destination,dirs_exist_ok=True)
     shutil.copytree(W/'results/minilm_finetuning/guardian',destination/'neural/guardian')
     shutil.copytree(W/'results/guardian_neural',destination/'neural_summary')
     shutil.copytree(W/'results/scientific_analysis_corrected',destination/'science',ignore=shutil.ignore_patterns('local','cache','*.joblib'))
+    # Replay uses a full scratch tree; release references canonical Reuters copies.
+    for alias in ['science/3B','science/3A/reuters']:
+        target=(destination/alias).resolve()
+        assert target.is_relative_to(destination.resolve()) and target!=destination.resolve()
+        if target.is_dir():shutil.rmtree(target)
     updated.to_csv(destination/'six_configuration_comparison.csv',index=False)
-    save_json(destination/'benchmark.json',dict(status='completed',data_version='guardian-authorid-v1',pool_sha256=file_sha(HOME/'data/guardian_prepared_authorid_v1/local/primary_document_pool.jsonl'),completed_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),uncertain_activity_box='retained with disclosure',historical_results_preserved=True,Reuters_experiments_repeated=0,configuration_path_mapping={'data/guardian_prepared':'data/guardian_prepared_authorid_v1','results/minilm_finetuning/guardian':'results/guardian_authorid_v1/neural/guardian'},reproduction_workspace='verification/guardian_correction/local/workspace',model_selection='Original grids, tie rules, seeds and configurations; corrected validation only; six checkpoints locked before test'))
+    save_json(destination/'benchmark.json',dict(status='completed',data_version='guardian-authorid-v1',pool_sha256=file_sha(W/'data/guardian_prepared/local/primary_document_pool.jsonl'),completed_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),uncertain_activity_box='retained with disclosure',historical_results_preserved=True,Reuters_experiments_repeated=0,configuration_path_mapping={'data/guardian_prepared':'data/guardian_prepared_authorid_v1','results/minilm_finetuning/guardian':'results/guardian_authorid_v1/neural/guardian'},reproduction_workspace='Explicit isolated workspace; see replay.json and routing.json',model_selection='Original grids, tie rules, seeds and configurations; corrected validation only; six checkpoints locked before test'))
     print('CORRECTED_RESULTS_EXPORTED_AND_VERIFIED',flush=True)
 
 def file_sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()

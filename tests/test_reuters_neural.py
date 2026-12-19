@@ -24,7 +24,7 @@ class ReutersNeuralTests(unittest.TestCase):
             self.assertEqual((c["max_epochs"],c["patience"],c["accumulation"]),(5,2,4))
         with self.assertRaises(AssertionError):RUNS.run_directory("full",45)
 
-    @unittest.skipUnless((ROOT/'results/reuters_baselines/minilm/cache/document_embeddings.npz').is_file(), "Authorized local pool/cache absent in publication view")
+    @unittest.skipUnless(all((ROOT/p).is_file() for p in ['results/reuters_baselines/minilm/cache/document_embeddings.npz','data/reuters_prepared/local/primary_document_pool.jsonl']) and (ROOT/'models/transformer_embeddings').is_dir(), "Authorized local pool/cache absent in publication view")
     def test_cache_identity_and_norm_and_reject_changed_text(self):
         frames,_,_=load_protocol(ROOT,"reuters")
         frame=frames["train"].iloc[:3].copy()

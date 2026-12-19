@@ -7,6 +7,7 @@ class PublicationPolicyTests(unittest.TestCase):
         for name,digest in view['view_artifact_sha256'].items():
             path=ROOT/name
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),digest)
+            if path.suffix!='.ipynb':continue
             for cell in json.loads(path.read_text(encoding='utf-8'))['cells']:
                 if cell['cell_type']=='code':
                     self.assertEqual(cell['outputs'],[])

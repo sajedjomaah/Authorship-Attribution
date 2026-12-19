@@ -1,0 +1,33 @@
+{
+  "baseline_files": 2069,
+  "baseline_bytes": 49408194,
+  "removed_files": 331,
+  "removed_bytes": 12185961,
+  "removed_by_category": {
+    "C1_reports_final": {
+      "files": 27,
+      "bytes": 4103363
+    },
+    "C5_raw_memory_traces": {
+      "files": 42,
+      "bytes": 902407
+    },
+    "C3_copied_Reuters_masking": {
+      "files": 32,
+      "bytes": 764026
+    },
+    "C2_copied_Reuters_learning_curves": {
+      "files": 222,
+      "bytes": 4832558
+    },
+    "C4_original_sensitivity_models": {
+      "files": 8,
+      "bytes": 1583607
+    }
+  },
+  "final_files": 1755,
+  "final_bytes": 37528904,
+  "elapsed_seconds_since_logged_baseline": 947.4,
+  "elapsed_scope": "Logged packaging baseline through handoff assembly; final commit verification is additional",
+  "git_metadata_included": false
+}

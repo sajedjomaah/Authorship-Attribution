@@ -13,12 +13,15 @@ from src.phase3_errors import select_cases
 from src.stylometric_features import extract_features,WORD_PATTERN
 
 
-@unittest.skipUnless((Path(__file__).resolve().parents[1]/"results/scientific_analysis_phase3/local/nltk_data/taggers/averaged_perceptron_tagger_eng").is_dir(), "Scientific NLP assets absent in publication view")
 class ScientificTests(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls):cls.masker=ContentMasker()
+    def require_masker(self):
+        try:
+            return ContentMasker()
+        except LookupError:
+            self.skipTest("POS masking requires separately acquired NLTK tagger and Punkt resources.")
 
     def test_mask_determinism_punctuation_numbers_and_auxiliaries(self):
+        self.masker=self.require_masker()
         text="Alice carefully writes reports, but she has not finished. They can't leave 2026!"
         a,info=self.masker.transform(text);b,_=self.masker.transform(text)
         self.assertEqual(a,b);self.assertEqual(LETTERS.sub('',a),LETTERS.sub('',text))
@@ -30,6 +33,7 @@ class ScientificTests(unittest.TestCase):
         self.assertGreater(info['masked_tokens'],0)
 
     def test_preserved_style_groups_with_original_denominators(self):
+        self.masker=self.require_masker()
         text="Alice writes long reports. The well-known author isn't finished; she has 12 drafts."
         transformed,_=self.masker.transform(text);first=extract_features(text);second=extract_features(transformed)
         for name in first:
