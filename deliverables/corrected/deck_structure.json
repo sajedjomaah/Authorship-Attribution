@@ -1,19 +1,22 @@
 {
-  "main_slides": 10,
-  "backup_slides": 27,
+  "main_slides": 11,
+  "matching_pdf_pages": 11,
   "main_titles": [
-    "Authorship Attribution",
-    "Datasets and exploration",
-    "Preprocessing and experimental protocol",
-    "Baseline and feature representations",
-    "Advanced Transformer approach",
-    "Official experimental results",
-    "Style versus topic: content masking",
-    "Scientific analysis and efficiency",
-    "Errors, reliability and limitations",
-    "Multiple signals, conditional conclusions"
+    "Who wrote this?",
+    "You recognised the style",
+    "Thirteen suspects per case",
+    "We clean the crime scene",
+    "Three detectives, one classifier",
+    "Style beats the Transformer",
+    "MiniLM hits the gym",
+    "Interrogation: \u201cWhat is it about?\u201d",
+    "Blindfolded, he sees better",
+    "Even a good detective gets it wrong",
+    "Style is guilty\u2026"
   ],
-  "speech_words": 424,
-  "emergency_words": 321,
-  "budget_seconds": 260
+  "speaker_notes_public": false,
+  "private_speech": "Preserved locally; timing work deferred by user",
+  "strict_presentation_limit_seconds": 300,
+  "demo_separate": true,
+  "backup_materials": "Preserved locally; excluded from publication"
 }

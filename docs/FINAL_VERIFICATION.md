@@ -48,9 +48,9 @@ The lightweight publication copy supports saved-output fallback without article 
 
 Small data, author imbalance, 97 Guardian training documents, different A/B test articles, topic/style confounding, few neural seeds, imperfect masking, chunk pooling and repeated test inspection limit inference. Dataset-usage uncertainty remains documented; excluding bodies does not settle all rights questions. No new permission is claimed.
 
-Current local presentation: `deliverables/corrected/main_presentation.pptx` and PDF. It has 10 slides; the 424-word speech targets 260 seconds, with the demonstration separate. Backup, speech and Q&A stay local. Identity placeholders and an actual student rehearsal remain outstanding.
+Definitive presentation: `deliverables/corrected/main_presentation.pptx` and its native PowerPoint PDF export contain 11 slides/pages. The teammate design and supplied author names are preserved; the approved slide 8 caveat was applied. Speaker notes and both prior/new speech copies remain local. Speech duration is deferred by the user and is not certified within five minutes. The demonstration remains separate.
 
-No ZIP, push or submission is performed. The current verification branch contains private local preparation history and must not be pushed. Only the separately reviewed publication branch based on `origin/main` is a future publication candidate.
+The separately reviewed public branch based on `origin/main` combines the approved final-packaging changes and final presentation. It is the only branch authorized for publication. The research verification branch and its private history must not be pushed. No ZIP or university submission is part of publication.
 
 ## Final packaging handoff
 

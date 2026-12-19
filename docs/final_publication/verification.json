@@ -1,0 +1,323 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-19T21:00:36.886888+00:00",
+  "packaging_commit": "d9aa2e931b84c3b1c7654f54bdda355da6da7def",
+  "fetched_remote_base": "65e2f731cccc8579b3b9ccf52d1b9a824e04a484",
+  "presentation": {
+    "slides": 11,
+    "pdf_pages": 11,
+    "pptx_sha256": "62354633ecad82849e4519b941fb53d85fc52004a416aae840b8bc939fa42864",
+    "pdf_sha256": "5e733182491521f2813c571abc53dff89a9c3d15b511b67e0ac347bd62385883",
+    "native_PowerPoint_export": true,
+    "approved_slide8_caveat_applied": true,
+    "public_speaker_notes_removed": true,
+    "original_notes_and_speech_preserved_locally": true,
+    "all_other_design_package_parts_identical": true,
+    "supplied_author_names_preserved": true,
+    "speech_timing": "Deferred by user; five-minute limit still requires rehearsal",
+    "visual_and_text_checks": [
+      {
+        "slide": 1,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 2.0011
+      },
+      {
+        "slide": 2,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 2.7441
+      },
+      {
+        "slide": 3,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 3.1433
+      },
+      {
+        "slide": 4,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.831
+      },
+      {
+        "slide": 5,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 2.5782
+      },
+      {
+        "slide": 6,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.9385
+      },
+      {
+        "slide": 7,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.556
+      },
+      {
+        "slide": 8,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.642
+      },
+      {
+        "slide": 9,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.9814
+      },
+      {
+        "slide": 10,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 1.4732
+      },
+      {
+        "slide": 11,
+        "PDF_text_matches": true,
+        "text_bounds_ok": true,
+        "render_visually_reviewed": true,
+        "PDF_vs_PowerPoint_mean_pixel_difference": 2.0026
+      }
+    ]
+  },
+  "scientific_checks": {
+    "all_official_Guardian_and_Reuters_results_unchanged": true,
+    "all_scientific_source_data_configs_unchanged": true,
+    "all_required_analyses_retained": true,
+    "chart_values_match_corrected_results": true,
+    "masking_values_and_error_counts_match": true,
+    "protected_checkpoints": [
+      {
+        "path": "results/minilm_finetuning/guardian/A/frozen/seed_42/best_checkpoint.pt",
+        "sha256": "27cd03c6653ebc43cdc83468c031989077ae470e7efb005b6ad147482cce6c44",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/guardian/A/full/seed_42/best_checkpoint.pt",
+        "sha256": "783b4567924c5b8298d0b4b569a76ac06f0f1088c1f73d678b20008c3767e62c",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/guardian/A/partial/seed_42/best_checkpoint.pt",
+        "sha256": "9b5719d9f425f5e23e694938336760d0e277f39156966068cb234f77de59d46b",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/guardian/B/frozen/seed_42/best_checkpoint.pt",
+        "sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/guardian/B/full/seed_42/best_checkpoint.pt",
+        "sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/guardian/B/partial/seed_42/best_checkpoint.pt",
+        "sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/frozen/seed_42/best_checkpoint.pt",
+        "sha256": "50d4285bbbf0f95d3f38f01aae39fecff057ed9f0eabe757970c479e45c3ef07",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/frozen/seed_43/best_checkpoint.pt",
+        "sha256": "ce3afd2be3b832d7dd1d8b20fa42ea813261fc57a85598dbfa92e52b083efe50",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/frozen/seed_44/best_checkpoint.pt",
+        "sha256": "423a0cf2a8b28a7ed782f5bd446e228df599eaf95b1ec3864ade8a90e71de32b",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/full/seed_42/best_checkpoint.pt",
+        "sha256": "5bd3ddaf8471c1ed5e34ed53a4b29715b8c972896206717ca181a10ff43ecf4d",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/full/seed_43/best_checkpoint.pt",
+        "sha256": "7feaaf605c197df8cb99d565f9357c7aa092b612dc5983bd94978e3f17b57600",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/full/seed_44/best_checkpoint.pt",
+        "sha256": "0da24d6c27c3154a40392e62753ddb9398b0ff68dc2bb2c7d9d4d42bc0e9117c",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/partial/seed_42/best_checkpoint.pt",
+        "sha256": "1711b7feb25138ef7f1efdf75fd60636bbd29c1dfe6a6b721e0c3af1b2852326",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/partial/seed_43/best_checkpoint.pt",
+        "sha256": "e90e6ae2a8a1d2ecf94aeca3a1574e6eefac789548202fc250f51bcd6eefdd30",
+        "matches": true
+      },
+      {
+        "path": "results/minilm_finetuning/reuters/official/partial/seed_44/best_checkpoint.pt",
+        "sha256": "0521415eeb5a96218f2a03192822a1c948a6f20c7572520671612bfc847a4db1",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/A/frozen/seed_42/best_checkpoint.pt",
+        "sha256": "92df700493eb4c573c565826b6ca146acefa64b57ce7713c832e92c1eaaccee6",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/A/full/seed_42/best_checkpoint.pt",
+        "sha256": "6ec09dff0b5f8fe427d9a84d80634defc0f630ae59a7511e265d7eddbca2ff8e",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/A/partial/seed_42/best_checkpoint.pt",
+        "sha256": "36a2b6e903805327c33bdf76e8c0f8685b10fc0df502747cde66570aeea9f52d",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/B/frozen/seed_42/best_checkpoint.pt",
+        "sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/B/full/seed_42/best_checkpoint.pt",
+        "sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+        "matches": true
+      },
+      {
+        "path": "results/guardian_authorid_v1/neural/guardian/B/partial/seed_42/best_checkpoint.pt",
+        "sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+        "matches": true
+      }
+    ],
+    "no_official_training": true
+  },
+  "tests": {
+    "local_assets": {
+      "test_methods_run": 65,
+      "successful_methods": 65,
+      "skipped_methods": 0,
+      "skip_records": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": [],
+      "status": "passed",
+      "accounting": "Successful methods reported by addSuccess; subtest skips count as events and their parent as a skipped method."
+    },
+    "standalone": {
+      "test_methods_run": 65,
+      "successful_methods": 58,
+      "skipped_methods": 7,
+      "skip_records": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": [
+        {
+          "test": "test_demo.DemoTests.test_classical_live_predictions_match_preserved_examples",
+          "method": "test_demo.DemoTests.test_classical_live_predictions_match_preserved_examples",
+          "reason": "Live integration requires separately obtained authorized local pools."
+        },
+        {
+          "test": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction (method='transformer_embeddings')",
+          "method": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction",
+          "reason": "Local embedding caches are not available; no inference is performed."
+        },
+        {
+          "test": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction (method='mpnet_embeddings')",
+          "method": "test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction",
+          "reason": "Local embedding caches are not available; no inference is performed."
+        },
+        {
+          "test": "test_minilm_finetuning.MiniLMTests.test_fixed_protocols_labels_and_no_official_test_in_development",
+          "method": "test_minilm_finetuning.MiniLMTests.test_fixed_protocols_labels_and_no_official_test_in_development",
+          "reason": "Authorized local pool/cache absent in publication view"
+        },
+        {
+          "test": "test_phase3_science.ScientificTests.test_mask_determinism_punctuation_numbers_and_auxiliaries",
+          "method": "test_phase3_science.ScientificTests.test_mask_determinism_punctuation_numbers_and_auxiliaries",
+          "reason": "POS masking requires separately acquired NLTK tagger and Punkt resources."
+        },
+        {
+          "test": "test_phase3_science.ScientificTests.test_preserved_style_groups_with_original_denominators",
+          "method": "test_phase3_science.ScientificTests.test_preserved_style_groups_with_original_denominators",
+          "reason": "POS masking requires separately acquired NLTK tagger and Punkt resources."
+        },
+        {
+          "test": "test_regression.SavedArtifactTests.test_prepared_data_and_all_saved_features",
+          "method": "test_regression.SavedArtifactTests.test_prepared_data_and_all_saved_features",
+          "reason": "Authorized local article pool is not available."
+        },
+        {
+          "test": "test_reuters_neural.ReutersNeuralTests.test_cache_identity_and_norm_and_reject_changed_text",
+          "method": "test_reuters_neural.ReutersNeuralTests.test_cache_identity_and_norm_and_reject_changed_text",
+          "reason": "Authorized local pool/cache absent in publication view"
+        }
+      ],
+      "status": "passed",
+      "accounting": "Successful methods reported by addSuccess; subtest skips count as events and their parent as a skipped method."
+    }
+  },
+  "demo": {
+    "status": "passed",
+    "checks": [
+      "guardian_A: all six saved models verified against published predictions",
+      "guardian_A: live tfidf custom-input top-three scores and measurements verified",
+      "guardian_A: live stylometry custom-input top-three scores and measurements verified",
+      "guardian_B: all six saved models verified against published predictions",
+      "guardian_B: live tfidf custom-input top-three scores and measurements verified",
+      "guardian_B: live stylometry custom-input top-three scores and measurements verified",
+      "reuters: all six saved models verified against published predictions",
+      "reuters: live tfidf custom-input top-three scores and measurements verified",
+      "reuters: live stylometry custom-input top-three scores and measurements verified",
+      "Saved representation comparison rendered",
+      "Actual Windows launcher: loopback HTTP health passed",
+      "Actual Windows fallback: six saved predictions passed",
+      "Documented manual launch: loopback HTTP health passed"
+    ],
+    "official_training_executed": false,
+    "article_bodies_exported": false,
+    "elapsed_seconds": 12.018666799995117
+  },
+  "standalone_reproduction": {
+    "no_git_required": true,
+    "setup_verified": true,
+    "numerical_quick_check": "passed",
+    "full_training_deliberately_not_executed": true,
+    "prior_preparation_and_frozen_inference_evidence": "docs/final_packaging/replay_setup_verification.json"
+  },
+  "publication_scope": {
+    "raw_or_transformed_article_bodies": false,
+    "private_speeches_or_notes": false,
+    "backup_presentations": false,
+    "credentials_detected": false,
+    "encoder_or_checkpoint_weights": false,
+    "embedding_caches": false,
+    "virtual_environments": false,
+    "targeted_new_document_prefix_checks": 1837
+  },
+  "remaining_actions": [
+    "Rehearse and adjust private speech to five minutes; demonstration separate",
+    "Review final student identity information if desired",
+    "Existing dataset-usage uncertainty remains documented"
+  ],
+  "zip_created": false,
+  "university_submission": false
+}

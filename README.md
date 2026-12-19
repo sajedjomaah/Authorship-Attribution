@@ -8,7 +8,7 @@ We compare six configurations on Guardian and Reuters: TF-IDF + LR, 93-feature s
 
 - [Standalone quick-start and corrected replay](docs/REPRODUCTION.md): no private Git metadata; training is explicit and isolated.
 
-- [Final deliverables index](deliverables/corrected/README.md): public ten-slide presentation and demonstration guide. Personal preparation materials are excluded.
+- [Final deliverables index](deliverables/corrected/README.md): public eleven-slide presentation and demonstration guide. Personal preparation materials are excluded.
 - **Live demonstration:** double-click [demo/Launch_Demo.cmd](demo/Launch_Demo.cmd). It opens a local CPU Streamlit dashboard. [Demo guide](deliverables/corrected/demonstration_guide.md).
 - [Official six-configuration results](results/guardian_authorid_v1/six_configuration_comparison.csv).
 - [Scientific synthesis](results/guardian_authorid_v1/science/scientific_synthesis.md) and [presentation findings](results/guardian_authorid_v1/science/presentation_findings.md).
@@ -132,4 +132,4 @@ Current verification and reproduction details: [docs/FINAL_VERIFICATION.md](docs
 
 ## AI assistance and responsibility
 
-ChatGPT assisted with planning, explanations and scientific framing; Codex assisted with implementation, execution, debugging, verification and deliverable preparation. This is meaningful assistance and is disclosed rather than presented as entirely independent student authorship. Saved real predictions support numerical claims; no experimental metrics were fabricated. The student must review the implementation, fill in identity placeholders, rehearse and be able to explain the code, decisions and limitations. No grades or complete style/topic separation are guaranteed.
+ChatGPT assisted with planning, explanations and scientific framing; Codex assisted with implementation, execution, debugging, verification and deliverable preparation. This is meaningful assistance and is disclosed rather than presented as entirely independent student authorship. Saved real predictions support numerical claims; no experimental metrics were fabricated. Claude assistance with the teammate-designed slides and speech is disclosed in the final deck. The students must review the implementation and identity information, rehearse the private speech within five minutes, and be able to explain the code, decisions and limitations. No grades or complete style/topic separation are guaranteed.

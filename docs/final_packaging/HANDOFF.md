@@ -1,3 +1,5 @@
+> Historical packaging handoff at d9aa2e9. The subsequently approved eleven-slide presentation integration is documented in [final publication verification](../final_publication/verification.json).
+
 # Final packaging and reproducibility handoff
 
 Work is confined to the local `final-packaging` branch, based on published commit

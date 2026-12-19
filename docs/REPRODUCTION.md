@@ -1,4 +1,4 @@
-﻿# Standalone reproduction and demonstration
+# Standalone reproduction and demonstration
 
 This is a publication view. Article bodies, Transformer weights, embedding caches,
 private speeches and backup decks are deliberately absent. Historical provenance
@@ -141,15 +141,14 @@ recovered sensitivity models remain in the original research workspace and commi
 65e2f731, not the optimized candidate. Detailed memory CSVs are excluded; runtime
 JSONs, child-memory summaries, run summaries and parameter checks remain.
 
-Do not edit/regenerate `deliverables/corrected/main_presentation.pptx` or `.pdf`
-in this branch. Slide 1/page 1 still contains `[Student name]`, `[Student ID]`,
-`[University / course]` and `[Date]`. Ten slides and the private 424-word speech
-are preserved; speech and backup decks stay outside publication. Final PDF export
-and speech alignment will be checked after the teammate completes the design.
-Before a future merge, fetch origin and merge latest origin/main into this branch;
-retain the teammate's latest presentation assets when resolving binary conflicts.
-Review the resulting diff before merging packaging into main. Do not copy a stale
-presentation from the research workspace. No merge or push is part of this handoff.
+The definitive `deliverables/corrected/main_presentation.pptx` and matching PDF
+contain eleven slides/pages, preserving the teammate's design and supplied author
+names. The approved slide 8 scientific caveat is included. Speaker notes, prior/new
+speeches and backup decks remain local. Speech timing is deferred by the user;
+the five-minute limit still requires rehearsal, with demonstration separate.
+Future presentation edits must preserve the latest teammate changes. Fetch latest
+origin/main before integrating any further work; never restore an older research
+presentation over the definitive deck.
 An extracted submission must omit `.git` (including a worktree pointer).
 
 Historical one-off preservation/audit utilities such as `file_audit.py`, `final_integrity.py`, `verify_candidate.py`, `finish_reuters_neural.py` and `finish_scientific_analysis_phase3.py` retain their chronological context and are not standalone replay entry points. They are not invoked by the supported corrected workflow. Their old private snapshots are not necessary to run the public quick checks or corrected replay. Original numerical/provenance records are intentionally unchanged.
