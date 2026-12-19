@@ -1,0 +1,8 @@
+{
+  "strategy": "most_frequent",
+  "seed": 42,
+  "fit_split": "train",
+  "training_documents": 503,
+  "training_majority_author": "MatthewBunce",
+  "fitting_seconds": 0.002023099979851395
+}

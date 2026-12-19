@@ -1,0 +1,17 @@
+protocol,record_id,l2_distance,original_nnz,corrected_nnz
+guardian_A,Guardian/Guardian_original/UK/peterpreston/007.txt,0.04884052202161455,433,432
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/001.txt,0.08156200787241753,445,442
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/002.txt,0.08660016828835194,437,434
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/004.txt,0.08584123666210661,409,406
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/005.txt,0.09453024301562564,389,386
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/006.txt,0.08977606197154563,361,358
+guardian_A,Guardian/Guardian_original/World/georgemonbiot/010.txt,0.08599412320922045,440,437
+guardian_A,Guardian/Guardian_original/World/nickcohen/004.txt,0.10137167553625506,478,473
+guardian_B,Guardian/Guardian_original/UK/peterpreston/007.txt,0.0541011688550359,414,413
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/001.txt,0.0,390,390
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/002.txt,0.0,382,382
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/004.txt,0.0,388,388
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/005.txt,0.0,394,394
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/006.txt,0.0,350,350
+guardian_B,Guardian/Guardian_original/World/georgemonbiot/010.txt,0.0,373,373
+guardian_B,Guardian/Guardian_original/World/nickcohen/004.txt,0.07806997738816791,415,412

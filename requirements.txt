@@ -1,0 +1,5 @@
+# Classical notebooks and read-only regression checks (Python 3.11).
+-r audits/guardian/requirements.txt
+scipy==1.15.2
+scikit-learn==1.6.1
+# Transformer dependencies remain pinned in results/transformer_embeddings/requirements.txt.

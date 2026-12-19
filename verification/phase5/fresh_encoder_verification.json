@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "model": "transformer_embeddings",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/001.txt",
+      "max_absolute_difference": 0.0,
+      "tolerance_atol": 2e-06,
+      "tolerance_rtol": 2e-05,
+      "fresh_inference": true,
+      "token_count": 1648,
+      "chunk_count": 7,
+      "min_chunk_tokens": 124,
+      "max_chunk_tokens": 254
+    },
+    {
+      "model": "transformer_embeddings",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/002.txt",
+      "max_absolute_difference": 0.0,
+      "tolerance_atol": 2e-06,
+      "tolerance_rtol": 2e-05,
+      "fresh_inference": true,
+      "token_count": 928,
+      "chunk_count": 4,
+      "min_chunk_tokens": 166,
+      "max_chunk_tokens": 254
+    },
+    {
+      "model": "transformer_embeddings",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/003.txt",
+      "max_absolute_difference": 0.0,
+      "tolerance_atol": 2e-06,
+      "tolerance_rtol": 2e-05,
+      "fresh_inference": true,
+      "token_count": 1672,
+      "chunk_count": 7,
+      "min_chunk_tokens": 148,
+      "max_chunk_tokens": 254
+    },
+    {
+      "model": "mpnet_embeddings",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/001.txt",
+      "max_absolute_difference": 0.0,
+      "tolerance_atol": 2e-06,
+      "tolerance_rtol": 2e-05,
+      "fresh_inference": true,
+      "token_count": 1648,
+      "chunk_count": 5,
+      "min_chunk_tokens": 120,
+      "max_chunk_tokens": 382
+    }
+  ],
+  "scope": "Three original MiniLM and one original historical MPNet complete articles; not a full fresh corpus re-encoding"
+}

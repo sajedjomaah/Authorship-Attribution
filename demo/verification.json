@@ -1,0 +1,610 @@
+{
+  "status": "passed",
+  "live_checks": 24,
+  "fallback_checks": 54,
+  "elapsed_seconds": 28.163393599999836,
+  "model_fitting": false,
+  "article_bodies_exported": false,
+  "results": [
+    {
+      "protocol": "guardian_A",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "model": "stylometry",
+      "true_author": "catherinebennett",
+      "predicted_author": "catherinebennett",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.01871289999689907,
+      "top_three": [
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 7.428572947211464
+        },
+        {
+          "author": "peterpreston",
+          "uncalibrated_score": 1.9785656646492467
+        },
+        {
+          "author": "maryriddell",
+          "uncalibrated_score": 0.4091337763974399
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "model": "minilm",
+      "true_author": "catherinebennett",
+      "predicted_author": "catherinebennett",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 19.409119699994335,
+      "top_three": [
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 5.222765702496337
+        },
+        {
+          "author": "pollytoynbee",
+          "uncalibrated_score": 1.6556744192627186
+        },
+        {
+          "author": "simonhoggart",
+          "uncalibrated_score": 1.6450547749699875
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "model": "neural-frozen",
+      "true_author": "catherinebennett",
+      "predicted_author": "catherinebennett",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.9286712000030093,
+      "top_three": [
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 0.17544879019260406
+        },
+        {
+          "author": "peterpreston",
+          "uncalibrated_score": 0.09067760407924652
+        },
+        {
+          "author": "simonhoggart",
+          "uncalibrated_score": 0.04709639400243759
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "model": "neural-partial",
+      "true_author": "catherinebennett",
+      "predicted_author": "catherinebennett",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.8146722000092268,
+      "top_three": [
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 0.45764705538749695
+        },
+        {
+          "author": "simonhoggart",
+          "uncalibrated_score": 0.08885539323091507
+        },
+        {
+          "author": "peterpreston",
+          "uncalibrated_score": 0.07302111387252808
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "model": "neural-full",
+      "true_author": "catherinebennett",
+      "predicted_author": "catherinebennett",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.8432769000064582,
+      "top_three": [
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 0.5596620440483093
+        },
+        {
+          "author": "simonhoggart",
+          "uncalibrated_score": 0.10937455296516418
+        },
+        {
+          "author": "royhattersley",
+          "uncalibrated_score": 0.09385903179645538
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "difficult",
+      "record_id": "Guardian/Guardian_original/Politics/zoewilliams/004.txt",
+      "model": "stylometry",
+      "true_author": "zoewilliams",
+      "predicted_author": "peterpreston",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.02409689998603426,
+      "top_three": [
+        {
+          "author": "peterpreston",
+          "uncalibrated_score": 3.7591527740569615
+        },
+        {
+          "author": "zoewilliams",
+          "uncalibrated_score": 2.889958279344015
+        },
+        {
+          "author": "simonhoggart",
+          "uncalibrated_score": 2.8477667347540963
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_A",
+      "example": "recovered",
+      "record_id": "Guardian/Guardian_original/Politics/georgemonbiot/006.txt",
+      "model": "stylometry",
+      "true_author": "georgemonbiot",
+      "predicted_author": "georgemonbiot",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.027413299976615235,
+      "top_three": [
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 4.396480572511928
+        },
+        {
+          "author": "pollytoynbee",
+          "uncalibrated_score": 3.4103778428130993
+        },
+        {
+          "author": "willhutton",
+          "uncalibrated_score": 1.3681055302379292
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "model": "stylometry",
+      "true_author": "georgemonbiot",
+      "predicted_author": "georgemonbiot",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.02111589998821728,
+      "top_three": [
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 5.860335827468166
+        },
+        {
+          "author": "hugoyoung",
+          "uncalibrated_score": 2.07733704764999
+        },
+        {
+          "author": "jonathanfreedland",
+          "uncalibrated_score": 1.4686749048854315
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "model": "minilm",
+      "true_author": "georgemonbiot",
+      "predicted_author": "georgemonbiot",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.699323100008769,
+      "top_three": [
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 12.725876677453659
+        },
+        {
+          "author": "hugoyoung",
+          "uncalibrated_score": 2.8277021159693367
+        },
+        {
+          "author": "willhutton",
+          "uncalibrated_score": 2.2932274039030274
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "model": "neural-frozen",
+      "true_author": "georgemonbiot",
+      "predicted_author": "jonathanfreedland",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.7595596000028308,
+      "top_three": [
+        {
+          "author": "jonathanfreedland",
+          "uncalibrated_score": 0.0905105471611023
+        },
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 0.059904225170612335
+        },
+        {
+          "author": "willhutton",
+          "uncalibrated_score": 0.02329666167497635
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "model": "neural-partial",
+      "true_author": "georgemonbiot",
+      "predicted_author": "georgemonbiot",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.7841057000041474,
+      "top_three": [
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 0.42949339747428894
+        },
+        {
+          "author": "willhutton",
+          "uncalibrated_score": 0.24146318435668945
+        },
+        {
+          "author": "jonathanfreedland",
+          "uncalibrated_score": 0.16035783290863037
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "correct",
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "model": "neural-full",
+      "true_author": "georgemonbiot",
+      "predicted_author": "georgemonbiot",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.7427708000177518,
+      "top_three": [
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 0.5926654934883118
+        },
+        {
+          "author": "willhutton",
+          "uncalibrated_score": 0.4982719123363495
+        },
+        {
+          "author": "hugoyoung",
+          "uncalibrated_score": 0.19797581434249878
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "difficult",
+      "record_id": "Guardian/Guardian_original/World/pollytoynbee/009.txt",
+      "model": "stylometry",
+      "true_author": "pollytoynbee",
+      "predicted_author": "jonathanfreedland",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.024504600005457178,
+      "top_three": [
+        {
+          "author": "jonathanfreedland",
+          "uncalibrated_score": 3.8158566686138045
+        },
+        {
+          "author": "pollytoynbee",
+          "uncalibrated_score": 2.5027086506125515
+        },
+        {
+          "author": "peterpreston",
+          "uncalibrated_score": 2.0571459982378055
+        }
+      ]
+    },
+    {
+      "protocol": "guardian_B",
+      "example": "recovered",
+      "record_id": "Guardian/Guardian_original/World/hugoyoung/004.txt",
+      "model": "stylometry",
+      "true_author": "hugoyoung",
+      "predicted_author": "hugoyoung",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.025285599986091256,
+      "top_three": [
+        {
+          "author": "hugoyoung",
+          "uncalibrated_score": 3.411322833592896
+        },
+        {
+          "author": "georgemonbiot",
+          "uncalibrated_score": 1.1919250903283296
+        },
+        {
+          "author": "catherinebennett",
+          "uncalibrated_score": 1.0174290866595148
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "tfidf",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.06892469999729656,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 3.9091151142549907
+        },
+        {
+          "author": "ScottHillis",
+          "uncalibrated_score": 0.49640022417291446
+        },
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 0.28691868838169743
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "stylometry",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.018408100004307926,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 5.873276180549983
+        },
+        {
+          "author": "PeterHumphrey",
+          "uncalibrated_score": 5.7632009072875805
+        },
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 4.76165355280706
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "minilm",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.3852859000035096,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 17.02176768653714
+        },
+        {
+          "author": "MatthewBunce",
+          "uncalibrated_score": 4.302096521423114
+        },
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 4.03266009043014
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "neural-frozen",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.6446456999983639,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 1.4763858318328857
+        },
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 0.13030390441417694
+        },
+        {
+          "author": "MatthewBunce",
+          "uncalibrated_score": 0.032716892659664154
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "neural-partial",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.6222587999945972,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 3.6769399642944336
+        },
+        {
+          "author": "MatthewBunce",
+          "uncalibrated_score": 0.1011108011007309
+        },
+        {
+          "author": "LydiaZajc",
+          "uncalibrated_score": 0.06918368488550186
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "correct",
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "model": "neural-full",
+      "true_author": "KarlPenhaul",
+      "predicted_author": "KarlPenhaul",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.5973977000103332,
+      "top_three": [
+        {
+          "author": "KarlPenhaul",
+          "uncalibrated_score": 3.263747453689575
+        },
+        {
+          "author": "KevinDrawbaugh",
+          "uncalibrated_score": 0.047809332609176636
+        },
+        {
+          "author": "LynnleyBrowning",
+          "uncalibrated_score": 0.03507446497678757
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "difficult",
+      "record_id": "C50test/LydiaZajc/555388newsML.txt",
+      "model": "tfidf",
+      "true_author": "LydiaZajc",
+      "predicted_author": "KevinDrawbaugh",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.051535200007492676,
+      "top_three": [
+        {
+          "author": "KevinDrawbaugh",
+          "uncalibrated_score": 1.723660335276162
+        },
+        {
+          "author": "LydiaZajc",
+          "uncalibrated_score": 1.3576720545535168
+        },
+        {
+          "author": "TimFarrand",
+          "uncalibrated_score": 1.194013904804571
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "difficult",
+      "record_id": "C50test/LydiaZajc/555388newsML.txt",
+      "model": "stylometry",
+      "true_author": "LydiaZajc",
+      "predicted_author": "TimFarrand",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.017096700001275167,
+      "top_three": [
+        {
+          "author": "TimFarrand",
+          "uncalibrated_score": 7.640320830761845
+        },
+        {
+          "author": "MatthewBunce",
+          "uncalibrated_score": 7.010570278812799
+        },
+        {
+          "author": "LydiaZajc",
+          "uncalibrated_score": 5.6637588712912414
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "recovered",
+      "record_id": "C50test/ScottHillis/375417newsML.txt",
+      "model": "tfidf",
+      "true_author": "ScottHillis",
+      "predicted_author": "JaneMacartney",
+      "correct": false,
+      "matches_official": true,
+      "seconds": 0.04098560000420548,
+      "top_three": [
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 1.6089195484105867
+        },
+        {
+          "author": "MureDickie",
+          "uncalibrated_score": 1.4269548609865557
+        },
+        {
+          "author": "ScottHillis",
+          "uncalibrated_score": 1.1234734561889885
+        }
+      ]
+    },
+    {
+      "protocol": "reuters",
+      "example": "recovered",
+      "record_id": "C50test/ScottHillis/375417newsML.txt",
+      "model": "stylometry",
+      "true_author": "ScottHillis",
+      "predicted_author": "ScottHillis",
+      "correct": true,
+      "matches_official": true,
+      "seconds": 0.013893800001824275,
+      "top_three": [
+        {
+          "author": "ScottHillis",
+          "uncalibrated_score": 6.063484745011291
+        },
+        {
+          "author": "JaneMacartney",
+          "uncalibrated_score": 3.4817412550228664
+        },
+        {
+          "author": "TimFarrand",
+          "uncalibrated_score": 3.2394606283911602
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "test",
+  "protocol": "guardian_A",
+  "mode": "frozen",
+  "process_exit_code": 0,
+  "action_wall_seconds": 44.08311889998731,
+  "sampled_peak_rss_mib": 4.2578125,
+  "process_peak_working_set_mib": 679.79296875,
+  "memory_sampling_seconds": 1,
+  "log": "results\\guardian_neural\\logs\\guardian_A_frozen_test.log"
+}

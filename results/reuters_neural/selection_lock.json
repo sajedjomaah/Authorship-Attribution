@@ -1,0 +1,101 @@
+{
+  "locked_utc": "2026-12-19T02:19:07.821802+00:00",
+  "all_nine_completed_before_test": true,
+  "head_initialization_by_seed": {
+    "42": "0841134754aa496b8a718005b69dcaaadd58d08284eb38934246c964f8720058",
+    "43": "54e610b2d67a4cc46372d5cfad639839b5646650f397ae4cf3f39537f10aebde",
+    "44": "2a307e16e082cbae96cdd529e608b2adc0995a545acbe5bc9bbc746d5577fa1b"
+  },
+  "runs": {
+    "frozen_seed_42": {
+      "mode": "frozen",
+      "seed": 42,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_42",
+      "selected_epoch": 4,
+      "validation_macro_f1": 0.7389141844854777,
+      "checkpoint_sha256": "50d4285bbbf0f95d3f38f01aae39fecff057ed9f0eabe757970c479e45c3ef07",
+      "configuration_sha256": "4baeaffc2abf3452ea8d0fb0fb51393cb1eb96729e1ab042b4c9835765695f8b",
+      "history_sha256": "84912cb4e816b4853a029d7f4c3b903c58beff736f19f722d6cb18163678ab70"
+    },
+    "partial_seed_42": {
+      "mode": "partial",
+      "seed": 42,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_42",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.7519716394716395,
+      "checkpoint_sha256": "1711b7feb25138ef7f1efdf75fd60636bbd29c1dfe6a6b721e0c3af1b2852326",
+      "configuration_sha256": "0c78117180024744b67b6862ba050f6282beefdad162110bd29946f8a98b1b93",
+      "history_sha256": "4ed260ed30d70002c49feec779b611e5d84e1ee3de06440be9abf0615726f7b1"
+    },
+    "full_seed_42": {
+      "mode": "full",
+      "seed": 42,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\full\\seed_42",
+      "selected_epoch": 4,
+      "validation_macro_f1": 0.7533009051227674,
+      "checkpoint_sha256": "5bd3ddaf8471c1ed5e34ed53a4b29715b8c972896206717ca181a10ff43ecf4d",
+      "configuration_sha256": "20999b99e457083c8b7a97e13b057df9c29b79d36a42ca09852bfd9d375dc45e",
+      "history_sha256": "8875fc63d7ac6cf7e004e0f20f98c02818b6b615061257518db55b6da61b4461"
+    },
+    "frozen_seed_43": {
+      "mode": "frozen",
+      "seed": 43,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_43",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.7588234138076626,
+      "checkpoint_sha256": "ce3afd2be3b832d7dd1d8b20fa42ea813261fc57a85598dbfa92e52b083efe50",
+      "configuration_sha256": "81a92fc688b70cdcba462de9be02708e0adf152b87b56455d3f74c8eda5e1cb9",
+      "history_sha256": "9ab79012cbbe386322831dcced18700a43108744cb79d2d0b5c2d8d2c6f68769"
+    },
+    "partial_seed_43": {
+      "mode": "partial",
+      "seed": 43,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_43",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.7775294880558039,
+      "checkpoint_sha256": "e90e6ae2a8a1d2ecf94aeca3a1574e6eefac789548202fc250f51bcd6eefdd30",
+      "configuration_sha256": "3e1c959dd73f771565c523e568d8dae2392e34c481919a25b0ea2e0806d3ac00",
+      "history_sha256": "9f8fbd9f8e9b5abb780b841fa9ded05880335a65f4aa7727b1b167a8046d8d44"
+    },
+    "full_seed_43": {
+      "mode": "full",
+      "seed": 43,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\full\\seed_43",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.7567184321009125,
+      "checkpoint_sha256": "7feaaf605c197df8cb99d565f9357c7aa092b612dc5983bd94978e3f17b57600",
+      "configuration_sha256": "0b8bc0288bea22483537405f23026be10ef62002edea7e0ecf5f8053a5e53655",
+      "history_sha256": "a009f9fc0c01fd908920c225051246c8bba82e151e2defd3e02a941d276e198e"
+    },
+    "frozen_seed_44": {
+      "mode": "frozen",
+      "seed": 44,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_44",
+      "selected_epoch": 3,
+      "validation_macro_f1": 0.7381061349024736,
+      "checkpoint_sha256": "423a0cf2a8b28a7ed782f5bd446e228df599eaf95b1ec3864ade8a90e71de32b",
+      "configuration_sha256": "4aada15392e8317b5f2a79d90052f5626fa499bc6b370bbf22ea739da49d7fce",
+      "history_sha256": "067f7aba29c98a9ded20a393afa79aee0cdb1bf6aa3dfd520081ec7d5af34936"
+    },
+    "partial_seed_44": {
+      "mode": "partial",
+      "seed": 44,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_44",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.7576154234956414,
+      "checkpoint_sha256": "0521415eeb5a96218f2a03192822a1c948a6f20c7572520671612bfc847a4db1",
+      "configuration_sha256": "4900875cf9f9036a8b8544816681f54b5a8f129d1a1ea62f184ff5961fb4e4ea",
+      "history_sha256": "6eca4e01b9ee26ef0baaf7d4dcd5a27f48f08ebee10785177955ba6b0ef7aaf6"
+    },
+    "full_seed_44": {
+      "mode": "full",
+      "seed": 44,
+      "run_directory": "results\\minilm_finetuning\\reuters\\official\\full\\seed_44",
+      "selected_epoch": 4,
+      "validation_macro_f1": 0.7688211238067579,
+      "checkpoint_sha256": "0da24d6c27c3154a40392e62753ddb9398b0ff68dc2bb2c7d9d4d42bc0e9117c",
+      "configuration_sha256": "8e5a2cc804c750ea6752a9c6c17f51505c9b6c0c7cfd36d50778d34b8e9efecb",
+      "history_sha256": "4dd8c3c2c4030d1a64355ffb2f8dc0d9b4fcd4d8fe0ad5e789984599fce163d0"
+    }
+  }
+}

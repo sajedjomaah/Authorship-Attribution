@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "Guardian": [
+    {
+      "folder": "tfidf_baseline",
+      "experiment": "A",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "tfidf_baseline",
+      "experiment": "B",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "stylometric",
+      "experiment": "A",
+      "selected_C": 1.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "stylometric",
+      "experiment": "B",
+      "selected_C": 1.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "transformer_embeddings",
+      "experiment": "A",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "transformer_embeddings",
+      "experiment": "B",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "mpnet_embeddings",
+      "experiment": "A",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    },
+    {
+      "folder": "mpnet_embeddings",
+      "experiment": "B",
+      "selected_C": 10.0,
+      "predictions_confusions_reports_match": true
+    }
+  ],
+  "Guardian_prepared_pool_and_manifest_hashes_exact": true,
+  "Guardian_93_features_match": true,
+  "Reuters": [
+    {
+      "method": "tfidf",
+      "held_out_CPU_inference_predictions": 636,
+      "matches_saved": true,
+      "training_repeated": false
+    },
+    {
+      "method": "stylometry",
+      "held_out_CPU_inference_predictions": 636,
+      "matches_saved": true,
+      "training_repeated": false
+    },
+    {
+      "method": "minilm",
+      "held_out_CPU_inference_predictions": 636,
+      "matches_saved": true,
+      "training_repeated": false
+    }
+  ],
+  "Reuters_scope": "Existing fitted LR models, existing verified cached embeddings, full held-out predictions. No Reuters fitting, source preparation regeneration or neural training repeated."
+}

@@ -1,0 +1,10 @@
+{
+  "method": "minilm",
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.8220310223271591,
+  "validation_accuracy": 0.823076923076923,
+  "selection_rule": "macro-F1, then smaller C",
+  "selection_seconds": 0.4111558999866247,
+  "test_used": false,
+  "fitted_model_sha256": "69a0b3051b79f11dfd4b4eb1542e9dd8abe54c3eea5a098dc2feb5498daeeed7"
+}

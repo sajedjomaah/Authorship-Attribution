@@ -1,0 +1,2 @@
+# Add to the preserved Reuters CPU environment; English resources pinned by protocol SHA.
+nltk==3.9.1

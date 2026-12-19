@@ -1,0 +1,44 @@
+test_attention_mask_special_tokens_and_document_weights (test_embeddings.EmbeddingUnitTests.test_attention_mask_special_tokens_and_document_weights) ... ok
+test_boundaries_empty_and_weighted_normalization (test_embeddings.EmbeddingUnitTests.test_boundaries_empty_and_weighted_normalization) ... ok
+test_cache_hits_invalidation_and_corruption_checks (test_embeddings.EmbeddingUnitTests.test_cache_hits_invalidation_and_corruption_checks) ... ok
+test_frozen_loader_preserves_download_and_model_flags (test_embeddings.EmbeddingUnitTests.test_frozen_loader_preserves_download_and_model_flags) ... ok
+test_mpnet_adapter_and_shared_orchestration (test_embeddings.EmbeddingUnitTests.test_mpnet_adapter_and_shared_orchestration) ... ok
+test_saved_cache_scalers_and_prediction_reconstruction (test_embeddings.SavedEmbeddingTests.test_saved_cache_scalers_and_prediction_reconstruction) ... ok
+test_accumulation_including_incomplete_group (test_minilm_finetuning.MiniLMTests.test_accumulation_including_incomplete_group) ... ok
+test_author_mapping_and_cached_mode_guard (test_minilm_finetuning.MiniLMTests.test_author_mapping_and_cached_mode_guard) ... ok
+test_checkpoint_roundtrip (test_minilm_finetuning.MiniLMTests.test_checkpoint_roundtrip) ... ok
+test_cli_default_is_plan_only_and_template_disabled (test_minilm_finetuning.MiniLMTests.test_cli_default_is_plan_only_and_template_disabled) ... ok
+test_fifteen_run_matrix (test_minilm_finetuning.MiniLMTests.test_fifteen_run_matrix) ... ok
+test_fixed_protocols_labels_and_no_official_test_in_development (test_minilm_finetuning.MiniLMTests.test_fixed_protocols_labels_and_no_official_test_in_development) ... ok
+test_freezing_gradients_updates_and_modes (test_minilm_finetuning.MiniLMTests.test_freezing_gradients_updates_and_modes) ... ok
+test_gradient_flow_from_every_encoder_chunk_batch (test_minilm_finetuning.MiniLMTests.test_gradient_flow_from_every_encoder_chunk_batch) ... ok
+test_matched_initialization_and_fresh_instances (test_minilm_finetuning.MiniLMTests.test_matched_initialization_and_fresh_instances) ... ok
+test_one_prediction_one_scalar_loss (test_minilm_finetuning.MiniLMTests.test_one_prediction_one_scalar_loss) ... ok
+test_optimizer_groups (test_minilm_finetuning.MiniLMTests.test_optimizer_groups) ... ok
+test_padding_exclusion (test_minilm_finetuning.MiniLMTests.test_padding_exclusion) ... ok
+test_token_coverage_and_limit (test_minilm_finetuning.MiniLMTests.test_token_coverage_and_limit) ... ok
+test_validation_selection_earlier_tie_and_early_stop (test_minilm_finetuning.MiniLMTests.test_validation_selection_earlier_tie_and_early_stop) ... ok
+test_weighted_document_and_multichunk_gradients (test_minilm_finetuning.MiniLMTests.test_weighted_document_and_multichunk_gradients) ... ok
+test_ablation_validation_only_and_selection (test_regression.SavedArtifactTests.test_ablation_validation_only_and_selection) ... ok
+test_historical_file_integrity (test_regression.SavedArtifactTests.test_historical_file_integrity) ... ok
+test_metrics_reports_confusions_and_export_equivalence (test_regression.SavedArtifactTests.test_metrics_reports_confusions_and_export_equivalence) ... ok
+test_prepared_data_and_all_saved_features (test_regression.SavedArtifactTests.test_prepared_data_and_all_saved_features) ... ok
+test_saved_stylometric_scalers_and_predictions (test_regression.SavedArtifactTests.test_saved_stylometric_scalers_and_predictions) ... ok
+test_attach_texts_preserves_order_and_rejects_bad_inputs (test_regression.UnitTests.test_attach_texts_preserves_order_and_rejects_bad_inputs) ... ok
+test_development_generator_requires_explicit_overwrite (test_regression.UnitTests.test_development_generator_requires_explicit_overwrite) ... ok
+test_feature_definitions_and_edge_cases (test_regression.UnitTests.test_feature_definitions_and_edge_cases) ... ok
+test_refactored_notebooks_preserve_outputs_and_parse (test_regression.UnitTests.test_refactored_notebooks_preserve_outputs_and_parse) ... ok
+test_scientific_configuration_assignments_unchanged (test_regression.UnitTests.test_scientific_configuration_assignments_unchanged) ... ok
+test_selection_matches_original_synthetic_runs (test_regression.UnitTests.test_selection_matches_original_synthetic_runs) ... ok
+test_tfidf_and_ablation_wrappers_match_original (test_regression.UnitTests.test_tfidf_and_ablation_wrappers_match_original) ... ok
+test_tie_breaks_are_phase_specific_and_stable (test_regression.UnitTests.test_tie_breaks_are_phase_specific_and_stable) ... ok
+test_prepared_manifest_and_source_hashes (test_reuters_preparation.ReutersArtifactTests.test_prepared_manifest_and_source_hashes) ... ok
+test_cross_partition_reuse_quarantines_whole_group (test_reuters_preparation.ReutersUnitTests.test_cross_partition_reuse_quarantines_whole_group) ... ok
+test_narrow_cleaning_preserves_prose_and_paragraphs (test_reuters_preparation.ReutersUnitTests.test_narrow_cleaning_preserves_prose_and_paragraphs) ... ok
+test_selection_is_metadata_only_and_reproducible (test_reuters_preparation.ReutersUnitTests.test_selection_is_metadata_only_and_reproducible) ... ok
+test_sparse_duplicate_detection_matches_guardian (test_reuters_preparation.ReutersUnitTests.test_sparse_duplicate_detection_matches_guardian) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 8.082s
+
+OK

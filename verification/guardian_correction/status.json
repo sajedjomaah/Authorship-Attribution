@@ -1,0 +1,13 @@
+{
+  "status": "awaiting_user_approval",
+  "audit_complete": true,
+  "candidate_data_created": true,
+  "confirmed_articles": 8,
+  "uncertain_articles": 1,
+  "model_training_executed": false,
+  "model_inference_executed": false,
+  "official_results_replaced": false,
+  "next_recommended_scope": "Resolve retained activity-box policy and approve Stage 0/1 fixed-model sensitivity first",
+  "zip_created": false,
+  "github_push_executed": false
+}

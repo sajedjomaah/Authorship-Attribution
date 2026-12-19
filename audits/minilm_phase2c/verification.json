@@ -1,0 +1,11 @@
+{
+  "scope": "Verification only; no official experiment launched",
+  "official_test_articles_used": false,
+  "guardian_candidate_count": 34,
+  "selection": "Median and p90 train; p25 temporary holdout, all drawn from original train; Guardian intersection of A/B train IDs",
+  "memory_note": "RSS includes verification snapshots; peak working set is cumulative for this process, not an isolated mode benchmark",
+  "estimate_note": "Linear extrapolation from two training articles and one temporary training-only holdout, five epochs plus one final test inference estimate; test articles were not processed for timing. No early stopping/cache savings. Add 30-100% for variability, throttling and IO.",
+  "estimated_15_run_hours": 5.027694163100621,
+  "checkpoints": "All verification checkpoints deleted with TemporaryDirectory; no official outputs",
+  "estimated_15_run_training_validation_hours": 4.766927550265124
+}

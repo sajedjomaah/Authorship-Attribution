@@ -1,0 +1,7 @@
+protocol,method,fit_seconds,features
+guardian_A,tfidf,2.59120530000655,5854
+guardian_A,stylometry,0.2729523999732919,93
+guardian_A,minilm,0.5529837000067346,384
+guardian_B,tfidf,2.421447500004433,5712
+guardian_B,stylometry,0.2401642000186257,93
+guardian_B,minilm,0.4388436999870464,384

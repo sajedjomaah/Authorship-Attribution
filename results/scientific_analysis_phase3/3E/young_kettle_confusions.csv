@@ -1,0 +1,13 @@
+protocol,method,true_author,predicted_author,count
+guardian_A,tfidf,hugoyoung,martinkettle,0
+guardian_A,tfidf,martinkettle,hugoyoung,1
+guardian_A,stylometry,hugoyoung,martinkettle,0
+guardian_A,stylometry,martinkettle,hugoyoung,4
+guardian_A,minilm,hugoyoung,martinkettle,2
+guardian_A,minilm,martinkettle,hugoyoung,3
+guardian_B,tfidf,hugoyoung,martinkettle,0
+guardian_B,tfidf,martinkettle,hugoyoung,2
+guardian_B,stylometry,hugoyoung,martinkettle,0
+guardian_B,stylometry,martinkettle,hugoyoung,1
+guardian_B,minilm,hugoyoung,martinkettle,1
+guardian_B,minilm,martinkettle,hugoyoung,2

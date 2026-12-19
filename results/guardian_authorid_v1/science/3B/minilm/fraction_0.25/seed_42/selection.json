@@ -1,0 +1,40 @@
+{
+  "selected_C": 1.0,
+  "validation_macro_f1": 0.7171799449743473,
+  "validation_accuracy": 0.7307692307692307,
+  "model_sha256": "7e45e77d0d53789fbcc8fa246a26cbaeb95ac229dc0899d185b6c5fdb9200a86",
+  "training_ids_sha256": "015e4dfab82bb647a4544fa52d8d3066e00b3220022434d8fbf79c81b38abbf4",
+  "train_count": 119,
+  "features": 384,
+  "classifier_config": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "tol": 0.0001
+  },
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "labels": [
+    "JaneMacartney",
+    "JimGilchrist",
+    "KarlPenhaul",
+    "KevinDrawbaugh",
+    "LydiaZajc",
+    "LynnleyBrowning",
+    "MatthewBunce",
+    "MureDickie",
+    "PeterHumphrey",
+    "ScottHillis",
+    "SimonCowell",
+    "TanEeLyn",
+    "TimFarrand"
+  ],
+  "target": "author",
+  "scaled": true,
+  "accuracy_tiebreak": false,
+  "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+  "test_used": false
+}

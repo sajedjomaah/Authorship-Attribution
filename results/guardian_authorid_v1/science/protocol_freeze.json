@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+  "frozen_utc": "2026-12-19T05:25:41.042423+00:00",
+  "protocol_file": "configs\\scientific_analysis_phase3.json",
+  "scientific_experiments_started": false,
+  "predecessor_sha256": "23393387827b0dae8e9235592f2d9b87d67eb0a522faaf94a15aa8774bdc4596",
+  "pre_execution_clarification": "Synthetic test identified curly-contraction tokenization mismatch; normalize tagger input only to fulfill the existing auxiliary preservation rule. No scientific fits executed, no scientific settings changed."
+}

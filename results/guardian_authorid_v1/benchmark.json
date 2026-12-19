@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "data_version": "guardian-authorid-v1",
+  "pool_sha256": "0f8e94436526727777dd6b165db8b111f15eb51f9a9aed012b95e1cc7ecb6c41",
+  "completed_utc": "2026-12-19T14:08:50.785168+00:00",
+  "uncertain_activity_box": "retained with disclosure",
+  "historical_results_preserved": true,
+  "Reuters_experiments_repeated": 0,
+  "configuration_path_mapping": {
+    "data/guardian_prepared": "data/guardian_prepared_authorid_v1",
+    "results/minilm_finetuning/guardian": "results/guardian_authorid_v1/neural/guardian"
+  },
+  "reproduction_workspace": "verification/guardian_correction/local/workspace",
+  "model_selection": "Original grids, tie rules, seeds and configurations; corrected validation only; six checkpoints locked before test"
+}

@@ -1,0 +1,849 @@
+{
+  "included_overlay_files": 2035,
+  "excluded_files": [
+    {
+      "path": "deliverables/corrected/.gitignore",
+      "bytes": 22,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/backup_presentation.pdf",
+      "bytes": 811382,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/backup_presentation.pptx",
+      "bytes": 257523,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/emergency_speech.docx",
+      "bytes": 37933,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/emergency_speech.md",
+      "bytes": 2703,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/emergency_speech.pdf",
+      "bytes": 61360,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/main_speech.docx",
+      "bytes": 38378,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/main_speech.md",
+      "bytes": 3755,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/main_speech.pdf",
+      "bytes": 62017,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/phase5_checklist.docx",
+      "bytes": 39255,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/phase5_checklist.md",
+      "bytes": 1425,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/phase5_checklist.pdf",
+      "bytes": 63347,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/pip_check.txt",
+      "bytes": 31,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/professor_qa.docx",
+      "bytes": 44435,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/professor_qa.md",
+      "bytes": 18974,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/professor_qa.pdf",
+      "bytes": 77127,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/project_map.md",
+      "bytes": 1496,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/proposed_file_inventory.csv",
+      "bytes": 145877,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/proposed_sizes.json",
+      "bytes": 351,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/publication_plan.md",
+      "bytes": 3033,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/qa/backup_presentation_contact_01.jpg",
+      "bytes": 194448,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/backup_presentation_contact_02.jpg",
+      "bytes": 195346,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/backup_presentation_contact_03.jpg",
+      "bytes": 196162,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/backup_presentation_contact_04.jpg",
+      "bytes": 191970,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/backup_presentation_contact_05.jpg",
+      "bytes": 117525,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/dashboard_initial.png",
+      "bytes": 124116,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/dashboard_prediction.png",
+      "bytes": 124596,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/main_presentation_contact_01.jpg",
+      "bytes": 204694,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/qa/main_presentation_contact_02.jpg",
+      "bytes": 146353,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/corrected/regression_tests.txt",
+      "bytes": 8666,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/rubric_compliance.csv",
+      "bytes": 5475,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/rubric_compliance.docx",
+      "bytes": 39601,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/rubric_compliance.md",
+      "bytes": 8225,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/rubric_compliance.pdf",
+      "bytes": 65625,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/speaker_notes.docx",
+      "bytes": 38612,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/speaker_notes.md",
+      "bytes": 3740,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/speaker_notes.pdf",
+      "bytes": 62341,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/speech_timing.csv",
+      "bytes": 899,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/timing_guide.docx",
+      "bytes": 37240,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/timing_guide.md",
+      "bytes": 1194,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/corrected/timing_guide.pdf",
+      "bytes": 59737,
+      "reason": "Personal preparation or redundant local material"
+    },
+    {
+      "path": "deliverables/final/.gitignore",
+      "bytes": 22,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/README.md",
+      "bytes": 2881,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/backup_presentation.pdf",
+      "bytes": 811358,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/backup_presentation.pptx",
+      "bytes": 258920,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/confusion_guardian_a.png",
+      "bytes": 56392,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/confusion_reuters.png",
+      "bytes": 62539,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/deck_structure.json",
+      "bytes": 567,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/demonstration_guide.docx",
+      "bytes": 38782,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/demonstration_guide.md",
+      "bytes": 4543,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/demonstration_guide.pdf",
+      "bytes": 62558,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/emergency_speech.docx",
+      "bytes": 37926,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/emergency_speech.md",
+      "bytes": 2693,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/emergency_speech.pdf",
+      "bytes": 61346,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/main_presentation.pdf",
+      "bytes": 505982,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/main_presentation.pptx",
+      "bytes": 73227,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/main_speech.docx",
+      "bytes": 38374,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/main_speech.md",
+      "bytes": 3757,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/main_speech.pdf",
+      "bytes": 62008,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/numerical_evidence.json",
+      "bytes": 9692,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/official_results.csv",
+      "bytes": 1747,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/phase5_checklist.docx",
+      "bytes": 39174,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/phase5_checklist.md",
+      "bytes": 5479,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/phase5_checklist.pdf",
+      "bytes": 63137,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/pip_check.txt",
+      "bytes": 31,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/professor_qa.docx",
+      "bytes": 44349,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/professor_qa.md",
+      "bytes": 18367,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/professor_qa.pdf",
+      "bytes": 76919,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/project_map.md",
+      "bytes": 1735,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/proposed_file_inventory.csv",
+      "bytes": 145877,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/proposed_sizes.json",
+      "bytes": 351,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/publication_plan.md",
+      "bytes": 3033,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/qa/backup_presentation_contact_01.jpg",
+      "bytes": 389104,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/backup_presentation_contact_02.jpg",
+      "bytes": 400699,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/backup_presentation_contact_03.jpg",
+      "bytes": 406615,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/backup_presentation_contact_04.jpg",
+      "bytes": 393368,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/backup_presentation_contact_05.jpg",
+      "bytes": 233185,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/dashboard_initial.png",
+      "bytes": 133525,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/dashboard_prediction.png",
+      "bytes": 143152,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/main_presentation_contact_01.jpg",
+      "bytes": 405812,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/qa/main_presentation_contact_02.jpg",
+      "bytes": 293006,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "deliverables/final/regression_tests.txt",
+      "bytes": 8666,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/rubric_compliance.csv",
+      "bytes": 5475,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/rubric_compliance.docx",
+      "bytes": 39509,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/rubric_compliance.md",
+      "bytes": 7679,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/rubric_compliance.pdf",
+      "bytes": 65451,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/speaker_notes.docx",
+      "bytes": 38611,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/speaker_notes.md",
+      "bytes": 3740,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/speaker_notes.pdf",
+      "bytes": 62339,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/speech_timing.csv",
+      "bytes": 870,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/timing_guide.docx",
+      "bytes": 37237,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/timing_guide.md",
+      "bytes": 1194,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/timing_guide.pdf",
+      "bytes": 59736,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "deliverables/final/verification.json",
+      "bytes": 17408,
+      "reason": "Historical/private preparation directory retained locally"
+    },
+    {
+      "path": "reports/final/figures/figure_01_topic_composition.png",
+      "bytes": 35578,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_02_main_results.png",
+      "bytes": 73825,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_03_ablation.png",
+      "bytes": 55036,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_04_author_f1.png",
+      "bytes": 208227,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_05_stylometry_confusions.png",
+      "bytes": 79093,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_06_coefficients.png",
+      "bytes": 57149,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_07_tfidf_confusions.png",
+      "bytes": 77389,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_08_minilm_confusions.png",
+      "bytes": 76774,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/figures/figure_09_mpnet_confusions.png",
+      "bytes": 73502,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/qa/contact_sheet_01.png",
+      "bytes": 527529,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/contact_sheet_02.png",
+      "bytes": 493968,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/contact_sheet_03.png",
+      "bytes": 183378,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/figure_inventory.json",
+      "bytes": 2067,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/heading_pages.json",
+      "bytes": 659,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/metric_verification.csv",
+      "bytes": 2255,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/page_layout_audit.csv",
+      "bytes": 373,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/qa/visual_review.json",
+      "bytes": 1133,
+      "reason": "Local text/runtime/cache/source/QA asset"
+    },
+    {
+      "path": "reports/final/report.docx",
+      "bytes": 716195,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "reports/final/report.pdf",
+      "bytes": 1171011,
+      "reason": "Redundant historical report binary; existing public base files preserved"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_frozen_test.log",
+      "bytes": 442,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_frozen_train.log",
+      "bytes": 533,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_full_test.log",
+      "bytes": 669,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_full_train.log",
+      "bytes": 766,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_partial_test.log",
+      "bytes": 669,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_A_partial_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_frozen_test.log",
+      "bytes": 448,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_frozen_train.log",
+      "bytes": 533,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_full_test.log",
+      "bytes": 666,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_full_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_partial_test.log",
+      "bytes": 671,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_authorid_v1/neural_summary/logs/guardian_B_partial_train.log",
+      "bytes": 769,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_frozen_test.log",
+      "bytes": 444,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_frozen_train.log",
+      "bytes": 532,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_full_test.log",
+      "bytes": 668,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_full_train.log",
+      "bytes": 766,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_partial_test.log",
+      "bytes": 670,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_A_partial_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_frozen_test.log",
+      "bytes": 449,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_frozen_train.log",
+      "bytes": 533,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_full_test.log",
+      "bytes": 668,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_full_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_partial_test.log",
+      "bytes": 673,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/guardian_neural/logs/guardian_B_partial_train.log",
+      "bytes": 770,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/analysis.log",
+      "bytes": 5410,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_42_test.log",
+      "bytes": 415,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_42_train.log",
+      "bytes": 534,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_43_test.log",
+      "bytes": 433,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_43_train.log",
+      "bytes": 534,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_44_test.log",
+      "bytes": 433,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/frozen_seed_44_train.log",
+      "bytes": 533,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_42_test.log",
+      "bytes": 657,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_42_train.log",
+      "bytes": 767,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_43_test.log",
+      "bytes": 658,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_43_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_44_test.log",
+      "bytes": 657,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/full_seed_44_train.log",
+      "bytes": 768,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_42_test.log",
+      "bytes": 661,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_42_train.log",
+      "bytes": 771,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_43_test.log",
+      "bytes": 659,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_43_train.log",
+      "bytes": 771,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_44_test.log",
+      "bytes": 658,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/reuters_neural/logs/partial_seed_44_train.log",
+      "bytes": 771,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "results/scientific_analysis_phase3/finalization.log",
+      "bytes": 3792,
+      "reason": "Weights, bytecode, archives or article pools"
+    },
+    {
+      "path": "scripts/build_final_deliverables.py",
+      "bytes": 50205,
+      "reason": "Local preparation implementation or private speech source"
+    },
+    {
+      "path": "scripts/export_final_presentations.ps1",
+      "bytes": 1236,
+      "reason": "Local preparation implementation or private speech source"
+    },
+    {
+      "path": "scripts/verify_final_deliverables.py",
+      "bytes": 12170,
+      "reason": "Local preparation implementation or private speech source"
+    },
+    {
+      "path": "verification/guardian_correction/artifact_hashes.json",
+      "bytes": 3753,
+      "reason": "Verbose local-machine inventory"
+    },
+    {
+      "path": "verification/guardian_correction/current_speech_source.json",
+      "bytes": 6019,
+      "reason": "Personal preparation material"
+    },
+    {
+      "path": "verification/guardian_correction/scripts/build_corrected_deliverables.py",
+      "bytes": 7158,
+      "reason": "Local preparation implementation or private speech source"
+    },
+    {
+      "path": "verification/guardian_correction/scripts/verify_current_deliverables.py",
+      "bytes": 4528,
+      "reason": "Local preparation implementation or private speech source"
+    },
+    {
+      "path": "verification/phase5/exact_duplicate_groups.csv",
+      "bytes": 1560443,
+      "reason": "Verbose local-machine inventory"
+    },
+    {
+      "path": "verification/phase5/largest_files_before.csv",
+      "bytes": 8513,
+      "reason": "Verbose local-machine inventory"
+    },
+    {
+      "path": "verification/phase5/safe_cleanup_removed.csv",
+      "bytes": 324585,
+      "reason": "Verbose local-machine inventory"
+    },
+    {
+      "path": "verification/phase5/source_reference_review.csv",
+      "bytes": 9488,
+      "reason": "Verbose local-machine inventory"
+    }
+  ],
+  "base_remote_files_preserved": true,
+  "candidate": "local/public_candidate",
+  "branch": "publish/guardian-authorid-v1",
+  "notes": "No push or archive. Candidate based on origin/main; private verification branch must not be pushed."
+}

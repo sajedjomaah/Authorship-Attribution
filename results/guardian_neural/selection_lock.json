@@ -1,0 +1,56 @@
+{
+  "locked_utc": "2026-12-18T23:30:57.799817+00:00",
+  "selection": "Validation macro-F1, earlier epoch on ties",
+  "all_six_completed_before_test": true,
+  "initial_head_sha256": "0841134754aa496b8a718005b69dcaaadd58d08284eb38934246c964f8720058",
+  "runs": {
+    "guardian_A_frozen": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\A\\frozen\\seed_42",
+      "selected_epoch": 3,
+      "validation_macro_f1": 0.15018853695324283,
+      "checkpoint_sha256": "27cd03c6653ebc43cdc83468c031989077ae470e7efb005b6ad147482cce6c44",
+      "configuration_sha256": "fc27658373f4d4e8677dd3cc287b86a506c1c6c5ecfc53af60ca0e91ea5ccbb9",
+      "history_sha256": "8423ce0bc9f6ac81775509c95efcce421f2e2acf5e8230f6c7f8f9ab109c0f67"
+    },
+    "guardian_A_partial": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\A\\partial\\seed_42",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.3185250999016181,
+      "checkpoint_sha256": "9b5719d9f425f5e23e694938336760d0e277f39156966068cb234f77de59d46b",
+      "configuration_sha256": "fcfb1ac915e2d21689143a41c9fc1236192db9443a285a73256aac7d99b1c290",
+      "history_sha256": "1bb2e25467e6aed0b2cbc62edf7f5a143d22a29182223e8c3d1262b648a7527e"
+    },
+    "guardian_A_full": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\A\\full\\seed_42",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.285328045509041,
+      "checkpoint_sha256": "783b4567924c5b8298d0b4b569a76ac06f0f1088c1f73d678b20008c3767e62c",
+      "configuration_sha256": "2916b33e11e6a3e768653b14589b05d03762a9bbd67319051d2721ac7a3681fc",
+      "history_sha256": "d020acc3f4b35e3b66663e36a09d76c9de565515b99679ad8a7e772ac72c05bc"
+    },
+    "guardian_B_frozen": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\B\\frozen\\seed_42",
+      "selected_epoch": 2,
+      "validation_macro_f1": 0.10063418558401836,
+      "checkpoint_sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+      "configuration_sha256": "00515414466743a6c63f42507282f8d1ed5f6ec62a12b02536e1c9a9e476691b",
+      "history_sha256": "923e1cb2cc9529e348ba079603e011377c4c69ccaf4a49be79b8ab4665698b08"
+    },
+    "guardian_B_partial": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\B\\partial\\seed_42",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.23651343269959949,
+      "checkpoint_sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+      "configuration_sha256": "3c82f288f06ce98621c4eef32935bc7e545ccc0d7252c8f8696d29fabea61628",
+      "history_sha256": "2ef6a9403268d2ff8a000a7bbe270d6260352eb004714fb0bd944b90defd9bd3"
+    },
+    "guardian_B_full": {
+      "run_directory": "results\\minilm_finetuning\\guardian\\B\\full\\seed_42",
+      "selected_epoch": 5,
+      "validation_macro_f1": 0.29711912019604325,
+      "checkpoint_sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+      "configuration_sha256": "cc80052825c4b84a040ab74c0bf62dcb122eb2e7a862d4a80df8291093aa0232",
+      "history_sha256": "5d3e6c57c354d3dcef0f687d4d5fe701cf88f08e4bbf5fb336b31249ff441d17"
+    }
+  }
+}

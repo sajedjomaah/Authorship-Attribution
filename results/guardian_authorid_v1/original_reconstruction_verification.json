@@ -1,0 +1,32 @@
+[
+  {
+    "protocol": "guardian_A",
+    "method": "tfidf",
+    "original_test_predictions_exact": true
+  },
+  {
+    "protocol": "guardian_A",
+    "method": "stylometry",
+    "original_test_predictions_exact": true
+  },
+  {
+    "protocol": "guardian_A",
+    "method": "minilm",
+    "original_test_predictions_exact": true
+  },
+  {
+    "protocol": "guardian_B",
+    "method": "tfidf",
+    "original_test_predictions_exact": true
+  },
+  {
+    "protocol": "guardian_B",
+    "method": "stylometry",
+    "original_test_predictions_exact": true
+  },
+  {
+    "protocol": "guardian_B",
+    "method": "minilm",
+    "original_test_predictions_exact": true
+  }
+]

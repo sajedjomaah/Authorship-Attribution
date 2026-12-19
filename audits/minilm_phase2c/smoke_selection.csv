@@ -1,0 +1,7 @@
+dataset,record_id,source_split,verification_role,token_count,chunks
+guardian,Guardian/Guardian_original/Politics/willhutton/003.txt,train,train,1429,6
+guardian,Guardian/Guardian_original/Politics/catherinebennett/008.txt,train,train,1664,7
+guardian,Guardian/Guardian_original/Politics/royhattersley/007.txt,train,validation,1036,5
+reuters,C50train/MatthewBunce/356601newsML.txt,train,train,625,3
+reuters,C50train/MatthewBunce/107670newsML.txt,train,train,792,4
+reuters,C50train/KarlPenhaul/202500newsML.txt,train,validation,507,2

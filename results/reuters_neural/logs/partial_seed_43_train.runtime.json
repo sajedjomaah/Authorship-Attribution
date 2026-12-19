@@ -1,0 +1,10 @@
+{
+  "mode": "partial",
+  "seed": 43,
+  "stage": "train",
+  "process_exit_code": 0,
+  "action_wall_seconds": 896.5014805000101,
+  "sampled_peak_rss_mib": 955.78125,
+  "process_peak_working_set_mib": 955.78125,
+  "memory_sampling_seconds": 1
+}

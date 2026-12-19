@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": {
+    "tracked_sha256": 1330,
+    "protected_local_artifacts": 1285
+  },
+  "records": 284,
+  "changed": 8,
+  "unchanged": 276,
+  "all_original_hashes_unchanged": true,
+  "scope": "Data-only checker; complete pipeline status is recorded separately",
+  "model_inference_executed": false,
+  "model_training_executed": false
+}

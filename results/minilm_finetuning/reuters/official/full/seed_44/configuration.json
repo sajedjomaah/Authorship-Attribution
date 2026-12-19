@@ -1,0 +1,65 @@
+{
+  "encoder_lr": 2e-05,
+  "head_lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 5,
+  "patience": 2,
+  "accumulation": 4,
+  "chunk_batch_size": 4,
+  "device": "cpu",
+  "dtype": "float32",
+  "dataset": "reuters",
+  "protocol": "official",
+  "protocol_key": "reuters",
+  "mode": "full",
+  "seed": 44,
+  "run_kind": "official",
+  "input_sha256": {
+    "data\\reuters_prepared\\local\\primary_document_pool.jsonl": "640467c8dfe068ecbc6399ab20588b01042c29c8f14335e58bb516d89c8c5095",
+    "data\\reuters_prepared\\manifests\\reuters_13.csv": "04b0b20ecaf0fbb7f97857401c9f5a7e4d8e20549f22ddedfb28cfb54d41c386",
+    "data\\reuters_prepared\\summary.json": "5a0fa1e6231dd1f326cd29ccf0a724070ea5ddc13f80994fbe3ec4da75432c05"
+  },
+  "frozen_cache": false,
+  "model_weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "software_versions": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "python_version": "3.11.4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "source_sha256": {
+    "minilm_classifier.py": "c9400844208f10acab8cd3e9fe87c5c05b095cd4a2370282daf46388147a12fe",
+    "minilm_training.py": "2622c1012d63d4943df7b518db475d76e02c6672f9229fecd209db17799d7008",
+    "minilm_experiments.py": "483b416af18ce99bfb4471505e8dd80daace32877144c78a59ed6149830eb875"
+  },
+  "labels": [
+    "JaneMacartney",
+    "JimGilchrist",
+    "KarlPenhaul",
+    "KevinDrawbaugh",
+    "LydiaZajc",
+    "LynnleyBrowning",
+    "MatthewBunce",
+    "MureDickie",
+    "PeterHumphrey",
+    "ScottHillis",
+    "SimonCowell",
+    "TanEeLyn",
+    "TimFarrand"
+  ],
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "parameter_counts": {
+    "total": 22570381,
+    "trainable": 22570381,
+    "encoder": 22565376,
+    "trainable_encoder": 22565376,
+    "head": 5005
+  },
+  "backbone_pooler": "unused component omitted"
+}

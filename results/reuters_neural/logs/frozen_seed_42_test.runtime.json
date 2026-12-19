@@ -1,0 +1,10 @@
+{
+  "mode": "frozen",
+  "seed": 42,
+  "stage": "test",
+  "process_exit_code": 0,
+  "action_wall_seconds": 11.116352100012591,
+  "sampled_peak_rss_mib": 588.46875,
+  "process_peak_working_set_mib": 671.5859375,
+  "memory_sampling_seconds": 1
+}

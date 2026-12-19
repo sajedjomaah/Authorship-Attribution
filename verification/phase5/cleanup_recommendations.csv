@@ -1,0 +1,4 @@
+path,files,bytes,referenced_by,original_protected_assets_elsewhere,recommendation,potential_future_savings_bytes,risk
+verification/phase5/local/historical,4925,1990081484,reproduce_historical.py;verify_reproduction_tables.py,True,Retain now; optional future consolidation only after reviewing/repointing reproduction scripts,1990081484,Would break existing replay paths; not authorized for automatic removal
+verification/phase5/local/reuters,4925,1990112870,verify_views.py,True,Retain now; optional future consolidation only after reviewing/repointing reproduction scripts,1990112870,Would break existing replay paths; not authorized for automatic removal
+verification/phase5/local/scientific,8643,2070062734,reproduce_guardian_science.py,True,Retain now; optional future consolidation only after reviewing/repointing reproduction scripts,2070062734,Would break existing replay paths; not authorized for automatic removal

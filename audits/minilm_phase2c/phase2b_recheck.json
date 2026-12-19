@@ -1,0 +1,89 @@
+{
+  "reuse_pairs": 391,
+  "assessments": {
+    "substantial_lexical_reuse_risk_not_proof_of_identical_article": 371,
+    "confirmed_normalized_repeat": 20
+  },
+  "cross_partition_pairs": 11,
+  "cross_author_pairs": 1,
+  "selected_excluded_articles": 31,
+  "excluded_reasons": {
+    "redundant_within_official_partition": 30,
+    "cross_author_or_official_partition_reuse": 1
+  },
+  "retained_flagged_pairs": 0,
+  "official_test_excluded_from_development": true,
+  "author_selection_rule": "Complete usable 50+50 authors first lexically; then descending minimum usable partition count, descending total, lexical name; minimum 20 per partition; 13 authors",
+  "per_author_counts": {
+    "JaneMacartney": {
+      "test": 49,
+      "train": 38,
+      "validation": 10
+    },
+    "JimGilchrist": {
+      "test": 50,
+      "train": 39,
+      "validation": 10
+    },
+    "KarlPenhaul": {
+      "test": 50,
+      "train": 38,
+      "validation": 10
+    },
+    "KevinDrawbaugh": {
+      "test": 48,
+      "train": 39,
+      "validation": 10
+    },
+    "LydiaZajc": {
+      "test": 49,
+      "train": 38,
+      "validation": 10
+    },
+    "LynnleyBrowning": {
+      "test": 48,
+      "train": 38,
+      "validation": 10
+    },
+    "MatthewBunce": {
+      "test": 50,
+      "train": 40,
+      "validation": 10
+    },
+    "MureDickie": {
+      "test": 48,
+      "train": 39,
+      "validation": 10
+    },
+    "PeterHumphrey": {
+      "test": 48,
+      "train": 40,
+      "validation": 10
+    },
+    "ScottHillis": {
+      "test": 48,
+      "train": 38,
+      "validation": 10
+    },
+    "SimonCowell": {
+      "test": 50,
+      "train": 39,
+      "validation": 10
+    },
+    "TanEeLyn": {
+      "test": 50,
+      "train": 39,
+      "validation": 10
+    },
+    "TimFarrand": {
+      "test": 48,
+      "train": 38,
+      "validation": 10
+    }
+  },
+  "git_ignored_bodies": {
+    "audits/reuters_c50/source/C50.zip": true,
+    "data/reuters_prepared/local/primary_document_pool.jsonl": true,
+    "data/reuters_prepared/local/transformation_ledger.jsonl": true
+  }
+}

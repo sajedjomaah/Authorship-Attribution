@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "run": "results\\minilm_finetuning\\guardian\\A\\frozen\\seed_42",
+      "checkpoint_sha256": "27cd03c6653ebc43cdc83468c031989077ae470e7efb005b6ad147482cce6c44",
+      "selected_epoch": 3,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\guardian\\A\\full\\seed_42",
+      "checkpoint_sha256": "783b4567924c5b8298d0b4b569a76ac06f0f1088c1f73d678b20008c3767e62c",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\guardian\\A\\partial\\seed_42",
+      "checkpoint_sha256": "9b5719d9f425f5e23e694938336760d0e277f39156966068cb234f77de59d46b",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\guardian\\B\\frozen\\seed_42",
+      "checkpoint_sha256": "87827b2d50453365fea369a7dc7f93036751358e71f5b131066f87fb62ea8d54",
+      "selected_epoch": 2,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\guardian\\B\\full\\seed_42",
+      "checkpoint_sha256": "260bef643a19625e2ca3bf57b5b6d9cbe65fab94a6bcfdff766e43e104a4ce4e",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\guardian\\B\\partial\\seed_42",
+      "checkpoint_sha256": "ddf8814808a22c0234fe474dff311000ee9dcc8592039c114273422efdbaebb8",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_42",
+      "checkpoint_sha256": "50d4285bbbf0f95d3f38f01aae39fecff057ed9f0eabe757970c479e45c3ef07",
+      "selected_epoch": 4,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_43",
+      "checkpoint_sha256": "ce3afd2be3b832d7dd1d8b20fa42ea813261fc57a85598dbfa92e52b083efe50",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\frozen\\seed_44",
+      "checkpoint_sha256": "423a0cf2a8b28a7ed782f5bd446e228df599eaf95b1ec3864ade8a90e71de32b",
+      "selected_epoch": 3,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\full\\seed_42",
+      "checkpoint_sha256": "5bd3ddaf8471c1ed5e34ed53a4b29715b8c972896206717ca181a10ff43ecf4d",
+      "selected_epoch": 4,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\full\\seed_43",
+      "checkpoint_sha256": "7feaaf605c197df8cb99d565f9357c7aa092b612dc5983bd94978e3f17b57600",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\full\\seed_44",
+      "checkpoint_sha256": "0da24d6c27c3154a40392e62753ddb9398b0ff68dc2bb2c7d9d4d42bc0e9117c",
+      "selected_epoch": 4,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_42",
+      "checkpoint_sha256": "1711b7feb25138ef7f1efdf75fd60636bbd29c1dfe6a6b721e0c3af1b2852326",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_43",
+      "checkpoint_sha256": "e90e6ae2a8a1d2ecf94aeca3a1574e6eefac789548202fc250f51bcd6eefdd30",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    },
+    {
+      "run": "results\\minilm_finetuning\\reuters\\official\\partial\\seed_44",
+      "checkpoint_sha256": "0521415eeb5a96218f2a03192822a1c948a6f20c7572520671612bfc847a4db1",
+      "selected_epoch": 5,
+      "full_saved_metrics_and_confusion_exact": true,
+      "cpu_replayed_documents": 1,
+      "cpu_prediction_matches": true,
+      "labels_verified": true,
+      "parameter_counts_verified": true
+    }
+  ],
+  "checkpoint_count": 15,
+  "elapsed_seconds": 65.98590490000788,
+  "independent_training_repeated": false,
+  "full_test_inference_repeated": false,
+  "scope": "All saved predictions/metrics/confusion entries; one real held-out CPU inference per original checkpoint"
+}

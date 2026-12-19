@@ -1,0 +1,51 @@
+analysis,protocol,configuration,metric,original,corrected,delta
+ablation_validation,guardian_A,Punctuation,macro_f1,0.6352104300663481,0.6352104300663481,0.0
+ablation_validation,guardian_A,Function words,macro_f1,0.6017732380080558,0.6000638362986541,-0.0017094017094017033
+ablation_validation,guardian_A,Sentence length,macro_f1,0.72374101514373,0.72374101514373,0.0
+ablation_validation,guardian_A,Word length,macro_f1,0.717474029238735,0.7311936429583488,0.013719613719613721
+ablation_validation,guardian_A,Vocabulary richness,macro_f1,0.7345855125266889,0.7345855125266889,0.0
+ablation_validation,guardian_A,Other character/token ratios,macro_f1,0.6899093497331172,0.6800266984477511,-0.00988265128536614
+ablation_validation,guardian_B,Punctuation,macro_f1,0.5570488103888914,0.5570488103888914,0.0
+ablation_validation,guardian_B,Function words,macro_f1,0.7625016247545422,0.7625016247545422,0.0
+ablation_validation,guardian_B,Sentence length,macro_f1,0.6200507782551127,0.6200507782551127,0.0
+ablation_validation,guardian_B,Word length,macro_f1,0.6617289830912121,0.6617289830912121,0.0
+ablation_validation,guardian_B,Vocabulary richness,macro_f1,0.6090062672106016,0.6090062672106016,0.0
+ablation_validation,guardian_B,Other character/token ratios,macro_f1,0.6109353322975614,0.6109353322975614,0.0
+topic_probe,guardian_A,tfidf,accuracy,0.6972477064220184,0.6972477064220184,0.0
+topic_probe,guardian_A,tfidf,macro_f1,0.6927148901439466,0.6927148901439466,0.0
+topic_probe,guardian_A,tfidf_author_centered,accuracy,0.5412844036697247,0.5504587155963303,0.00917431192660556
+topic_probe,guardian_A,tfidf_author_centered,macro_f1,0.5272096996234926,0.5388018112156043,0.011592111592111709
+topic_probe,guardian_A,stylometry,accuracy,0.3027522935779816,0.3211009174311927,0.018348623853211066
+topic_probe,guardian_A,stylometry,macro_f1,0.294745908699397,0.3121221447688367,0.01737623606943972
+topic_probe,guardian_A,stylometry_author_centered,accuracy,0.3302752293577982,0.3211009174311927,-0.009174311926605505
+topic_probe,guardian_A,stylometry_author_centered,macro_f1,0.3255318495889822,0.3163797600417319,-0.009152089547250275
+topic_probe,guardian_A,minilm,accuracy,0.7798165137614679,0.7798165137614679,0.0
+topic_probe,guardian_A,minilm,macro_f1,0.7718959342351871,0.7718959342351871,0.0
+topic_probe,guardian_A,minilm_author_centered,accuracy,0.7798165137614679,0.7798165137614679,0.0
+topic_probe,guardian_A,minilm_author_centered,macro_f1,0.7680184275928957,0.7680184275928957,0.0
+topic_probe,guardian_A,majority,accuracy,0.4495412844036697,0.4495412844036697,0.0
+topic_probe,guardian_A,majority,macro_f1,0.2067510548523206,0.2067510548523206,0.0
+3A,guardian_A,tfidf,accuracy,0.4403669724770642,0.4403669724770642,0.0
+3A,guardian_A,tfidf,macro_f1,0.3946001710707593,0.3946001710707593,0.0
+3A,guardian_A,stylometry,accuracy,0.6972477064220184,0.7064220183486238,0.00917431192660545
+3A,guardian_A,stylometry,macro_f1,0.6920840795572875,0.7018880011259149,0.009803921568627416
+3A,guardian_A,minilm,accuracy,0.6605504587155964,0.6605504587155964,0.0
+3A,guardian_A,minilm,macro_f1,0.6659950300817173,0.6659950300817173,0.0
+3A,guardian_B,tfidf,accuracy,0.4220183486238532,0.4220183486238532,0.0
+3A,guardian_B,tfidf,macro_f1,0.3837128671736254,0.3837128671736254,0.0
+3A,guardian_B,stylometry,accuracy,0.6880733944954128,0.6880733944954128,0.0
+3A,guardian_B,stylometry,macro_f1,0.6611479256632864,0.6611479256632864,0.0
+3A,guardian_B,minilm,accuracy,0.5045871559633027,0.5045871559633027,0.0
+3A,guardian_B,minilm,macro_f1,0.4815358274336603,0.4815358274336603,0.0
+3E_format,guardian_A,tfidf,accuracy,0.5137614678899083,0.5137614678899083,0.0
+3E_format,guardian_A,tfidf,macro_f1,0.471769510159603,0.471769510159603,0.0
+3E_format,guardian_A,stylometry,accuracy,0.7339449541284404,0.7247706422018348,-0.00917431192660556
+3E_format,guardian_A,stylometry,macro_f1,0.7261855828276403,0.7074760871950679,-0.018709495632572404
+3E_format,guardian_A,minilm,accuracy,0.3302752293577982,0.3302752293577982,0.0
+3E_format,guardian_A,minilm,macro_f1,0.3078512355840291,0.3078512355840291,0.0
+3E_format,guardian_B,tfidf,accuracy,0.5137614678899083,0.5137614678899083,0.0
+3E_format,guardian_B,tfidf,macro_f1,0.4723860602330898,0.4723860602330898,0.0
+3E_format,guardian_B,stylometry,accuracy,0.7064220183486238,0.7064220183486238,0.0
+3E_format,guardian_B,stylometry,macro_f1,0.6873170393004309,0.6873170393004309,0.0
+3E_format,guardian_B,minilm,accuracy,0.3944954128440367,0.3944954128440367,0.0
+3E_format,guardian_B,minilm,macro_f1,0.3600567356223465,0.3600567356223465,0.0

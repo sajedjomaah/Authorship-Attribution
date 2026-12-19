@@ -1,0 +1,26 @@
+# UI-only overlay: install with --no-deps --target demo/local/ui_deps after reuters_cpu.txt
+streamlit==1.41.1
+altair==5.5.0
+blinker==1.9.0
+cachetools==5.5.2
+packaging==24.2
+pillow==11.3.0
+protobuf==5.29.4
+pyarrow==19.0.1
+rich==13.9.4
+toml==0.10.2
+tornado==6.4.2
+watchdog==6.0.0
+gitpython==3.1.44
+gitdb==4.0.12
+smmap==5.0.2
+pydeck==0.9.1
+narwhals==1.31.0
+jsonschema==4.23.0
+jsonschema-specifications==2024.10.1
+referencing==0.36.2
+rpds-py==0.24.0
+attrs==25.3.0
+markdown-it-py==3.0.0
+mdurl==0.1.2
+tenacity==9.1.2

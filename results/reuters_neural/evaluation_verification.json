@@ -1,0 +1,74 @@
+{
+  "frozen_seed_42": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 477
+  },
+  "partial_seed_42": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 470
+  },
+  "full_seed_42": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 484
+  },
+  "frozen_seed_43": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 490
+  },
+  "partial_seed_43": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 488
+  },
+  "full_seed_43": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 486
+  },
+  "frozen_seed_44": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 484
+  },
+  "partial_seed_44": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 478
+  },
+  "full_seed_44": {
+    "metrics_match": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "record_ids_aligned": true,
+    "test_articles": 636,
+    "correct_predictions": 474
+  }
+}

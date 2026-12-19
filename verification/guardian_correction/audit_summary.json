@@ -1,0 +1,50 @@
+{
+  "status": "audit_and_candidate_complete_awaiting_model_execution_approval",
+  "articles_screened": 284,
+  "article_boundary_reviews": 284,
+  "authors": 13,
+  "candidate_signals": 32,
+  "candidate_articles": 20,
+  "confirmed_articles": 8,
+  "uncertain_articles": 1,
+  "unchanged_articles_in_candidate": 276,
+  "confirmed_by_type": {
+    "named_more_from_footer": 1,
+    "terminal_author_website": 6,
+    "terminal_full_author_signature": 1
+  },
+  "affected_partitions": {
+    "A": {
+      "train": 4,
+      "test": 3,
+      "validation": 1
+    },
+    "B": {
+      "test": 7,
+      "validation": 1
+    }
+  },
+  "uncertain_case": {
+    "record_id": "Guardian/Guardian_original/World/catherinebennett/001.txt",
+    "roles": {
+      "A": "train",
+      "B": "test"
+    },
+    "candidate_action": "retain"
+  },
+  "full_name_mentions": 7,
+  "legitimate_other_author_name_mentions": 5,
+  "accent_insensitive_full_name_hits": 7,
+  "unknown_tag_or_unseen_alias_absence_guaranteed": false,
+  "source_identity_verification": {
+    "author_site": "https://www.monbiot.com/",
+    "site_title": "George Monbiot",
+    "purpose": "Confirm author-branded domain identity;no new authorship dataset acquired"
+  },
+  "candidate_version": "guardian-authorid-v1-candidate",
+  "candidate_pool_sha256": "0f8e94436526727777dd6b165db8b111f15eb51f9a9aed012b95e1cc7ecb6c41",
+  "original_artifacts_modified": false,
+  "model_training_performed": false,
+  "inference_sensitivity_performed": false,
+  "test_metrics_generated": false
+}

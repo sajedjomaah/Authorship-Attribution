@@ -1,0 +1,11 @@
+{
+  "stage": "train",
+  "protocol": "guardian_B",
+  "mode": "frozen",
+  "process_exit_code": 0,
+  "action_wall_seconds": 12.061207699996885,
+  "sampled_peak_rss_mib": 4.21875,
+  "process_peak_working_set_mib": 735.13671875,
+  "memory_sampling_seconds": 1,
+  "log": "results\\guardian_neural\\logs\\guardian_B_frozen_train.log"
+}

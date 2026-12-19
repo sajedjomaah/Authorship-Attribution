@@ -1,0 +1,10 @@
+topic,split,known_html,br,broad_html
+Politics,test,10,3,10
+Politics,train,7,4,7
+Politics,validation,3,0,4
+UK,test,4,4,4
+UK,train,4,3,4
+UK,validation,3,3,3
+World,test,7,4,7
+World,train,6,3,6
+World,validation,4,2,4

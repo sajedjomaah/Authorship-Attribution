@@ -1,0 +1,13 @@
+{
+  "before_files": 62284,
+  "before_bytes": 4419605693,
+  "exact_duplicate_groups": 3422,
+  "extra_duplicate_copies": 5560,
+  "duplicate_bytes_above_one_copy": 129049092,
+  "safe_removed_files": 1200,
+  "actual_storage_savings_bytes": 22252217,
+  "questionable_files_deleted": false,
+  "protected_files_deleted": false,
+  "environments_modified_by_cleanup": "No .venv files modified; UI overlay bytecode caches removed only",
+  "bytecode_scope": "Unprotected __pycache__ files under source/scripts/tests/demo, including the UI dependency overlay; corresponding source files retained. No .venv package/source files were removed."
+}

@@ -1,0 +1,11 @@
+{
+  "loss": 2.118538361234763,
+  "accuracy": 0.6804123711340206,
+  "macro_f1": 0.6924112549618623,
+  "macro_precision": 0.845848595848596,
+  "macro_recall": 0.6778388278388279,
+  "balanced_accuracy": 0.6778388278388279,
+  "inference_seconds": 52.33558440001798,
+  "diagnostic_only": true,
+  "used_for_selection": false
+}

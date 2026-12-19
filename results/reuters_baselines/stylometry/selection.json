@@ -1,0 +1,10 @@
+{
+  "method": "stylometry",
+  "selected_C": 1.0,
+  "validation_macro_f1": 0.5863719355979418,
+  "validation_accuracy": 0.5923076923076923,
+  "selection_rule": "macro-F1, then accuracy, then smaller C",
+  "selection_seconds": 0.08700570001383312,
+  "test_used": false,
+  "fitted_model_sha256": "50f57a86122b6655ba45443ff4822413c56efd8993bf2504ed69f14d2a3d27ac"
+}

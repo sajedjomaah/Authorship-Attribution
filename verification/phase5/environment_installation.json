@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-19T12:16:36.890474+00:00",
+  "command": [
+    "<clean-python>",
+    "-B",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "verification/phase5/environment_requirements.txt"
+  ],
+  "returncode": 0,
+  "log": "local/environment_install.log",
+  "existing_environments_modified": false
+}

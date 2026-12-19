@@ -1,0 +1,20 @@
+{
+  "version": "reuters-2b-v1",
+  "author_selection": "Prefer authors with 50 usable original-training and 50 usable original-test articles; take the first 13 by case-sensitive author-directory name. If fewer than 13 qualify, fill remaining places by descending minimum usable partition count, then descending total usable count, then author-directory name. Require at least 20 usable training and 20 usable test articles.",
+  "selection_uses_model_performance": false,
+  "seed": 42,
+  "validation_per_author": 10,
+  "validation_source": "official C50train only; sorted IDs permuted per author with numpy default_rng(42)",
+  "duplicate_thresholds": {
+    "word_shingle_size": 5,
+    "jaccard": 0.8,
+    "containment": 0.9,
+    "minimum_containment_shared_shingles": 50
+  },
+  "duplicate_policy": "Quarantine every member of a detected connected duplicate/reuse group spanning official partitions or author labels. Within one author and official partition retain the lexicographically first otherwise usable record. Never move official test records to training.",
+  "decode": "Strict UTF-8, otherwise strict Windows-1252; require byte round trip. Normalize CRLF/CR to LF only.",
+  "cleaning": "Remove only reviewed reporter/newsroom/telephone/email contact lines or suffixes. Retain preceding prose and trailing currency notes. Decode explicit semicolon-terminated standard HTML entities. Preserve casing, punctuation, words and paragraph separators. Record every changed line locally and export body-free hashes/reasons.",
+  "quarantine": "Empty text, decoding failure, unexplained controls/replacement characters, unresolved identifying metadata or malformed records. Refine explicit cleaning rules only from direct text inspection, without any model evaluation.",
+  "topics": "No per-document topic labels are fabricated; broad CCAT provenance is not a cross-topic split.",
+  "official_training": false
+}

@@ -1,0 +1,10 @@
+{
+  "resamples": 10000,
+  "seed": 2027,
+  "seed_offset_by_protocol": true,
+  "labels": "Fixed original 13-author sets",
+  "author_stratified": true,
+  "paired_same_ids": true,
+  "neural_seed_mean": "Joint IDs across three observed trained models; not pooled predictions",
+  "multiplicity_adjusted": false
+}

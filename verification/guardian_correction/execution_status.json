@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-19T13:09:21.002345+00:00",
+  "status": "approved_execution_in_progress",
+  "workspace": "local/workspace",
+  "uncertain_case": "retained unchanged with disclosure",
+  "reuters_training_authorized": false,
+  "original_artifacts_modified": false,
+  "workspace_setup_note": "A copied scientific directory rename was denied; historical copy retained and corrected outputs use a separate namespace."
+}

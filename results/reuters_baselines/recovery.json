@@ -1,0 +1,7 @@
+{
+  "issue": "Matplotlib auto-selected an interactive backend unsupported by the lightweight IPython runner; failed during TF-IDF confusion plotting after predictions/CSVs were saved.",
+  "fix": "Use Agg backend; reload all three validation-selected models and cached features; reuse saved TF-IDF predictions; no retraining, encoder inference repeat or configuration changes.",
+  "training_source_sha256": "f9612f2740b5a03862e6789f94b890996b6d87de9e4803f5f754f43bfe2f6d9d",
+  "evaluation_source_sha256": "8ba0faeaa2dfa078df01ea98f7023c29e1a667e28a8f68ae346940fcaa287491",
+  "timing_note": "TF-IDF final evaluation timing measures recovery plotting/metrics; the original failed plotting attempt and first prediction are excluded. Feature extraction and selection timings remain original."
+}

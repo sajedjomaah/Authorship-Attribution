@@ -1,0 +1,8 @@
+protocol,removed_group,retained_features,selected_C,validation_macro_f1,delta_macro_f1
+reuters,None (official full reused),93,1.0,0.5863719355979418,0.0
+reuters,Sentence length,91,0.1,0.5729595310090666,-0.01341240458887516
+reuters,Word length,89,0.1,0.5869645242360277,0.000592588638085978
+reuters,Vocabulary richness,91,1.0,0.5669878468101648,-0.019384088787776976
+reuters,Other character/token ratios,89,0.1,0.5869804174676969,0.0006084818697551508
+reuters,Punctuation,81,0.1,0.5149696696624536,-0.07140226593548815
+reuters,Function words,24,1.0,0.49324453981877586,-0.0931273957791659

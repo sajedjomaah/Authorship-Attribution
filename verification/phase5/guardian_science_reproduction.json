@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "seconds": 145.31855460000224,
+  "Guardian_only_repeated": true,
+  "Reuters_reused": true,
+  "checks": [
+    {
+      "table": "3A/comparison.csv",
+      "rows": 14,
+      "matches": true
+    },
+    {
+      "table": "3A/prediction_changes.csv",
+      "rows": 654,
+      "matches": true
+    },
+    {
+      "table": "3D/topic_results.csv",
+      "rows": 7,
+      "matches": true
+    },
+    {
+      "table": "3E_format/comparison.csv",
+      "rows": 12,
+      "matches": true
+    },
+    {
+      "table": "3E/selected_cases.csv",
+      "rows": 52,
+      "matches": true
+    },
+    {
+      "table": "3E/case_selection_counts.csv",
+      "rows": 26,
+      "matches": true
+    },
+    {
+      "table": "3E/young_kettle_confusions.csv",
+      "rows": 12,
+      "matches": true
+    },
+    {
+      "table": "3F/confidence_intervals.csv",
+      "rows": 48,
+      "matches": true
+    },
+    {
+      "table": "3F/paired_differences.csv",
+      "rows": 52,
+      "matches": true
+    }
+  ]
+}

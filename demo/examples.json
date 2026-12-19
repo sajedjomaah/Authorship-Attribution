@@ -1,0 +1,53 @@
+{
+  "guardian_A": {
+    "correct": {
+      "record_id": "Guardian/Guardian_original/Politics/catherinebennett/009.txt",
+      "true_author": "catherinebennett",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category all_three_correct"
+    },
+    "difficult": {
+      "record_id": "Guardian/Guardian_original/Politics/zoewilliams/004.txt",
+      "true_author": "zoewilliams",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category at_least_two_wrong"
+    },
+    "recovered": {
+      "record_id": "Guardian/Guardian_original/Politics/georgemonbiot/006.txt",
+      "true_author": "georgemonbiot",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category tfidf_error_recovered_by_stylometry"
+    }
+  },
+  "guardian_B": {
+    "correct": {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "true_author": "georgemonbiot",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category all_three_correct"
+    },
+    "difficult": {
+      "record_id": "Guardian/Guardian_original/World/pollytoynbee/009.txt",
+      "true_author": "pollytoynbee",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category at_least_two_wrong"
+    },
+    "recovered": {
+      "record_id": "Guardian/Guardian_original/World/hugoyoung/004.txt",
+      "true_author": "hugoyoung",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category tfidf_error_recovered_by_stylometry"
+    }
+  },
+  "reuters": {
+    "correct": {
+      "record_id": "C50test/KarlPenhaul/49165newsML.txt",
+      "true_author": "KarlPenhaul",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category all_three_correct"
+    },
+    "difficult": {
+      "record_id": "C50test/LydiaZajc/555388newsML.txt",
+      "true_author": "LydiaZajc",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category at_least_two_wrong"
+    },
+    "recovered": {
+      "record_id": "C50test/ScottHillis/375417newsML.txt",
+      "true_author": "ScottHillis",
+      "selection": "First existing frozen-hash-selected Phase 3 case in category tfidf_error_recovered_by_stylometry"
+    }
+  }
+}

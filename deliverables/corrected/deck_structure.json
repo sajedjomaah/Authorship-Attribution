@@ -1,0 +1,19 @@
+{
+  "main_slides": 10,
+  "backup_slides": 27,
+  "main_titles": [
+    "Authorship Attribution",
+    "Datasets and exploration",
+    "Preprocessing and experimental protocol",
+    "Baseline and feature representations",
+    "Advanced Transformer approach",
+    "Official experimental results",
+    "Style versus topic: content masking",
+    "Scientific analysis and efficiency",
+    "Errors, reliability and limitations",
+    "Multiple signals, conditional conclusions"
+  ],
+  "speech_words": 424,
+  "emergency_words": 321,
+  "budget_seconds": 260
+}

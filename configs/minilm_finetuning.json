@@ -1,0 +1,21 @@
+{
+  "status": "implementation_verified_official_runs_not_started",
+  "modes": ["frozen", "partial", "full"],
+  "protocols": {
+    "guardian_A": {"seeds": [42], "description": "Exploratory mixed-topic, single seed"},
+    "guardian_B": {"seeds": [42], "description": "Exploratory topic-held-out, single seed"},
+    "reuters": {"seeds": [42, 43, 44], "description": "Individual scores, mean and sample standard deviation across seeds"}
+  },
+  "official_run_count": 15,
+  "defaults": {
+    "encoder_lr": 0.00002, "head_lr": 0.001, "weight_decay": 0.01,
+    "max_epochs": 5, "patience": 2, "accumulation": 4,
+    "chunk_batch_size": 4, "device": "cpu", "dtype": "float32"
+  },
+  "selection": "Highest validation macro-F1; exact ties retain earlier epoch",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "sequence_length": 256, "content_tokens_per_chunk": 254,
+  "mpnet_new_experiments": false,
+  "official_training_started": false
+}

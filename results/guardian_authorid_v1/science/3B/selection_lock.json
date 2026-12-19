@@ -1,0 +1,1082 @@
+{
+  "tfidf/fraction_0.25/seed_42": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7301875420760872,
+    "validation_accuracy": 0.7384615384615385,
+    "model_sha256": "7cff56bbd0fba2611d9116d0993de39799ba78b7db08f639707050a8f346820b",
+    "training_ids_sha256": "015e4dfab82bb647a4544fa52d8d3066e00b3220022434d8fbf79c81b38abbf4",
+    "train_count": 119,
+    "features": 3473,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.25/seed_42": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.4726900199305638,
+    "validation_accuracy": 0.46923076923076923,
+    "model_sha256": "78c4743818313a58285115fe80254ffc9fd59b561c85f0b82ddba6bf75065b70",
+    "training_ids_sha256": "015e4dfab82bb647a4544fa52d8d3066e00b3220022434d8fbf79c81b38abbf4",
+    "train_count": 119,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.25/seed_42": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.7171799449743473,
+    "validation_accuracy": 0.7307692307692307,
+    "model_sha256": "7e45e77d0d53789fbcc8fa246a26cbaeb95ac229dc0899d185b6c5fdb9200a86",
+    "training_ids_sha256": "015e4dfab82bb647a4544fa52d8d3066e00b3220022434d8fbf79c81b38abbf4",
+    "train_count": 119,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.5/seed_42": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7878410513522911,
+    "validation_accuracy": 0.7923076923076923,
+    "model_sha256": "9236277e2445280c6a81163017e17d2a5792d5d683dd9bb64d7cf3e050db0969",
+    "training_ids_sha256": "5389519ed6acb86a36cad205098e18e24d2caaa19e5e79c88b1ec3ea0b5ed6c5",
+    "train_count": 249,
+    "features": 5617,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.5/seed_42": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.5150818057669585,
+    "validation_accuracy": 0.5076923076923077,
+    "model_sha256": "89221ee06ad3d118ab92abf3b6110d702626cde1ea506833b6b94093bb94296f",
+    "training_ids_sha256": "5389519ed6acb86a36cad205098e18e24d2caaa19e5e79c88b1ec3ea0b5ed6c5",
+    "train_count": 249,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.5/seed_42": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7447020561437038,
+    "validation_accuracy": 0.7461538461538462,
+    "model_sha256": "ec11e2f39bc22853bf96e60719c3f247f3184ab49ced1bd88297f60c3380ae74",
+    "training_ids_sha256": "5389519ed6acb86a36cad205098e18e24d2caaa19e5e79c88b1ec3ea0b5ed6c5",
+    "train_count": 249,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.75/seed_42": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.8214508401814905,
+    "validation_accuracy": 0.823076923076923,
+    "model_sha256": "34583743ee91d2b587752173b39dca136635acedeaadfd1f513b50f8231fd264",
+    "training_ids_sha256": "f65bb669798f4e37d29c94fd28b09c98a84513c4aa2c482d1b90245ad2467edf",
+    "train_count": 373,
+    "features": 7109,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.75/seed_42": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.5724426878068014,
+    "validation_accuracy": 0.5615384615384615,
+    "model_sha256": "33e7d2053f4e5897a00caaeda8e1b84fa3a7c1b0f9e0a66dd623f5b65a69e0fe",
+    "training_ids_sha256": "f65bb669798f4e37d29c94fd28b09c98a84513c4aa2c482d1b90245ad2467edf",
+    "train_count": 373,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.75/seed_42": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.7682609533868116,
+    "validation_accuracy": 0.7692307692307693,
+    "model_sha256": "25627cd0fa3083fb8f82213c3a433b2acd0b826f4e7d0c0a4909de625b2f2c2b",
+    "training_ids_sha256": "f65bb669798f4e37d29c94fd28b09c98a84513c4aa2c482d1b90245ad2467edf",
+    "train_count": 373,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.25/seed_43": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7536833175556681,
+    "validation_accuracy": 0.7615384615384615,
+    "model_sha256": "f7565d71665b3981c30b1e8d193b108ec0419e063c1e97bdad03c4a4e346c1bd",
+    "training_ids_sha256": "da8a317057202827dbea7b865ffcd30f2c909bb5d1e1e21320c3f6963124b073",
+    "train_count": 119,
+    "features": 3458,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.25/seed_43": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.46011135063766634,
+    "validation_accuracy": 0.46153846153846156,
+    "model_sha256": "036c2711d3965bbe8b471db40483e58cb11232cc96388212ca8d70f1fc978fc6",
+    "training_ids_sha256": "da8a317057202827dbea7b865ffcd30f2c909bb5d1e1e21320c3f6963124b073",
+    "train_count": 119,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.25/seed_43": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.7455285748636133,
+    "validation_accuracy": 0.7538461538461538,
+    "model_sha256": "70b714e49b7d98cedd920e0cc5cf6a1327b424a2d0b84424c04f5521ed654b32",
+    "training_ids_sha256": "da8a317057202827dbea7b865ffcd30f2c909bb5d1e1e21320c3f6963124b073",
+    "train_count": 119,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.5/seed_43": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.8006977360295439,
+    "validation_accuracy": 0.8076923076923077,
+    "model_sha256": "21df55b8dc14dc052c1dcd26acda25e08e56c287a789264acfb4baa5313d40e5",
+    "training_ids_sha256": "082c18f0028ddd13bd61a199673a683fc64b787f82ebfc1253fdc072058938b8",
+    "train_count": 249,
+    "features": 5540,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.5/seed_43": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.5624038180452232,
+    "validation_accuracy": 0.5615384615384615,
+    "model_sha256": "7bf3c817c0e01b1c2edb4f783521e99c61ac113b0f5683fd17ca18254d41e9c2",
+    "training_ids_sha256": "082c18f0028ddd13bd61a199673a683fc64b787f82ebfc1253fdc072058938b8",
+    "train_count": 249,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.5/seed_43": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.7563499452044344,
+    "validation_accuracy": 0.7615384615384615,
+    "model_sha256": "2a588d7a1659981d26264d0613b0ce6a3e14906c3fe26b03af17263b83c5efd8",
+    "training_ids_sha256": "082c18f0028ddd13bd61a199673a683fc64b787f82ebfc1253fdc072058938b8",
+    "train_count": 249,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.75/seed_43": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.8145307136681895,
+    "validation_accuracy": 0.823076923076923,
+    "model_sha256": "b8f27d30aaf2e3f701df53f4f136690332814f5bbd99bc91d9603bfd350b3174",
+    "training_ids_sha256": "413cb020a98972e414d422cd828c2a7c5cef75f17edfc593320a03361376a3e6",
+    "train_count": 373,
+    "features": 7029,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.75/seed_43": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.5506081585365472,
+    "validation_accuracy": 0.5538461538461539,
+    "model_sha256": "6e19618f9384e3e7d4b9d9d7154897e01da14301a66a3a912f683b9adae5f5e4",
+    "training_ids_sha256": "413cb020a98972e414d422cd828c2a7c5cef75f17edfc593320a03361376a3e6",
+    "train_count": 373,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.75/seed_43": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7714452475927775,
+    "validation_accuracy": 0.7769230769230769,
+    "model_sha256": "00e1e0c8a5b8944f458846231bea836828043973f61f4147eba347b8d0bbcac0",
+    "training_ids_sha256": "413cb020a98972e414d422cd828c2a7c5cef75f17edfc593320a03361376a3e6",
+    "train_count": 373,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.25/seed_44": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7457258776480745,
+    "validation_accuracy": 0.7615384615384615,
+    "model_sha256": "854905dbc05011f928840dc687f908252fd8c80f2b86a451e853c922e915a65e",
+    "training_ids_sha256": "250d6213d712921d24b80672b2730b7396fcef4175e7328123e77451a04e455e",
+    "train_count": 119,
+    "features": 3495,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.25/seed_44": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.4779138886569226,
+    "validation_accuracy": 0.47692307692307695,
+    "model_sha256": "f71a35bf8da156b1d878a4e64bbcb2790bddd3eae340e2d9e6a072ed77249cff",
+    "training_ids_sha256": "250d6213d712921d24b80672b2730b7396fcef4175e7328123e77451a04e455e",
+    "train_count": 119,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.25/seed_44": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7598711653248448,
+    "validation_accuracy": 0.7615384615384615,
+    "model_sha256": "55b8e0e3fb75928c73649945fef23ad498f51f2a9e63b4766114416f9155548d",
+    "training_ids_sha256": "250d6213d712921d24b80672b2730b7396fcef4175e7328123e77451a04e455e",
+    "train_count": 119,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.5/seed_44": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7499085825408346,
+    "validation_accuracy": 0.7538461538461538,
+    "model_sha256": "177a0c4c2e6e7bcdde70ca0527a3836069532f755dd8a5add21132ebd21d4f0a",
+    "training_ids_sha256": "e6c6ea305b8187c4797a228b583a5fc99ed08e7ba34a88c248c75305dacb57b8",
+    "train_count": 249,
+    "features": 5596,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.5/seed_44": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.4905510800651465,
+    "validation_accuracy": 0.49230769230769234,
+    "model_sha256": "2c16647ea61ba0cb32675e7bf68d7dc00a7d05f0b9b9a61dbefb506dfde72fd0",
+    "training_ids_sha256": "e6c6ea305b8187c4797a228b583a5fc99ed08e7ba34a88c248c75305dacb57b8",
+    "train_count": 249,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.5/seed_44": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.7831542065867008,
+    "validation_accuracy": 0.7923076923076923,
+    "model_sha256": "af3fa6ebe915c06a271db5c445cac3f88e27b5ba1a4df23fc3178f2ca908c711",
+    "training_ids_sha256": "e6c6ea305b8187c4797a228b583a5fc99ed08e7ba34a88c248c75305dacb57b8",
+    "train_count": 249,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "tfidf/fraction_0.75/seed_44": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.7834705872342163,
+    "validation_accuracy": 0.7846153846153846,
+    "model_sha256": "acb85089415394bf460d365c51d18fc1d494535af00c5fce869bd320ab058ac7",
+    "training_ids_sha256": "2ab8c7ca13526a9431b1509f772a9e0db441d7b80ac07fbf0d12c7ef5e870db9",
+    "train_count": 373,
+    "features": 7087,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "stylometry/fraction_0.75/seed_44": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.5877957950376851,
+    "validation_accuracy": 0.5692307692307692,
+    "model_sha256": "50147fa4a9662628b6fb8d5b3a6d2d87295989c5155f8424f177d25f27280a9b",
+    "training_ids_sha256": "2ab8c7ca13526a9431b1509f772a9e0db441d7b80ac07fbf0d12c7ef5e870db9",
+    "train_count": 373,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "minilm/fraction_0.75/seed_44": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.8044318381846985,
+    "validation_accuracy": 0.8076923076923077,
+    "model_sha256": "3912182cc01d76a67070a083bd6d164e8fb3339eb6a141bdd2c984131a234402",
+    "training_ids_sha256": "2ab8c7ca13526a9431b1509f772a9e0db441d7b80ac07fbf0d12c7ef5e870db9",
+    "train_count": 373,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "JaneMacartney",
+      "JimGilchrist",
+      "KarlPenhaul",
+      "KevinDrawbaugh",
+      "LydiaZajc",
+      "LynnleyBrowning",
+      "MatthewBunce",
+      "MureDickie",
+      "PeterHumphrey",
+      "ScottHillis",
+      "SimonCowell",
+      "TanEeLyn",
+      "TimFarrand"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  }
+}

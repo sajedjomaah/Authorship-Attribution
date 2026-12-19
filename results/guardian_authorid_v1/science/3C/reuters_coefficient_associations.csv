@@ -1,0 +1,94 @@
+feature,mean_absolute_coefficient,Group
+sentence_words_mean,0.36671496272187337,Sentence length
+sentence_words_std,0.2746390152503981,Sentence length
+word_chars_mean,0.2775850033654243,Word length
+word_chars_std,0.38727642479768876,Word length
+type_token_ratio,0.3940918556085305,Vocabulary richness
+hapax_token_ratio,0.20263162827984768,Vocabulary richness
+short_word_ratio,0.3211736159875638,Word length
+long_word_ratio,0.24239607946457153,Word length
+contracted_word_ratio,0.22382748232591787,Other character/token ratios
+uppercase_letter_ratio,0.4862838252314631,Other character/token ratios
+digit_char_ratio,0.2623502902855123,Other character/token ratios
+whitespace_char_ratio,0.26373138612448105,Other character/token ratios
+punctuation_char_ratio,0.24496736362352545,Punctuation
+punct_comma_ratio,0.31570873166784463,Punctuation
+punct_period_ratio,0.3930128300967798,Punctuation
+punct_semicolon_ratio,0.21558865138470182,Punctuation
+punct_colon_ratio,0.17918463306673627,Punctuation
+punct_question_ratio,0.19073957025324276,Punctuation
+punct_exclamation_ratio,0.0,Punctuation
+punct_hyphen_ratio,0.4008618577381956,Punctuation
+punct_dash_ratio,0.0,Punctuation
+punct_apostrophe_ratio,0.21587439925014815,Punctuation
+punct_double_quote_ratio,0.33927747385357476,Punctuation
+punct_parenthesis_ratio,0.31567969145177077,Punctuation
+function_a_ratio,0.34143468152715933,Function words
+function_an_ratio,0.24158101183624325,Function words
+function_the_ratio,0.3278145943984733,Function words
+function_and_ratio,0.21476471081978424,Function words
+function_or_ratio,0.30588985462613005,Function words
+function_but_ratio,0.42684137266586986,Function words
+function_if_ratio,0.23987519315860573,Function words
+function_because_ratio,0.24178485675013375,Function words
+function_as_ratio,0.24375643309303,Function words
+function_while_ratio,0.28368885551297435,Function words
+function_of_ratio,0.34705138463300705,Function words
+function_to_ratio,0.23913759651614547,Function words
+function_in_ratio,0.3145777992992429,Function words
+function_on_ratio,0.21846241032838914,Function words
+function_at_ratio,0.25846241494500416,Function words
+function_by_ratio,0.3070803902676579,Function words
+function_for_ratio,0.2846281456859678,Function words
+function_from_ratio,0.3620586508157105,Function words
+function_with_ratio,0.17174136152210243,Function words
+function_without_ratio,0.1341448066702142,Function words
+function_about_ratio,0.403495617940865,Function words
+function_into_ratio,0.21188298411696313,Function words
+function_over_ratio,0.21603082804155146,Function words
+function_under_ratio,0.2741872053817832,Function words
+function_between_ratio,0.28185460217801644,Function words
+function_through_ratio,0.14285472155584877,Function words
+function_is_ratio,0.3800464845173621,Function words
+function_am_ratio,0.2917423442202842,Function words
+function_are_ratio,0.2418611843323486,Function words
+function_was_ratio,0.36171872407993777,Function words
+function_were_ratio,0.2567971392345225,Function words
+function_be_ratio,0.20233539250007368,Function words
+function_been_ratio,0.19000015566572323,Function words
+function_being_ratio,0.24258854993780332,Function words
+function_have_ratio,0.17653098279437354,Function words
+function_has_ratio,0.24161075039602872,Function words
+function_had_ratio,0.26206242763535414,Function words
+function_do_ratio,0.2619358444596697,Function words
+function_does_ratio,0.18905158128104957,Function words
+function_did_ratio,0.24777300311720024,Function words
+function_can_ratio,0.12469543019052201,Function words
+function_could_ratio,0.3268981586410692,Function words
+function_will_ratio,0.20963711636600538,Function words
+function_would_ratio,0.32160536635759274,Function words
+function_shall_ratio,0.0,Function words
+function_should_ratio,0.21015755707127276,Function words
+function_may_ratio,0.27824140908417017,Function words
+function_might_ratio,0.19145946676715522,Function words
+function_must_ratio,0.19964369101049326,Function words
+function_not_ratio,0.2544309614473765,Function words
+function_no_ratio,0.20572657894933524,Function words
+function_it_ratio,0.211772111575034,Function words
+function_its_ratio,0.29979709486727946,Function words
+function_this_ratio,0.18314012471068167,Function words
+function_that_ratio,0.3919750262523923,Function words
+function_these_ratio,0.3117894603427891,Function words
+function_those_ratio,0.3012689790447045,Function words
+function_i_ratio,0.15842090365266429,Function words
+function_we_ratio,0.2884801655550699,Function words
+function_you_ratio,0.18421010667149307,Function words
+function_he_ratio,0.29841818065468134,Function words
+function_she_ratio,0.19337075810905033,Function words
+function_they_ratio,0.1454401791615461,Function words
+function_my_ratio,0.20982188886176487,Function words
+function_our_ratio,0.24291377653133564,Function words
+function_your_ratio,0.1504737121025281,Function words
+function_his_ratio,0.3600249437404473,Function words
+function_her_ratio,0.18487727513224467,Function words
+function_their_ratio,0.27355100312174413,Function words

@@ -1,0 +1,92 @@
+{
+  "version": "guardian-authorid-v1-candidate",
+  "status": "candidate_data_only_not_approved_for_model_training",
+  "original_pool_sha256": "5b482ae667ccb6342a11311cd53419633ced86c33c3e5b3987e9a49d55ac7b3d",
+  "corrected_pool_sha256": "0f8e94436526727777dd6b165db8b111f15eb51f9a9aed012b95e1cc7ecb6c41",
+  "records": 284,
+  "authors": 13,
+  "changed_articles": 8,
+  "unchanged_articles": 276,
+  "original_manifest_sha256": {
+    "A": "57a2b03f6bddfc0b49e9528fc2d827528c8adffc54dea8f029bc39001d0e5f6b",
+    "B": "bb62be1e33ac8e94aff373bdced092db53381616648000308e3874ab0a9eaa7d"
+  },
+  "assignment_hashes": {
+    "A": "f4b5c19184c5348aecf5b992b936735f3b5d0c7a92eb5d8683e3e6c1f11b6bc5",
+    "B": "04fddb3d34ad615ab53408cfc08dd8d5d807dc9114ef85424fd13dd254839610"
+  },
+  "split_sizes": {
+    "train": 97,
+    "validation": 78,
+    "test": 109
+  },
+  "same_ids_labels_topics_assignments": true,
+  "only_text_hash_length_fields_updated": true,
+  "no_global_whitespace_or_punctuation_cleanup": true,
+  "exact_or_normalized_duplicates": 0,
+  "near_duplicate_candidates": 0,
+  "near_duplicate_thresholds": {
+    "jaccard": 0.8,
+    "containment": 0.9,
+    "minimum_shared_shingles": 50
+  },
+  "unresolved_case": {
+    "record_id": "Guardian/Guardian_original/World/catherinebennett/001.txt",
+    "kind": "First-name-labelled activity box;editorial-content versus metadata status uncertain",
+    "action": "Unchanged pending explicit decision before corrected-data fitting"
+  },
+  "correction_rules": [
+    {
+      "record_id": "Guardian/Guardian_original/UK/peterpreston/007.txt",
+      "rule_id": "terminal_full_author_signature",
+      "pattern": "<BR>\\s*Peter Preston\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/nickcohen/004.txt",
+      "rule_id": "named_more_from_footer",
+      "pattern": "More from\\s*<B>Nick Cohen</B>[^\\n]*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/001.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/002.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/004.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/005.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/006.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/georgemonbiot/010.txt",
+      "rule_id": "terminal_author_website",
+      "pattern": "www\\.monbiot\\.com\\s*\\Z"
+    }
+  ],
+  "model_training_performed": false,
+  "inference_sensitivity_performed": false,
+  "official_artifacts_overwritten": false,
+  "artifact_sha256": {
+    ".gitignore": "fb998a00801027f997d0895d63e1fae5af68b2d5740de65499c427dc93af0fcc",
+    "diagnostics/affected_assignments.csv": "a830f44ce2e7cd578169faba8348f238f709c01a25c3e315586e8966ad7322ba",
+    "diagnostics/correction_ledger.csv": "ff55d600e57c9930feaefad00d09dfd19ba09768f2f11c69228dc3b90a82d7a4",
+    "diagnostics/near_duplicate_candidates.csv": "2bcaed4af5e2f4b61c9ac21fe5f3045cc06874a6949270510ec5dfabc0b39575",
+    "local/primary_document_pool.jsonl": "0f8e94436526727777dd6b165db8b111f15eb51f9a9aed012b95e1cc7ecb6c41",
+    "manifests/experiment_A.csv": "fd65007b075f22b7c0719acb2eecd400f8e061554311a975ab983ce1aeb97815",
+    "manifests/experiment_B.csv": "dc12fcc297ab3411e92a9bb5a58a0fb5ff5b37b8056606283056535f762a1969"
+  }
+}

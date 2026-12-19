@@ -1,0 +1,38 @@
+[
+  {
+    "notebook": "08_minilm_finetuning",
+    "returncode": 0,
+    "seconds": 17.373322699975688,
+    "official_training_executed": false
+  },
+  {
+    "notebook": "10_guardian_neural_results",
+    "returncode": 0,
+    "seconds": 32.84515119998832,
+    "official_training_executed": false
+  },
+  {
+    "notebook": "11_reuters_neural_results",
+    "returncode": 0,
+    "seconds": 5.8914772999996785,
+    "official_training_executed": false
+  },
+  {
+    "notebook": "12_content_masking_and_data_size",
+    "returncode": 0,
+    "seconds": 5.783675900020171,
+    "official_training_executed": false
+  },
+  {
+    "notebook": "13_style_topic_and_article_errors",
+    "returncode": 0,
+    "seconds": 5.888467900018441,
+    "official_training_executed": false
+  },
+  {
+    "notebook": "14_uncertainty_and_scientific_synthesis",
+    "returncode": 0,
+    "seconds": 6.567689799994696,
+    "official_training_executed": false
+  }
+]

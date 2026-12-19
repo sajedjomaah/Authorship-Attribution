@@ -1,0 +1,14 @@
+author,precision,recall,f1-score,support
+catherinebennett,0.10869565217391304,0.625,0.18518518518518517,8.0
+georgemonbiot,0.0,0.0,0.0,9.0
+hugoyoung,0.25,0.2222222222222222,0.23529411764705882,9.0
+jonathanfreedland,0.0,0.0,0.0,10.0
+martinkettle,0.0,0.0,0.0,10.0
+maryriddell,0.0,0.0,0.0,8.0
+nickcohen,0.0,0.0,0.0,9.0
+peterpreston,0.12,0.3333333333333333,0.17647058823529413,9.0
+pollytoynbee,0.0,0.0,0.0,9.0
+royhattersley,0.0,0.0,0.0,3.0
+simonhoggart,0.3333333333333333,0.8,0.47058823529411764,5.0
+willhutton,0.3076923076923077,0.4,0.34782608695652173,10.0
+zoewilliams,0.0,0.0,0.0,10.0

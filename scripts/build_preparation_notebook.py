@@ -1,6 +1,13 @@
 """Build the Task 02 notebook structure; execute it separately to create outputs."""
 import json
+import argparse
 from pathlib import Path
+
+parser = argparse.ArgumentParser(description="Development only: rebuild notebook structure and clear saved outputs.")
+parser.add_argument("--overwrite", action="store_true", help="Explicitly replace the historical preparation notebook.")
+args = parser.parse_args()
+if not args.overwrite:
+    parser.error("Development-only generator. Use --overwrite only when intentionally rebuilding the notebook; normal users should execute it instead.")
 
 cells = []
 

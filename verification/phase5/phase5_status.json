@@ -1,0 +1,66 @@
+{
+  "status": "paused_confirmed_guardian_author_identifying_footers",
+  "detected_utc": "2026-12-19T12:20:12.557187+00:00",
+  "approved_reference_commit": "e5406d80b72e78ddf2e239b3fb0453cc7a8c2516",
+  "preflight_tests": 60,
+  "protected_tracked_verified": 1257,
+  "protected_local_verified": 1285,
+  "official_checkpoints_verified": 15,
+  "findings": [
+    {
+      "record_id": "Guardian/Guardian_original/UK/peterpreston/007.txt",
+      "author": "peterpreston",
+      "confirmed_artifact": "Standalone terminal author signature",
+      "author_name_span": [
+        6811,
+        6824
+      ],
+      "characters": 6824,
+      "characters_after_name": 0,
+      "clean_sha256": "10582e729443ca4631af25f25540303d6d4c0823112af8fec6247079ec6b592d",
+      "manifest_assignments": {
+        "A": "validation",
+        "B": "validation"
+      },
+      "article_body_exported": false,
+      "confirmed_author_identity_in_input": true,
+      "model_reliance_or_metric_impact_established": false
+    },
+    {
+      "record_id": "Guardian/Guardian_original/World/nickcohen/004.txt",
+      "author": "nickcohen",
+      "confirmed_artifact": "Explicit named promotional/source footer",
+      "author_name_span": [
+        6817,
+        6827
+      ],
+      "characters": 6900,
+      "characters_after_name": 73,
+      "clean_sha256": "e4a77bfa861531dc50ddc7c3f4e5721a4e09704fb60c1a23e235c6410e79e398",
+      "manifest_assignments": {
+        "A": "train",
+        "B": "test"
+      },
+      "article_body_exported": false,
+      "confirmed_author_identity_in_input": true,
+      "model_reliance_or_metric_impact_established": false
+    }
+  ],
+  "original_data_or_results_modified": false,
+  "scientific_reproduction_started": false,
+  "neural_retraining_started": false,
+  "publication_candidate_created": false,
+  "submission_zip_created": false,
+  "pushed_to_github": false,
+  "requested_decision": [
+    "Continue technical verification of original Guardian experiments with this confirmed limitation prominently disclosed.",
+    "Authorize a separately versioned correction and matched reevaluation under a new explicitly approved protocol;preserve all original artifacts."
+  ],
+  "status_updated_utc": "2026-12-19T12:24:50.416252+00:00",
+  "independent_jobs_pending_at_pause": [
+    "Full local filesystem SHA-256 inventory:outputs under .git/phase5_inventory_before*",
+    "Clean environment dependency installation:log under verification/phase5/local/environment_install.log"
+  ],
+  "notebook_reproduction_status": "Not started;paused for methodological decision",
+  "public_history_review_status": "Remote main identified as ff948842840d9911ee1a972137e8fabce6df44f9;full reachable-history/content review not completed"
+}

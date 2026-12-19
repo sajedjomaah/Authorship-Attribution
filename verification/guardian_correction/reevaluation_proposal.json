@@ -1,0 +1,75 @@
+{
+  "status": "proposed_awaiting_approval_before_model_execution",
+  "data_version": "guardian-authorid-v1-candidate",
+  "data_pool_sha256": "0f8e94436526727777dd6b165db8b111f15eb51f9a9aed012b95e1cc7ecb6c41",
+  "confirmed_changes": 8,
+  "unresolved_activity_box_retained": true,
+  "protocols": [
+    "guardian_A",
+    "guardian_B"
+  ],
+  "split_sizes": {
+    "train": 97,
+    "validation": 78,
+    "test": 109
+  },
+  "authors": [
+    "catherinebennett",
+    "georgemonbiot",
+    "hugoyoung",
+    "jonathanfreedland",
+    "martinkettle",
+    "maryriddell",
+    "nickcohen",
+    "peterpreston",
+    "pollytoynbee",
+    "royhattersley",
+    "simonhoggart",
+    "willhutton",
+    "zoewilliams"
+  ],
+  "LR_C_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "LR_seed": 42,
+  "neural_seeds": [
+    42
+  ],
+  "neural_modes": [
+    "frozen",
+    "partial",
+    "full"
+  ],
+  "preserve_original_tie_rules": true,
+  "original_pretrained_revisions_and_feature_definitions": true,
+  "original_max_epochs": 5,
+  "original_patience": 2,
+  "test_used_for_model_selection": false,
+  "Reuters_experiments_to_repeat": 0,
+  "new_encoders": 0,
+  "new_hyperparameter_searches": 0,
+  "stages": [
+    "0:freeze input decision and verify/reconstruct original fitted artifacts as needed",
+    "1:fixed-model original-versus-corrected sensitivity only",
+    "2:corrected classical selection and justified Guardian neural training/epoch replays",
+    "3:Guardian-only dependent scientific analyses and uncertainty",
+    "4:review publication/presentation consequences,then resume remaining Phase5work"
+  ],
+  "first_recommended_approval_scope": "Data-policy decision and stages0-1only;later corrected-data fitting/replays remain explicit decisions.",
+  "source_sha256": {
+    "results/tfidf_baseline/run_status.json": "d1d61ef6e54e4f7b841bc0643ba50d3eb3ea71d5a10679218fdb5b4634cf7df6",
+    "results/stylometric/run_status.json": "cf30ce36d605a7711b45edd2869a38c3954a438f645dd6cf2a21c1ea214a7077",
+    "results/transformer_embeddings/model_configuration.json": "219429b77b5d83d8de0036e7a0885afcb400235b7ed69e527d236c732e234370",
+    "results/mpnet_embeddings/model_configuration.json": "1384e3f58b10c4062427d01a56d55cad702a2c9fcd0f3fafa538d33a246ce1f3",
+    "configs/minilm_finetuning.json": "3132a35ac962b10735f63103b1ca1f2bf2d68ba895e76c6eff52a1f8ce63ec96",
+    "configs/scientific_analysis_phase3.json": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "results/scientific_analysis/feature_groups.csv": "3db6359795636b85d05e8743a232302fa46043c4c9df6ad49edd4063bb2c1754",
+    "src/stylometric_features.py": "95225b0c4330a8b4bb4bcffaf475af5dce0f9070711fce230f595c03c0f89415",
+    "src/transformer_embeddings.py": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+    "src/phase3_transformations.py": "7f9550670bda418e04d74d3a3b3eb2d5664949de2c18dc3781c2dbcf9dc9db28",
+    "src/minilm_classifier.py": "c9400844208f10acab8cd3e9fe87c5c05b095cd4a2370282daf46388147a12fe",
+    "src/minilm_training.py": "2622c1012d63d4943df7b518db475d76e02c6672f9229fecd209db17799d7008"
+  }
+}

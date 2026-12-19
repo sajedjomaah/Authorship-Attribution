@@ -1,0 +1,11 @@
+{
+  "stage": "test",
+  "protocol": "guardian_A",
+  "mode": "full",
+  "process_exit_code": 0,
+  "action_wall_seconds": 143.3208900000027,
+  "sampled_peak_rss_mib": 4.21875,
+  "process_peak_working_set_mib": 601.55078125,
+  "memory_sampling_seconds": 1,
+  "log": "results\\guardian_neural\\logs\\guardian_A_full_test.log"
+}

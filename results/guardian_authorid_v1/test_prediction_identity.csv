@@ -1,0 +1,13 @@
+protocol,method,test_prediction_flips
+A,tfidf,0
+A,stylometry,0
+A,minilm,0
+A,frozen,0
+A,partial,0
+A,full,0
+B,tfidf,0
+B,stylometry,0
+B,minilm,0
+B,frozen,0
+B,partial,0
+B,full,0

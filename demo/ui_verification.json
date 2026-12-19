@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "streamlit_version": "1.41.1",
+  "checks": [
+    "Initial rendering",
+    "Guardian A live correct",
+    "Difficult example; no stale previous result",
+    "Guardian live style/MiniLM comparison",
+    "Guardian B live comparison",
+    "Reuters live",
+    "Reuters three-representation comparison",
+    "Empty input handled without crash",
+    "Synthetic live inference; unknown true author",
+    "Real ordered top-three values, measurements and body-free summary",
+    "Reuters saved fallback; no invented scores or text loading",
+    "Guardian TF-IDF saved-only path",
+    "Recovered example fallback",
+    "Prediction-summary download rendered"
+  ],
+  "check_count": 14,
+  "elapsed_seconds": 38.95790099998703,
+  "cpu_only": true,
+  "model_fitting": false,
+  "article_bodies_exported": false,
+  "http_health": {
+    "address": "127.0.0.1",
+    "port": 8501,
+    "health_status": 200,
+    "health_body": "ok",
+    "index_status": 200
+  },
+  "browser_verification": {
+    "browser": "Installed Microsoft Edge,headless",
+    "initial_dashboard_rendered": true,
+    "live_predict_button_clicked": true,
+    "predicted_author_rendered": true,
+    "screenshots": [
+      "deliverables/corrected/qa/dashboard_initial.png",
+      "deliverables/corrected/qa/dashboard_prediction.png"
+    ]
+  }
+}

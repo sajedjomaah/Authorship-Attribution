@@ -1,0 +1,70 @@
+{
+  "status": "prepared_not_trained",
+  "archive_sha256": "d1de4af0f439c9ffd097dc30ea15fb22cb015e1cbfde986bb5da0622904dbd0d",
+  "original_articles": 5000,
+  "original_authors": 50,
+  "original_partition_counts": {
+    "C50test": 2500,
+    "C50train": 2500
+  },
+  "encoding_counts": {
+    "utf-8": 5000
+  },
+  "ascii_only_articles": 5000,
+  "original_metadata_flags": {
+    "raw_author_name": 33,
+    "raw_email": 34,
+    "raw_html_entity": 926,
+    "raw_html_tag": 0,
+    "malformed_filename": 0
+  },
+  "empty_articles": 0,
+  "invalid_control_articles": 0,
+  "html_like_articles": 0,
+  "remaining_author_name_articles": 0,
+  "remaining_email_articles": 0,
+  "articles_transformed": 1857,
+  "transformed_lines": 3250,
+  "recovered_near_duplicate_pairs": 390,
+  "cleaned_near_duplicate_pairs": 391,
+  "cross_partition_reuse_pairs": 11,
+  "cross_author_reuse_pairs": 1,
+  "decision_counts": {
+    "usable": 4603,
+    "redundant_within_official_partition": 373,
+    "cross_author_or_official_partition_reuse": 24
+  },
+  "complete_usable_authors": 1,
+  "selected_authors": [
+    "JaneMacartney",
+    "JimGilchrist",
+    "KarlPenhaul",
+    "KevinDrawbaugh",
+    "LydiaZajc",
+    "LynnleyBrowning",
+    "MatthewBunce",
+    "MureDickie",
+    "PeterHumphrey",
+    "ScottHillis",
+    "SimonCowell",
+    "TanEeLyn",
+    "TimFarrand"
+  ],
+  "selected_articles": 1269,
+  "split_counts": {
+    "test": 636,
+    "train": 503,
+    "validation": 130
+  },
+  "seed": 42,
+  "topic_metadata": "CCAT umbrella provenance only; no article topic labels supplied",
+  "optimized_duplicate_check": "Exact sparse counts; matched unchanged Guardian reference on 80 real records",
+  "split_reproducibility": "Two independent deterministic allocations matched exactly",
+  "model_training_performed": false,
+  "artifact_sha256": {
+    "manifests\\reuters_13.csv": "04b0b20ecaf0fbb7f97857401c9f5a7e4d8e20549f22ddedfb28cfb54d41c386",
+    "local\\primary_document_pool.jsonl": "640467c8dfe068ecbc6399ab20588b01042c29c8f14335e58bb516d89c8c5095"
+  },
+  "preparation_code_sha256": "f361b7067ad7099a2dca8fca148757033acd7a1200a394fec52a94218f3c99ba",
+  "policy_sha256": "37c685aad3c5679a5dca457da7f1316d703ac3265b0edf971b96b3b08086a7ed"
+}

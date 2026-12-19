@@ -1,0 +1,14 @@
+{
+  "loss": 0.8001897677123172,
+  "accuracy": 0.7452830188679245,
+  "macro_f1": 0.7017918124496506,
+  "macro_precision": 0.7258225963978135,
+  "macro_recall": 0.7451896912611199,
+  "balanced_accuracy": 0.7451896912611199,
+  "weighted_f1": 0.7029091821277325,
+  "correct_predictions": 474,
+  "test_articles": 636,
+  "inference_seconds": 90.71356239999295,
+  "selected_epoch": 4,
+  "complete_test_action_seconds": 172.54723659998854
+}

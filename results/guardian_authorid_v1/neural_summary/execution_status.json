@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-19T13:11:52.606853+00:00",
+  "matrix": [
+    {
+      "protocol": "guardian_A",
+      "mode": "frozen",
+      "seed": 42
+    },
+    {
+      "protocol": "guardian_A",
+      "mode": "partial",
+      "seed": 42
+    },
+    {
+      "protocol": "guardian_A",
+      "mode": "full",
+      "seed": 42
+    },
+    {
+      "protocol": "guardian_B",
+      "mode": "frozen",
+      "seed": 42
+    },
+    {
+      "protocol": "guardian_B",
+      "mode": "partial",
+      "seed": 42
+    },
+    {
+      "protocol": "guardian_B",
+      "mode": "full",
+      "seed": 42
+    }
+  ],
+  "usage_caveat": "Existing documented Guardian dataset-usage uncertainty retained.",
+  "interpretation": "Exploratory single-seed extensions; historical test results were already observed.",
+  "completed_utc": "2026-12-19T14:08:13.241645+00:00",
+  "official_runs": 6,
+  "reuters_neural_runs": 0
+}

@@ -1,0 +1,4 @@
+protocol,training_articles,authors,word_mean,word_median,word_q25,word_q75
+guardian_A,97,13,1030.7628865979382,1139.0,836.0,1191.0
+guardian_B,97,13,1011.0721649484536,1139.0,827.0,1196.0
+reuters,503,13,477.9761431411531,495.0,396.0,568.0

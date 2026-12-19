@@ -1,0 +1,10 @@
+{
+  "method": "tfidf",
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.8347404057930373,
+  "validation_accuracy": 0.8384615384615385,
+  "selection_rule": "macro-F1, then accuracy, then smaller C",
+  "selection_seconds": 0.9257749000098556,
+  "test_used": false,
+  "fitted_model_sha256": "58502f72be386ae0a6b5bc72377fa76d387710e5665626698ec948f5778d62f0"
+}

@@ -1,0 +1,92 @@
+{
+  "dataset": "reuters",
+  "protocol": "official",
+  "protocol_key": "reuters",
+  "input_sha256": {
+    "data\\reuters_prepared\\local\\primary_document_pool.jsonl": "640467c8dfe068ecbc6399ab20588b01042c29c8f14335e58bb516d89c8c5095",
+    "data\\reuters_prepared\\manifests\\reuters_13.csv": "04b0b20ecaf0fbb7f97857401c9f5a7e4d8e20549f22ddedfb28cfb54d41c386",
+    "data\\reuters_prepared\\summary.json": "5a0fa1e6231dd1f326cd29ccf0a724070ea5ddc13f80994fbe3ec4da75432c05"
+  },
+  "seed": 42,
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "tfidf": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "lowercase": true,
+    "stop_words": null,
+    "min_df": 2,
+    "max_df": 1.0,
+    "sublinear_tf": true,
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "logistic_regression": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "tol": 0.0001
+  },
+  "selection": {
+    "tfidf_and_stylometry": "macro-F1, then accuracy, then smaller C",
+    "minilm_lr": "macro-F1, then smaller C"
+  },
+  "scaling": "StandardScaler on training only for stylometry and MiniLM-LR; no extra scaling of TF-IDF",
+  "labels": [
+    "JaneMacartney",
+    "JimGilchrist",
+    "KarlPenhaul",
+    "KevinDrawbaugh",
+    "LydiaZajc",
+    "LynnleyBrowning",
+    "MatthewBunce",
+    "MureDickie",
+    "PeterHumphrey",
+    "ScottHillis",
+    "SimonCowell",
+    "TanEeLyn",
+    "TimFarrand"
+  ],
+  "split_counts": {
+    "train": 503,
+    "validation": 130,
+    "test": 636
+  },
+  "dataset_caveat": "Lexical-reuse candidates were not exhaustively manually adjudicated; conservative flagged-pair exclusion does not rule out unflagged reuse.",
+  "prior_usage_caveat": "Existing Guardian licensing caveat retained in historical comparison; Reuters attribution and preparation documented in docs/REUTERS_PHASE_2B.md.",
+  "python_version": "3.11.4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "software_versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.1"
+  },
+  "source_sha256": {
+    "src/reuters_baselines.py": "f9612f2740b5a03862e6789f94b890996b6d87de9e4803f5f754f43bfe2f6d9d",
+    "src/classification.py": "84bfb1c9339eb1c8c90df245d5d3e3c4859071422a1fc81e7d5c7a7cffd308d5",
+    "src/stylometric_features.py": "95225b0c4330a8b4bb4bcffaf475af5dce0f9070711fce230f595c03c0f89415",
+    "src/transformer_embeddings.py": "ac8c6b1c94bf8b4ea92c885a36c12e178281527cedf67028092f4ae7d93571b3",
+    "src/experiment_data.py": "5c847151128905babf4cc28a3abd99e4f52b8b0584a72668cdc72f43f7b348b9",
+    "src/minilm_experiments.py": "483b416af18ce99bfb4471505e8dd80daace32877144c78a59ed6149830eb875"
+  },
+  "method": "minilm",
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.8220310223271591,
+  "validation_accuracy": 0.823076923076923,
+  "selection_rule": "macro-F1, then smaller C",
+  "selection_seconds": 0.4111558999866247,
+  "test_used": false,
+  "fitted_model_sha256": "69a0b3051b79f11dfd4b4eb1542e9dd8abe54c3eea5a098dc2feb5498daeeed7"
+}

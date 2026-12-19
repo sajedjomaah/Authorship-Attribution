@@ -1,0 +1,10 @@
+{
+  "mode": "full",
+  "seed": 44,
+  "stage": "train",
+  "process_exit_code": 0,
+  "action_wall_seconds": 1573.0196487999929,
+  "sampled_peak_rss_mib": 1726.13671875,
+  "process_peak_working_set_mib": 1726.2734375,
+  "memory_sampling_seconds": 1
+}

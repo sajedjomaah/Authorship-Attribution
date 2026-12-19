@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "actual_windows_launcher": true,
+  "clean_python_environment": true,
+  "http_health": true,
+  "restart": true,
+  "real_headless_browser": true,
+  "live_prediction_rendered": true,
+  "fallback_cmd": true,
+  "loopback_only": true,
+  "models_fitted": false
+}

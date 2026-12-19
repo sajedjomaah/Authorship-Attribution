@@ -1,0 +1,281 @@
+{
+  "status": "passed",
+  "main_slides": 10,
+  "backup_slides": 27,
+  "spoken_words": {
+    "main_speech": 424,
+    "emergency_speech": 321
+  },
+  "target_seconds": 260,
+  "strict_limit_seconds": 300,
+  "demo_separate": true,
+  "all_37_slides_text_and_bounds_verified": true,
+  "official_table_matches_current": true,
+  "rubric_subcriteria": 21,
+  "rubric_points": 100,
+  "remaining_student_actions": [
+    "Fill name, student ID, university/course and date placeholders",
+    "Rehearse to confirm the timing estimate; demonstration is separate"
+  ],
+  "slides": [
+    {
+      "deck": "main_presentation",
+      "slide": 1,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 2,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 3,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 4,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 5,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 6,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 7,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 8,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 9,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "main_presentation",
+      "slide": 10,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 1,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 2,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 3,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 4,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 5,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 6,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 7,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 8,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 9,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 10,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 11,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 12,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 13,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 14,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 15,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 16,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 17,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 18,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 19,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 20,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 21,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 22,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 23,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 24,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 25,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 26,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    },
+    {
+      "deck": "backup_presentation",
+      "slide": 27,
+      "PDF_text_matches": true,
+      "text_bounds_ok": true,
+      "render_exists": true
+    }
+  ]
+}

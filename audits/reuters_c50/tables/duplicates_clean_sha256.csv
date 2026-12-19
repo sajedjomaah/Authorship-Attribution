@@ -1,0 +1,1 @@
+record_id,author,original_partition,raw_sha256,recovered_sha256,clean_sha256,normalized_sha256,encoding,ascii_only,raw_author_name,raw_email,raw_html_entity,raw_html_tag,malformed_filename,words,chars,raw_words,raw_chars,controls,replacement_characters,empty,html_like,remaining_author_name,remaining_email,transformed_lines

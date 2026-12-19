@@ -1,0 +1,242 @@
+{
+  "guardian_A/tfidf": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.49970466938792735,
+    "validation_accuracy": 0.5897435897435898,
+    "model_sha256": "75c42156e6c8062918252bbb41b8806206463a6af41492991a394f34f9cff778",
+    "training_ids_sha256": "dd823889fe2d52617f0d26f4a2f1722c4e9365950219a92a827346e35c19819a",
+    "train_count": 97,
+    "features": 5858,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "guardian_A/stylometry": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.7115567941359795,
+    "validation_accuracy": 0.7564102564102564,
+    "model_sha256": "502fe46a622272b0354b166abe9e3addc703eb1757315d06c95e0ae0ebfb3dc6",
+    "training_ids_sha256": "dd823889fe2d52617f0d26f4a2f1722c4e9365950219a92a827346e35c19819a",
+    "train_count": 97,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "guardian_A/minilm": {
+    "selected_C": 0.1,
+    "validation_macro_f1": 0.3808053058053058,
+    "validation_accuracy": 0.4230769230769231,
+    "model_sha256": "0baebce30f07c9f3f11d5a9b7b1846d1ed04d7631d9d3d049abee52cc42d7607",
+    "training_ids_sha256": "dd823889fe2d52617f0d26f4a2f1722c4e9365950219a92a827346e35c19819a",
+    "train_count": 97,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "guardian_B/tfidf": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.35037435720414073,
+    "validation_accuracy": 0.44871794871794873,
+    "model_sha256": "fd1ae6f38e445a41868fbdafa37b1380c688a5ed7eb893047be00d5e3b9333a2",
+    "training_ids_sha256": "64d97397022fabce8ea783276e4c43ebc8fa1f23a592fc74a5f100046f497e8a",
+    "train_count": 97,
+    "features": 5712,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": false,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "guardian_B/stylometry": {
+    "selected_C": 1.0,
+    "validation_macro_f1": 0.6472569054612397,
+    "validation_accuracy": 0.7051282051282052,
+    "model_sha256": "0c474e6cd309052fa93fe2130a4c2b946672728ae7fc812fc0dc0e8555355797",
+    "training_ids_sha256": "64d97397022fabce8ea783276e4c43ebc8fa1f23a592fc74a5f100046f497e8a",
+    "train_count": 97,
+    "features": 93,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": true,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  },
+  "guardian_B/minilm": {
+    "selected_C": 10.0,
+    "validation_macro_f1": 0.29437741745434054,
+    "validation_accuracy": 0.34615384615384615,
+    "model_sha256": "388cf232141a0267fadd38a9955bfef39f3977fa9fcb645b6d749e74328760e5",
+    "training_ids_sha256": "64d97397022fabce8ea783276e4c43ebc8fa1f23a592fc74a5f100046f497e8a",
+    "train_count": 97,
+    "features": 384,
+    "classifier_config": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 42,
+      "tol": 0.0001
+    },
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "labels": [
+      "catherinebennett",
+      "georgemonbiot",
+      "hugoyoung",
+      "jonathanfreedland",
+      "martinkettle",
+      "maryriddell",
+      "nickcohen",
+      "peterpreston",
+      "pollytoynbee",
+      "royhattersley",
+      "simonhoggart",
+      "willhutton",
+      "zoewilliams"
+    ],
+    "target": "author",
+    "scaled": true,
+    "accuracy_tiebreak": false,
+    "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+    "test_used": false
+  }
+}

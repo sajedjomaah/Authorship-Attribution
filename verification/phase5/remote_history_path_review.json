@@ -1,0 +1,7 @@
+{
+  "remote_url": "https://github.com/sajedjomaah/Authorship-Attribution.git",
+  "origin_main": "ff948842840d9911ee1a972137e8fabce6df44f9",
+  "reachable_objects": 239,
+  "path_policy_findings": [],
+  "review": "Path screening only; content scan follows. Current verification branch must not be pushed because it includes private preparation materials. Publication candidate must descend from origin/main."
+}

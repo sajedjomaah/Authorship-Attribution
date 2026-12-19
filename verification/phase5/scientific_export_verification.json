@@ -1,0 +1,414 @@
+{
+  "status": "passed",
+  "evaluations": 51,
+  "checks": [
+    {
+      "run": "3A/guardian_A/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_A/structural83",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_A/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_A/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_B/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_B/structural83",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_B/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/guardian_B/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/reuters/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/reuters/structural83",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/reuters/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3A/reuters/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.25/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.25/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.25/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.5/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.5/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.5/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.75/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.75/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/minilm/fraction_0.75/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.25/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.25/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.25/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.5/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.5/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.5/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.75/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.75/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/stylometry/fraction_0.75/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.25/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.25/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.25/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.5/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.5/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.5/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.75/seed_42",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.75/seed_43",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3B/tfidf/fraction_0.75/seed_44",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/minilm_author_centered",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/stylometry_author_centered",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3D/tfidf_author_centered",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_A/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_A/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_A/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_B/minilm",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_B/stylometry",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    },
+    {
+      "run": "3E_format/guardian_B/tfidf",
+      "metrics_match": true,
+      "report_matches": true,
+      "confusion_matches": true,
+      "train_test_disjoint": true,
+      "test_not_used_for_selection": true
+    }
+  ]
+}

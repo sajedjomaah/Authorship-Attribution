@@ -1,0 +1,8 @@
+{
+  "implementation_defect_found": false,
+  "proceed_with_original_reuters_configuration": true,
+  "additional_guardian_training_runs": 0,
+  "optimizer_groups": 1,
+  "head_learning_rate": 0.001,
+  "training_macro_f1_trajectory_available": false
+}

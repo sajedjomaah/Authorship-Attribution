@@ -1,0 +1,9 @@
+{
+  "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00217/C50.zip",
+  "dataset_page": "https://archive.ics.uci.edu/dataset/217/reuter+50+50",
+  "downloaded_utc": "2026-12-18T21:32:04.774529+00:00",
+  "archive_bytes": 8194031,
+  "archive_sha256": "d1de4af0f439c9ffd097dc30ea15fb22cb015e1cbfde986bb5da0622904dbd0d",
+  "zip_crc_check": "passed",
+  "published_license": "CC BY 4.0 on UCI dataset page; attribution and modification notices required; no article bodies published in this phase"
+}

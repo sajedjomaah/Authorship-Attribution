@@ -1,0 +1,144 @@
+[
+  {
+    "notebook": "01_dataset_exploration.ipynb",
+    "code_cells": 10,
+    "markdown_cells": 11,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "02_data_preparation.ipynb",
+    "code_cells": 9,
+    "markdown_cells": 10,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "03_tfidf_baseline.ipynb",
+    "code_cells": 10,
+    "markdown_cells": 11,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "04_stylometric_features.ipynb",
+    "code_cells": 9,
+    "markdown_cells": 10,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "05_transformer_embeddings.ipynb",
+    "code_cells": 8,
+    "markdown_cells": 9,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "05b_mpnet_embeddings.ipynb",
+    "code_cells": 8,
+    "markdown_cells": 9,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "06_scientific_analysis.ipynb",
+    "code_cells": 10,
+    "markdown_cells": 10,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Historical isolated replay",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "07_reuters_preparation.ipynb",
+    "code_cells": 6,
+    "markdown_cells": 6,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "08_minilm_finetuning.ipynb",
+    "code_cells": 8,
+    "markdown_cells": 8,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": true
+  },
+  {
+    "notebook": "09_reuters_baselines.ipynb",
+    "code_cells": 9,
+    "markdown_cells": 10,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "10_guardian_neural_results.ipynb",
+    "code_cells": 7,
+    "markdown_cells": 7,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "11_reuters_neural_results.ipynb",
+    "code_cells": 7,
+    "markdown_cells": 7,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "12_content_masking_and_data_size.ipynb",
+    "code_cells": 6,
+    "markdown_cells": 6,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "13_style_topic_and_article_errors.ipynb",
+    "code_cells": 9,
+    "markdown_cells": 9,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "14_uncertainty_and_scientific_synthesis.ipynb",
+    "code_cells": 6,
+    "markdown_cells": 6,
+    "explicit_objective": true,
+    "private_absolute_source_path": false,
+    "execution_scope": "Reviewed; 07/09 not re-executed under no-Reuters-repeat instruction",
+    "official_neural_training_guard": "No automatic official neural training call"
+  },
+  {
+    "notebook": "15_corrected_guardian_benchmark.ipynb",
+    "objective": "Current corrected benchmark review",
+    "execution_scope": "Executed without fitting; numerical outputs saved",
+    "private_absolute_source_path": false,
+    "official_neural_training_guard": "No fitting/training call"
+  }
+]

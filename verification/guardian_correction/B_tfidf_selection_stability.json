@@ -1,0 +1,15 @@
+{
+  "protocol": "Guardian B",
+  "training_text_changes": 0,
+  "validation_text_changes": 1,
+  "labels": 13,
+  "min_validation_author_support": 3,
+  "worst_case_macro_f1_change_per_fixed_candidate": 0.07692307692307693,
+  "worst_case_winner_vs_runner_gap_change": 0.15384615384615385,
+  "observed_winner_gap": 0.24032253025388028,
+  "selected_C": 10.0,
+  "conclusion": "C=10 remains the unique validation macro-F1 winner under this conservative bound,provided the original training pipeline/configuration is unchanged.",
+  "fitted_model_objects_available": false,
+  "required_action": "Reconstruct selected original B TF-IDF pipeline on unchanged training inputs and verify original predictions before corrected-input inference;no new C search necessary.",
+  "proof": "One changed prediction affects at most two author F1 terms. With fixed support s>=3,each term changes by at most2/(s+1). Hence macro delta<=4/[13*(3+1)]=1/13;the gap can shrink by at most2/13,less than the recorded gap. Accuracy tie-breaking cannot alter a strict macro-F1 winner."
+}

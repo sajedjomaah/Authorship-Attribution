@@ -1,0 +1,50 @@
+{
+  "guardian_A_frozen": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 18,
+    "test_articles": 109
+  },
+  "guardian_A_partial": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 25,
+    "test_articles": 109
+  },
+  "guardian_A_full": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 31,
+    "test_articles": 109
+  },
+  "guardian_B_frozen": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 16,
+    "test_articles": 109
+  },
+  "guardian_B_partial": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 34,
+    "test_articles": 109
+  },
+  "guardian_B_full": {
+    "metrics_match": true,
+    "predictions_aligned": true,
+    "confusion_matches": true,
+    "per_author_matches": true,
+    "correct_predictions": 42,
+    "test_articles": 109
+  }
+}

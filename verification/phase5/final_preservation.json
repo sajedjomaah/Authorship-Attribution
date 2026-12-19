@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "original_approved_tracked_versions_preserved": 1330,
+  "protected_local_hashes_unchanged": 1285,
+  "protected_original_tracked_unchanged": 1257,
+  "original_checkpoints": 15,
+  "corrected_checkpoints": 6,
+  "intentional_current_entrypoint_updates": [
+    "README.md",
+    "demo/Fallback_Demo.cmd",
+    "demo/Launch_Demo.cmd",
+    "demo/app.py",
+    "demo/run_demo.py",
+    "demo/start_dashboard.py",
+    "demo/ui_verification.json",
+    "demo/verification.json",
+    "demo/verify_demo.py"
+  ],
+  "original_data_results_and_final_presentations_unchanged": true,
+  "preservation_mismatches": []
+}

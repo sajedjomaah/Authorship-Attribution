@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "selected_epoch": 4,
+  "validation_macro_f1": 0.7688211238067579,
+  "epochs_completed": 5,
+  "runtime_seconds": 1558.2002512000035,
+  "checkpoint_sha256": "0da24d6c27c3154a40392e62753ddb9398b0ff68dc2bb2c7d9d4d42bc0e9117c",
+  "test_evaluated": true,
+  "run_kind": "official",
+  "test_completed_utc": "2026-12-19T02:38:44.544360+00:00",
+  "inference_seconds": 90.71356239999295,
+  "selection_lock_sha256": "13e4c6a2b07b92d3eefa467a737ec1d531606745146de7939e281285c8430520"
+}

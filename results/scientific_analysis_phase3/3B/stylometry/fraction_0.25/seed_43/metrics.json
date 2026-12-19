@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.4276729559748428,
+  "macro_f1": 0.4294206221932178,
+  "macro_precision": 0.4498491040104601,
+  "macro_recall": 0.4277263212977498,
+  "balanced_accuracy": 0.4277263212977498,
+  "weighted_f1": 0.4295367073499147,
+  "correct": 272,
+  "n": 636,
+  "selected_C": 0.1
+}

@@ -1,0 +1,17 @@
+record_id,author,topic,split,experiment
+Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,UK,validation,A
+Guardian/Guardian_original/World/georgemonbiot/001.txt,georgemonbiot,World,train,A
+Guardian/Guardian_original/World/georgemonbiot/002.txt,georgemonbiot,World,train,A
+Guardian/Guardian_original/World/georgemonbiot/004.txt,georgemonbiot,World,test,A
+Guardian/Guardian_original/World/georgemonbiot/005.txt,georgemonbiot,World,test,A
+Guardian/Guardian_original/World/georgemonbiot/006.txt,georgemonbiot,World,test,A
+Guardian/Guardian_original/World/georgemonbiot/010.txt,georgemonbiot,World,train,A
+Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,train,A
+Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,UK,validation,B
+Guardian/Guardian_original/World/georgemonbiot/001.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/georgemonbiot/002.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/georgemonbiot/004.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/georgemonbiot/005.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/georgemonbiot/006.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/georgemonbiot/010.txt,georgemonbiot,World,test,B
+Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,test,B

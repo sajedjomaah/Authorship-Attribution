@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-19T00:08:36.083913+00:00",
+  "matrix": [
+    {
+      "mode": "frozen",
+      "seed": 42
+    },
+    {
+      "mode": "partial",
+      "seed": 42
+    },
+    {
+      "mode": "full",
+      "seed": 42
+    },
+    {
+      "mode": "frozen",
+      "seed": 43
+    },
+    {
+      "mode": "partial",
+      "seed": 43
+    },
+    {
+      "mode": "full",
+      "seed": 43
+    },
+    {
+      "mode": "frozen",
+      "seed": 44
+    },
+    {
+      "mode": "partial",
+      "seed": 44
+    },
+    {
+      "mode": "full",
+      "seed": 44
+    }
+  ],
+  "experiments_completed_utc": "2026-12-19T02:38:45.742784+00:00",
+  "official_runs": 9,
+  "completed_utc": "2026-12-19T02:39:35.656296+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "files": 144915,
+  "bytes": 17855786760,
+  "metadata_read_errors": [],
+  "includes_clean_environment_and_independent_verification_copies": true,
+  "scope": "Entire workspace including .git and ignored runtime directories; byte counts are logical file sizes",
+  "verification_files": 82951,
+  "verification_bytes": 12878614561
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "All reachable origin/main blobs; credential patterns and 1000-character article-prefix matching",
+  "blobs_checked": 211,
+  "notebook_cells_with_outputs": 58,
+  "findings": [],
+  "limitations": "Pattern-based review cannot certify absence of all secrets, private material, partial excerpts or usage-rights concerns. No remote history was changed."
+}

@@ -1,0 +1,31 @@
+candidate_id,record_id,author,topic,kind,start,end,own_author,matched_label,relative_start
+C0001,Guardian/Guardian_original/Politics/hugoyoung/004.txt,hugoyoung,Politics,own_surname_edge,6385,6390,True,hugoyoung,0.8871752118938446
+C0002,Guardian/Guardian_original/Politics/jonathanfreedland/009.txt,jonathanfreedland,Politics,metadata_marker,1406,1416,False,written by,0.204926395569159
+C0003,Guardian/Guardian_original/Politics/martinkettle/005.txt,martinkettle,Politics,full_author_name,3075,3088,False,peterpreston,0.44111318318749104
+C0004,Guardian/Guardian_original/Politics/maryriddell/006.txt,maryriddell,Politics,byline_pattern_raw,0,22,False,explicit_by_pattern,0.0
+C0005,Guardian/Guardian_original/Politics/nickcohen/006.txt,nickcohen,Politics,url,8787,8808,False,url,0.9570852848273609
+C0006,Guardian/Guardian_original/Politics/royhattersley/006.txt,royhattersley,Politics,full_author_name,161,174,False,martinkettle,0.03519125683060109
+C0007,Guardian/Guardian_original/UK/hugoyoung/003.txt,hugoyoung,UK,full_author_name,1334,1347,False,pollytoynbee,0.18791379067474293
+C0008,Guardian/Guardian_original/UK/martinkettle/003.txt,martinkettle,UK,full_author_name,3956,3970,False,royhattersley,0.5758369723435226
+C0009,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,UK,full_author_name,6808,6821,True,peterpreston,0.9980941210966134
+C0010,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,UK,own_surname_edge,6814,6821,True,peterpreston,0.9989737575135611
+C0011,Guardian/Guardian_original/UK/peterpreston/007.txt,peterpreston,UK,standalone_name_shape,6808,6821,False,capitalized_name_like_block,0.9980941210966134
+C0012,Guardian/Guardian_original/World/georgemonbiot/001.txt,georgemonbiot,World,url,7400,7415,False,url,0.9979770734996628
+C0013,Guardian/Guardian_original/World/georgemonbiot/001.txt,georgemonbiot,World,own_surname_edge,7404,7411,True,georgemonbiot,0.9985165205664194
+C0014,Guardian/Guardian_original/World/georgemonbiot/002.txt,georgemonbiot,World,url,6954,6969,False,url,0.9978476108480413
+C0015,Guardian/Guardian_original/World/georgemonbiot/002.txt,georgemonbiot,World,own_surname_edge,6958,6965,True,georgemonbiot,0.9984215812885636
+C0016,Guardian/Guardian_original/World/georgemonbiot/004.txt,georgemonbiot,World,url,7252,7267,False,url,0.9979358745011697
+C0017,Guardian/Guardian_original/World/georgemonbiot/004.txt,georgemonbiot,World,own_surname_edge,7256,7263,True,georgemonbiot,0.9984863079675245
+C0018,Guardian/Guardian_original/World/georgemonbiot/005.txt,georgemonbiot,World,url,7357,7372,False,url,0.9979652740097666
+C0019,Guardian/Guardian_original/World/georgemonbiot/005.txt,georgemonbiot,World,own_surname_edge,7361,7368,True,georgemonbiot,0.9985078676071623
+C0020,Guardian/Guardian_original/World/georgemonbiot/006.txt,georgemonbiot,World,url,6744,6759,False,url,0.9977807367953839
+C0021,Guardian/Guardian_original/World/georgemonbiot/006.txt,georgemonbiot,World,own_surname_edge,6748,6755,True,georgemonbiot,0.9983725403166149
+C0022,Guardian/Guardian_original/World/georgemonbiot/009.txt,georgemonbiot,World,url,3814,3835,False,url,0.5448571428571428
+C0023,Guardian/Guardian_original/World/georgemonbiot/010.txt,georgemonbiot,World,url,7019,7034,False,url,0.9978675007108331
+C0024,Guardian/Guardian_original/World/georgemonbiot/010.txt,georgemonbiot,World,own_surname_edge,7023,7030,True,georgemonbiot,0.9984361671879443
+C0025,Guardian/Guardian_original/World/hugoyoung/005.txt,hugoyoung,World,full_author_name,961,974,False,simonhoggart,0.13907380607814762
+C0026,Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,full_author_name,6815,6825,True,nickcohen,0.9883973894126178
+C0027,Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,metadata_marker,6804,6813,False,more from,0.9868020304568528
+C0028,Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,url,6872,6895,False,url,0.9966642494561276
+C0029,Guardian/Guardian_original/World/nickcohen/004.txt,nickcohen,World,own_surname_edge,6820,6825,True,nickcohen,0.9891225525743292
+C0030,Guardian/Guardian_original/World/willhutton/002.txt,willhutton,World,metadata_marker,2549,2559,False,written by,0.45623769464829067

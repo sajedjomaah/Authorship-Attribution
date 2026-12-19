@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "Public dashboard rendered without private assets",
+    "Missing held-out pool handled gracefully",
+    "Guardian corpus-free saved predictions for all six model configurations",
+    "Reuters corpus-free saved predictions for all six model configurations",
+    "Real corrected Guardian TF-IDF custom-input scores without article pool",
+    "Actual public Windows launcher and loopback HTTP health"
+  ],
+  "private_assets_present": false,
+  "weights_downloaded": false,
+  "model_training": false
+}

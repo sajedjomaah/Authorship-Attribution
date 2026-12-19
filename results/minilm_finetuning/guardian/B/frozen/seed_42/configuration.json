@@ -1,0 +1,65 @@
+{
+  "encoder_lr": 2e-05,
+  "head_lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 5,
+  "patience": 2,
+  "accumulation": 4,
+  "chunk_batch_size": 4,
+  "device": "cpu",
+  "dtype": "float32",
+  "dataset": "guardian",
+  "protocol": "B",
+  "protocol_key": "guardian_B",
+  "mode": "frozen",
+  "seed": 42,
+  "run_kind": "official",
+  "input_sha256": {
+    "data\\guardian_prepared\\local\\primary_document_pool.jsonl": "5b482ae667ccb6342a11311cd53419633ced86c33c3e5b3987e9a49d55ac7b3d",
+    "data\\guardian_prepared\\manifests\\experiment_B.csv": "bb62be1e33ac8e94aff373bdced092db53381616648000308e3874ab0a9eaa7d",
+    "data\\guardian_prepared\\summary.json": "a2c20e39877d92435074cef6ce3988a976b278b58c442373a21825559d3dc09a"
+  },
+  "frozen_cache": true,
+  "model_weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "software_versions": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "python_version": "3.11.4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "source_sha256": {
+    "minilm_classifier.py": "c9400844208f10acab8cd3e9fe87c5c05b095cd4a2370282daf46388147a12fe",
+    "minilm_training.py": "2622c1012d63d4943df7b518db475d76e02c6672f9229fecd209db17799d7008",
+    "minilm_experiments.py": "483b416af18ce99bfb4471505e8dd80daace32877144c78a59ed6149830eb875"
+  },
+  "labels": [
+    "catherinebennett",
+    "georgemonbiot",
+    "hugoyoung",
+    "jonathanfreedland",
+    "martinkettle",
+    "maryriddell",
+    "nickcohen",
+    "peterpreston",
+    "pollytoynbee",
+    "royhattersley",
+    "simonhoggart",
+    "willhutton",
+    "zoewilliams"
+  ],
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "parameter_counts": {
+    "total": 22570381,
+    "trainable": 5005,
+    "encoder": 22565376,
+    "trainable_encoder": 0,
+    "head": 5005
+  },
+  "backbone_pooler": "unused component omitted"
+}

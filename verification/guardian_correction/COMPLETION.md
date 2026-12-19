@@ -1,0 +1,3 @@
+# Guardian correction completed
+
+Eight confirmed suffixes removed; uncertain Catherine Bennett box retained. All original IDs, labels and splits preserved. Matched corrected fitting and validation selection completed for six Guardian configurations in A/B; all main selected settings and test predictions are identical to originals. Some ablation, topic, masking and formatting measurements changed; see results/guardian_authorid_v1/scientific_original_vs_corrected.csv. Originals and all 15 checkpoints are preserved; six corrected checkpoints are separate. Reuters was not retrained. See verification/phase5/FINAL_VERIFICATION.md for complete evidence, timing, caveats and publication preparation.

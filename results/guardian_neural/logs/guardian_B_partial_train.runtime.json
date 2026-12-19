@@ -1,0 +1,11 @@
+{
+  "stage": "train",
+  "protocol": "guardian_B",
+  "mode": "partial",
+  "process_exit_code": 0,
+  "action_wall_seconds": 458.1436822999967,
+  "sampled_peak_rss_mib": 4.3046875,
+  "process_peak_working_set_mib": 1132.09375,
+  "memory_sampling_seconds": 1,
+  "log": "results\\guardian_neural\\logs\\guardian_B_partial_train.log"
+}

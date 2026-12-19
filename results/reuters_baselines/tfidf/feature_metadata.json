@@ -1,0 +1,22 @@
+{
+  "vocabulary_size": 8404,
+  "dimensions": {
+    "train": [
+      503,
+      8404
+    ],
+    "validation": [
+      130,
+      8404
+    ],
+    "test": [
+      636,
+      8404
+    ]
+  },
+  "token_pattern": "(?u)\\b\\w\\w+\\b",
+  "analyzer": "word",
+  "fit_split": "train",
+  "fit_documents": 503,
+  "extraction_seconds": 0.44174259999999776
+}

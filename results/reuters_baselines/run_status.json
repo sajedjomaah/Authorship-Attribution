@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "official_neural_runs_started": false,
+  "encoder_finetuned": false,
+  "started_utc": "2026-12-18T22:29:42.038036+00:00",
+  "selected_C": {
+    "tfidf": 10.0,
+    "stylometry": 1.0,
+    "minilm": 10.0
+  },
+  "validation_selections_frozen_before_test": true,
+  "metrics_verified": true,
+  "notebook_review_resume_seconds": 3.5823772000148892,
+  "selection_lock_sha256": "e174fa1afa2e754c0db1f6fbf163d0d5ca68c8e19e306562b2f68dc18219c87a"
+}

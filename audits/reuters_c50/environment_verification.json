@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "python": "3.11.4",
+  "executable": "<PROJECT_ROOT>\\.venv_reuters\\Scripts\\python.exe",
+  "system_site_packages": false,
+  "torchvision_installed": false,
+  "torch": "2.6.0+cpu",
+  "transformers": "4.51.3",
+  "device": "cpu",
+  "dtype": "float32",
+  "cuda_available": false,
+  "minilm_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "minilm_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "synthetic_gradient_checks": {
+    "frozen": {
+      "logit_shape": [
+        2,
+        13
+      ],
+      "finite_loss": true,
+      "head_gradient": true,
+      "encoder_parameters_with_gradient": 0,
+      "optimizer_steps": 0
+    },
+    "partial_last_two": {
+      "logit_shape": [
+        2,
+        13
+      ],
+      "finite_loss": true,
+      "head_gradient": true,
+      "encoder_parameters_with_gradient": 32,
+      "optimizer_steps": 0
+    },
+    "full": {
+      "logit_shape": [
+        2,
+        13
+      ],
+      "finite_loss": true,
+      "head_gradient": true,
+      "encoder_parameters_with_gradient": 101,
+      "optimizer_steps": 0
+    }
+  },
+  "mpnet_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "mpnet_synthetic_forward_shape": [
+    768
+  ],
+  "official_training_performed": false,
+  "reuters_embeddings_generated": false,
+  "monkey_patches_used": false
+}

@@ -1,0 +1,14 @@
+{
+  "approved_commit": "e5406d80b72e78ddf2e239b3fb0453cc7a8c2516",
+  "copies": [
+    "reference",
+    "historical",
+    "reuters",
+    "scientific"
+  ],
+  "mutable_files_hardlinked": false,
+  "system_site_packages": false,
+  "runtime_assets_copied": true,
+  "scientific_variant_embeddings": "Existing verified cache,not fresh inference",
+  "clean_environment": "local/venv"
+}

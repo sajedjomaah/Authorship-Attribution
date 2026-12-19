@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "protocol": "guardian_A",
+      "method": "tfidf",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "stylometry",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "minilm",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "frozen",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "partial",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_A",
+      "method": "full",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "tfidf",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "stylometry",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "minilm",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "frozen",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "partial",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    },
+    {
+      "protocol": "guardian_B",
+      "method": "full",
+      "articles": 109,
+      "metrics_match": true,
+      "confusion_matches": true
+    }
+  ]
+}

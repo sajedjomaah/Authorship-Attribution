@@ -1,0 +1,3 @@
+# Local neural weights and reusable frozen representations.
+*.pt
+/cache/

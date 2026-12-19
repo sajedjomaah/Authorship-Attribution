@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "location": "results/scientific_analysis_phase3/local/nltk_data",
+      "resource_hashes_matched": 82
+    },
+    {
+      "location": "verification/guardian_correction/local/workspace/results/scientific_analysis_corrected/local/nltk_data",
+      "resource_hashes_matched": 82
+    }
+  ]
+}

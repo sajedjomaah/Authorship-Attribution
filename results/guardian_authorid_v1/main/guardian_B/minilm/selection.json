@@ -1,0 +1,40 @@
+{
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.29648129648129645,
+  "validation_accuracy": 0.34615384615384615,
+  "model_sha256": "faa11656590d5195411b8eced1df50a640251c403cceb54c8ae9fc3c4f312688",
+  "training_ids_sha256": "64d97397022fabce8ea783276e4c43ebc8fa1f23a592fc74a5f100046f497e8a",
+  "train_count": 97,
+  "features": 384,
+  "classifier_config": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "tol": 0.0001
+  },
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "labels": [
+    "catherinebennett",
+    "georgemonbiot",
+    "hugoyoung",
+    "jonathanfreedland",
+    "martinkettle",
+    "maryriddell",
+    "nickcohen",
+    "peterpreston",
+    "pollytoynbee",
+    "royhattersley",
+    "simonhoggart",
+    "willhutton",
+    "zoewilliams"
+  ],
+  "target": "author",
+  "scaled": true,
+  "accuracy_tiebreak": false,
+  "protocol_sha256": "ec2387c7486da49d9165bf766084dd0d47cfcc7b5bfaefe743c6cc0dfde81fe3",
+  "test_used": false
+}

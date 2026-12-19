@@ -1,0 +1,51 @@
+[
+  {
+    "notebook": "01_dataset_exploration",
+    "returncode": 0,
+    "seconds": 60.942293399974005,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "02_data_preparation",
+    "returncode": 0,
+    "seconds": 37.16011269998853,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "03_tfidf_baseline",
+    "returncode": 0,
+    "seconds": 19.24451700001373,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "04_stylometric_features",
+    "returncode": 0,
+    "seconds": 22.645827900007134,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "05_transformer_embeddings",
+    "returncode": 0,
+    "seconds": 49.661627900000894,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "05b_mpnet_embeddings",
+    "returncode": 0,
+    "seconds": 74.08896269998513,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  },
+  {
+    "notebook": "06_scientific_analysis",
+    "returncode": 0,
+    "seconds": 26.12698819997604,
+    "workspace": "isolated historical",
+    "encoder_execution": "Existing cache when valid; fresh changed/missing cache entries only"
+  }
+]

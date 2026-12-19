@@ -1,0 +1,10 @@
+protocol,method,fit_seconds,features
+guardian_A,tfidf,0.7406590000027791,300
+guardian_A,stylometry,0.2318538000108674,93
+guardian_A,minilm,0.4537572999834083,384
+guardian_B,tfidf,0.7626052000268828,306
+guardian_B,stylometry,0.2053756000241264,93
+guardian_B,minilm,0.4873620000144001,384
+reuters,tfidf,0.478297299996484,659
+reuters,stylometry,0.1096695999731309,93
+reuters,minilm,0.512407100002747,384
